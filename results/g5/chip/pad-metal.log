@@ -1,0 +1,5 @@
+rakshak_chip.gds: OK
+Expected external labels: 52
+Recovered distinct labels: 52
+Merged external-label groups: []
+All 52 external labels occupy separate metal components.

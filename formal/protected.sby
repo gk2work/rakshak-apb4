@@ -1,0 +1,45 @@
+[tasks]
+uniform_prove uniform proof
+uniform_nominal uniform faultfree
+uniform_cover uniform coverage
+tmr_prove tmr proof
+tmr_nominal tmr faultfree
+tmr_cover tmr coverage
+split_prove split proof
+split_nominal split faultfree
+split_cover split coverage
+compact_prove compact proof
+compact_nominal compact faultfree
+compact_cover compact coverage
+
+[options]
+proof: mode prove
+faultfree: mode prove
+coverage: mode cover
+coverage: depth 8
+proof: depth 5
+faultfree: depth 5
+timeout 180
+
+[engines]
+proof: smtbmc boolector
+faultfree: smtbmc boolector
+coverage: smtbmc z3
+
+[script]
+read -formal -sv -DRAKSHAK_VERIFY rakshak_apb_access.sv rakshak_hamming.sv rakshak_state_code.sv rakshak_apb_protected.sv protected_formal.sv
+uniform: chparam -set VARIANT 0 protected_formal
+tmr: chparam -set VARIANT 1 protected_formal
+split: chparam -set VARIANT 2 protected_formal
+compact: chparam -set VARIANT 3 protected_formal
+faultfree: chparam -set INJECT 0 protected_formal
+prep -top protected_formal -flatten
+techmap
+opt -full
+
+[files]
+rtl/rakshak_apb_access.sv
+rtl/rakshak_hamming.sv
+rtl/rakshak_state_code.sv
+rtl/rakshak_apb_protected.sv
+formal/protected_formal.sv

@@ -1,0 +1,7 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="20261201" />
+    <testcase name="map_reset_and_traffic" classname="test_baseline" file="/local-review/Downloads/Rakshak/sim/test_baseline.py" lineno="74" time="0.09526515007019043" sim_time_ns="22220.0" ratio_time="233243.74111234298" />
+    <testcase name="counter_wrap_from_preloaded_state" classname="test_baseline" file="/local-review/Downloads/Rakshak/sim/test_baseline.py" lineno="113" time="0.0003249645233154297" sim_time_ns="70.0" ratio_time="215408.1291269259" />
+  </testsuite>
+</testsuites>

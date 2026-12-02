@@ -1,0 +1,15 @@
+baseline: 64 distinct mapped Q outputs
+PASS mapped core functional checks and 0 single-Q injections.
+/local-review/Downloads/Rakshak/physical/g5/mapped_tb.sv:79: $finish called at 278000 (1ps)
+uniform: 104 distinct mapped Q outputs
+PASS mapped core functional checks and 104 single-Q injections.
+/local-review/Downloads/Rakshak/physical/g5/mapped_tb.sv:79: $finish called at 33766000 (1ps)
+tmr: 291 distinct mapped Q outputs
+PASS mapped core functional checks and 291 single-Q injections.
+/local-review/Downloads/Rakshak/physical/g5/mapped_tb.sv:79: $finish called at 93980000 (1ps)
+split: 109 distinct mapped Q outputs
+PASS mapped core functional checks and 109 single-Q injections.
+/local-review/Downloads/Rakshak/physical/g5/mapped_tb.sv:79: $finish called at 35376000 (1ps)
+compact: 103 distinct mapped Q outputs
+PASS mapped core functional checks and 103 single-Q injections.
+/local-review/Downloads/Rakshak/physical/g5/mapped_tb.sv:79: $finish called at 33444000 (1ps)

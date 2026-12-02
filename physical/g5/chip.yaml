@@ -1,0 +1,104 @@
+meta:
+  version: 3
+  flow: Chip
+  substituting_steps:
+    KLayout.Filler: Magic.Filler
+
+DESIGN_NAME: rakshak_chip
+VERILOG_FILES:
+  - dir::../src/physical/g5/rakshak_chip.sv
+  - dir::../src/physical/g5/rakshak_bench.sv
+  - dir::../src/rtl/rakshak_apb_access.sv
+  - dir::../src/rtl/rakshak_apb_baseline.sv
+  - dir::../src/rtl/rakshak_apb_protected.sv
+  - dir::../src/rtl/rakshak_state_code.sv
+  - dir::../src/rtl/rakshak_hamming.sv
+
+PRIMARY_GDSII_STREAMOUT_TOOL: klayout
+CLOCK_PORT: CLK_PAD
+CLOCK_NET: clk_pad/p2c
+CLOCK_PERIOD: 20
+CTS_SINK_CLUSTERING_ENABLE: false
+CTS_DISTANCE_BETWEEN_BUFFERS: 40
+PNR_SDC_FILE: dir::../src/physical/g5/chip.sdc
+SIGNOFF_SDC_FILE: dir::../src/physical/g5/chip.sdc
+FALLBACK_SDC: dir::../src/physical/g5/chip.sdc
+
+FP_SIZING: absolute
+DIE_AREA: [0, 0, 1720, 1720]
+CORE_AREA: [520, 520, 1200, 1200]
+PL_TARGET_DENSITY_PCT: 10
+VDD_NETS: [VDD]
+GND_NETS: [VSS]
+PDN_CORE_RING: true
+PDN_CORE_RING_CONNECT_TO_PADS: true
+PDN_ENABLE_PINS: false
+PDN_CORE_RING_VWIDTH: 15
+PDN_CORE_RING_HWIDTH: 15
+PDN_CORE_RING_VSPACING: 5
+PDN_CORE_RING_HSPACING: 5
+
+PAD_BONDPAD_NAME: bondpad_70x70_novias
+EXTRA_GDS: [dir::../template/ip/sg13g2_bondpad_70x70_novias/gds/bondpad_70x70_novias.gds]
+EXTRA_LEFS: [dir::../template/ip/sg13g2_bondpad_70x70_novias/lef/bondpad_70x70_novias.lef]
+IGNORE_DISCONNECTED_MODULES: [bondpad_70x70_novias]
+MAGIC_EXT_UNIQUE: notopports
+KLAYOUT_DRC_THREADS: 1
+KLAYOUT_DENSITY_THREADS: 1
+
+PAD_SOUTH:
+  - "data\\[0\\].pad"
+  - "data\\[1\\].pad"
+  - "data\\[2\\].pad"
+  - "data\\[3\\].pad"
+  - "data\\[4\\].pad"
+  - "data\\[5\\].pad"
+  - "data\\[6\\].pad"
+  - "data\\[7\\].pad"
+  - "clk_pad"
+  - "reset_pad"
+  - "requests\\[0\\].direct.pad"
+  - "requests\\[1\\].direct.pad"
+  - "vdd_pad"
+PAD_EAST:
+  - "data\\[8\\].pad"
+  - "data\\[9\\].pad"
+  - "data\\[10\\].pad"
+  - "data\\[11\\].pad"
+  - "data\\[12\\].pad"
+  - "data\\[13\\].pad"
+  - "data\\[14\\].pad"
+  - "data\\[15\\].pad"
+  - "requests\\[2\\].direct.pad"
+  - "requests\\[3\\].buffered_address.pad"
+  - "requests\\[4\\].direct.pad"
+  - "requests\\[5\\].direct.pad"
+  - "vss_pad"
+PAD_NORTH:
+  - "data\\[16\\].pad"
+  - "data\\[17\\].pad"
+  - "data\\[18\\].pad"
+  - "data\\[19\\].pad"
+  - "data\\[20\\].pad"
+  - "data\\[21\\].pad"
+  - "data\\[22\\].pad"
+  - "data\\[23\\].pad"
+  - "requests\\[6\\].direct.pad"
+  - "requests\\[7\\].direct.pad"
+  - "requests\\[8\\].direct.pad"
+  - "requests\\[9\\].direct.pad"
+  - "iovdd_pad"
+PAD_WEST:
+  - "data\\[24\\].pad"
+  - "data\\[25\\].pad"
+  - "data\\[26\\].pad"
+  - "data\\[27\\].pad"
+  - "data\\[28\\].pad"
+  - "data\\[29\\].pad"
+  - "data\\[30\\].pad"
+  - "data\\[31\\].pad"
+  - "requests\\[10\\].direct.pad"
+  - "requests\\[11\\].direct.pad"
+  - "responses\\[0\\].pad"
+  - "responses\\[1\\].pad"
+  - "iovss_pad"

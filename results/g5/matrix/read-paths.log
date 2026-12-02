@@ -1,0 +1,856 @@
+
+Variant baseline
+OpenROAD dcf36133a369abc8f3c5e5738cd4d82e4903c0e0 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+APB read offset 0x00
+Startpoint: _675_ (rising edge-triggered flip-flop clocked by apb_clock)
+Endpoint: PRDATA[11] (output port clocked by apb_clock)
+Path Group: apb_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock apb_clock (rise edge)
+   0.0000    0.0000   clock source latency
+   0.0000    0.0000 ^ PCLK (in)
+   0.1227    0.1227 ^ clkbuf_0_PCLK/X (sg13g2_buf_16)
+   0.1505    0.2732 ^ clkbuf_4_7_0_PCLK/X (sg13g2_buf_8)
+   0.0011    0.2743 ^ _675_/CLK (sg13g2_dfrbpq_1)
+   0.2618    0.5361 ^ _675_/Q (sg13g2_dfrbpq_1)
+   0.5943    1.1304 ^ hold307/X (sg13g2_dlygate4sd3_1)
+   0.0929    1.2233 v _434_/Y (sg13g2_a22oi_1)
+   0.6227    1.8459 v hold308/X (sg13g2_dlygate4sd3_1)
+   0.2048    2.0507 ^ _435_/Y (sg13g2_nor2_1)
+   0.6873    2.7380 ^ hold309/X (sg13g2_dlygate4sd3_1)
+   0.1157    2.8537 ^ output75/X (sg13g2_buf_1)
+   0.6659    3.5196 ^ hold310/X (sg13g2_dlygate4sd3_1)
+   0.0007    3.5203 ^ PRDATA[11] (out)
+             3.5203   data arrival time
+
+  20.0000   20.0000   clock apb_clock (rise edge)
+   0.0000   20.0000   clock network delay (propagated)
+  -0.2000   19.8000   clock uncertainty
+   0.0000   19.8000   clock reconvergence pessimism
+  -4.0000   15.8000   output external delay
+            15.8000   data required time
+-------------------------------------------------------------
+            15.8000   data required time
+            -3.5203   data arrival time
+-------------------------------------------------------------
+            12.2797   slack (MET)
+
+
+APB read offset 0x04
+Startpoint: _719_ (rising edge-triggered flip-flop clocked by apb_clock)
+Endpoint: PRDATA[31] (output port clocked by apb_clock)
+Path Group: apb_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock apb_clock (rise edge)
+   0.0000    0.0000   clock source latency
+   0.0000    0.0000 ^ PCLK (in)
+   0.1227    0.1227 ^ clkbuf_0_PCLK/X (sg13g2_buf_16)
+   0.1592    0.2819 ^ clkbuf_4_5_0_PCLK/X (sg13g2_buf_8)
+   0.0012    0.2831 ^ _719_/CLK (sg13g2_dfrbpq_1)
+   0.4449    0.7280 ^ _719_/Q (sg13g2_dfrbpq_1)
+   0.1921    0.9201 v _475_/Y (sg13g2_a22oi_1)
+   0.6605    1.5806 v hold268/X (sg13g2_dlygate4sd3_1)
+   0.0903    1.6710 ^ _476_/Y (sg13g2_nor2_1)
+   0.6058    2.2768 ^ hold269/X (sg13g2_dlygate4sd3_1)
+   0.1230    2.3998 ^ output97/X (sg13g2_buf_1)
+   0.6869    3.0867 ^ hold270/X (sg13g2_dlygate4sd3_1)
+   0.0014    3.0881 ^ PRDATA[31] (out)
+             3.0881   data arrival time
+
+  20.0000   20.0000   clock apb_clock (rise edge)
+   0.0000   20.0000   clock network delay (propagated)
+  -0.2000   19.8000   clock uncertainty
+   0.0000   19.8000   clock reconvergence pessimism
+  -4.0000   15.8000   output external delay
+            15.8000   data required time
+-------------------------------------------------------------
+            15.8000   data required time
+            -3.0881   data arrival time
+-------------------------------------------------------------
+            12.7119   slack (MET)
+
+
+APB read offset 0x08
+No paths found.
+APB read offset 0x0C
+No paths found.
+
+Variant uniform
+OpenROAD dcf36133a369abc8f3c5e5738cd4d82e4903c0e0 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+APB read offset 0x00
+Startpoint: _2388_ (rising edge-triggered flip-flop clocked by apb_clock)
+Endpoint: PRDATA[31] (output port clocked by apb_clock)
+Path Group: apb_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock apb_clock (rise edge)
+   0.0000    0.0000   clock source latency
+   0.0000    0.0000 ^ PCLK (in)
+   0.1331    0.1331 ^ clkbuf_0_PCLK/X (sg13g2_buf_16)
+   0.1655    0.2986 ^ clkbuf_4_0_0_PCLK/X (sg13g2_buf_8)
+   0.0027    0.3013 ^ _2388_/CLK (sg13g2_dfrbpq_1)
+   0.3619    0.6632 ^ _2388_/Q (sg13g2_dfrbpq_1)
+   0.4495    1.1127 ^ _1295_/X (sg13g2_xor2_1)
+   0.4266    1.5393 ^ _1335_/Y (sg13g2_xnor2_1)
+   0.5616    2.1009 ^ _1379_/Y (sg13g2_xnor2_1)
+   0.3013    2.4023 ^ _1381_/Y (sg13g2_xnor2_1)
+   0.2104    2.6127 ^ _1383_/Y (sg13g2_xnor2_1)
+   0.2211    2.8339 ^ _1384_/Y (sg13g2_xnor2_1)
+   0.2973    3.1312 ^ _1385_/Y (sg13g2_xnor2_1)
+   0.3226    3.4538 ^ fanout118/X (sg13g2_buf_1)
+   0.3062    3.7600 ^ fanout117/X (sg13g2_buf_1)
+   1.2080    4.9679 v _1476_/Y (sg13g2_nand4_1)
+   0.3264    5.2943 ^ _1777_/Y (sg13g2_nor2_1)
+   0.3043    5.5987 ^ _1778_/X (sg13g2_xor2_1)
+   0.6593    6.2580 ^ hold328/X (sg13g2_dlygate4sd3_1)
+   0.0980    6.3559 v _1779_/Y (sg13g2_a22oi_1)
+   0.6135    6.9694 v hold329/X (sg13g2_dlygate4sd3_1)
+   0.1602    7.1296 ^ _1780_/Y (sg13g2_a21oi_1)
+   0.6718    7.8014 ^ hold330/X (sg13g2_dlygate4sd3_1)
+   0.1409    7.9423 ^ output97/X (sg13g2_buf_1)
+   0.6842    8.6265 ^ hold331/X (sg13g2_dlygate4sd3_1)
+   0.0013    8.6278 ^ PRDATA[31] (out)
+             8.6278   data arrival time
+
+  20.0000   20.0000   clock apb_clock (rise edge)
+   0.0000   20.0000   clock network delay (propagated)
+  -0.2000   19.8000   clock uncertainty
+   0.0000   19.8000   clock reconvergence pessimism
+  -4.0000   15.8000   output external delay
+            15.8000   data required time
+-------------------------------------------------------------
+            15.8000   data required time
+            -8.6278   data arrival time
+-------------------------------------------------------------
+             7.1722   slack (MET)
+
+
+APB read offset 0x04
+Startpoint: _2388_ (rising edge-triggered flip-flop clocked by apb_clock)
+Endpoint: PRDATA[21] (output port clocked by apb_clock)
+Path Group: apb_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock apb_clock (rise edge)
+   0.0000    0.0000   clock source latency
+   0.0000    0.0000 ^ PCLK (in)
+   0.1331    0.1331 ^ clkbuf_0_PCLK/X (sg13g2_buf_16)
+   0.1655    0.2986 ^ clkbuf_4_0_0_PCLK/X (sg13g2_buf_8)
+   0.0027    0.3013 ^ _2388_/CLK (sg13g2_dfrbpq_1)
+   0.3619    0.6632 ^ _2388_/Q (sg13g2_dfrbpq_1)
+   0.4495    1.1127 ^ _1295_/X (sg13g2_xor2_1)
+   0.4266    1.5393 ^ _1335_/Y (sg13g2_xnor2_1)
+   0.5616    2.1009 ^ _1379_/Y (sg13g2_xnor2_1)
+   0.3013    2.4023 ^ _1381_/Y (sg13g2_xnor2_1)
+   0.2104    2.6127 ^ _1383_/Y (sg13g2_xnor2_1)
+   0.2211    2.8339 ^ _1384_/Y (sg13g2_xnor2_1)
+   0.2489    3.0828 v _1385_/Y (sg13g2_xnor2_1)
+   0.2769    3.3597 v fanout118/X (sg13g2_buf_1)
+   0.2655    3.6252 v fanout117/X (sg13g2_buf_1)
+   1.6924    5.3176 ^ _1496_/Y (sg13g2_nor4_1)
+   0.3761    5.6937 v _1680_/Y (sg13g2_nand2_1)
+   0.3602    6.0540 ^ _1681_/Y (sg13g2_xnor2_1)
+   0.2168    6.2707 v _1684_/Y (sg13g2_a22oi_1)
+   0.6747    6.9455 v hold377/X (sg13g2_dlygate4sd3_1)
+   0.1520    7.0974 ^ _1685_/Y (sg13g2_a21oi_1)
+   0.6076    7.7050 ^ hold378/X (sg13g2_dlygate4sd3_1)
+   0.1193    7.8244 ^ output86/X (sg13g2_buf_1)
+   0.6909    8.5152 ^ hold379/X (sg13g2_dlygate4sd3_1)
+   0.0014    8.5167 ^ PRDATA[21] (out)
+             8.5167   data arrival time
+
+  20.0000   20.0000   clock apb_clock (rise edge)
+   0.0000   20.0000   clock network delay (propagated)
+  -0.2000   19.8000   clock uncertainty
+   0.0000   19.8000   clock reconvergence pessimism
+  -4.0000   15.8000   output external delay
+            15.8000   data required time
+-------------------------------------------------------------
+            15.8000   data required time
+            -8.5167   data arrival time
+-------------------------------------------------------------
+             7.2833   slack (MET)
+
+
+APB read offset 0x08
+Startpoint: _2388_ (rising edge-triggered flip-flop clocked by apb_clock)
+Endpoint: PRDATA[0] (output port clocked by apb_clock)
+Path Group: apb_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock apb_clock (rise edge)
+   0.0000    0.0000   clock source latency
+   0.0000    0.0000 ^ PCLK (in)
+   0.1331    0.1331 ^ clkbuf_0_PCLK/X (sg13g2_buf_16)
+   0.1655    0.2986 ^ clkbuf_4_0_0_PCLK/X (sg13g2_buf_8)
+   0.0027    0.3013 ^ _2388_/CLK (sg13g2_dfrbpq_1)
+   0.3619    0.6632 ^ _2388_/Q (sg13g2_dfrbpq_1)
+   0.4495    1.1127 ^ _1295_/X (sg13g2_xor2_1)
+   0.4266    1.5393 ^ _1335_/Y (sg13g2_xnor2_1)
+   0.5616    2.1009 ^ _1379_/Y (sg13g2_xnor2_1)
+   0.3013    2.4023 ^ _1381_/Y (sg13g2_xnor2_1)
+   0.2104    2.6127 ^ _1383_/Y (sg13g2_xnor2_1)
+   0.2211    2.8339 ^ _1384_/Y (sg13g2_xnor2_1)
+   0.2489    3.0828 v _1385_/Y (sg13g2_xnor2_1)
+   0.2769    3.3597 v fanout118/X (sg13g2_buf_1)
+   0.2655    3.6252 v fanout117/X (sg13g2_buf_1)
+   1.1329    4.7581 ^ _1386_/Y (sg13g2_nor4_1)
+   0.3893    5.1474 v _1451_/Y (sg13g2_nand3_1)
+   0.3038    5.4512 v _1452_/X (sg13g2_xor2_1)
+   0.1670    5.6182 ^ _1453_/Y (sg13g2_nor3_1)
+   0.6190    6.2372 ^ hold275/X (sg13g2_dlygate4sd3_1)
+   0.0530    6.2902 v _1454_/Y (sg13g2_a21oi_1)
+   0.5953    6.8855 v hold276/X (sg13g2_dlygate4sd3_1)
+   0.1106    6.9961 ^ _1455_/Y (sg13g2_a21oi_1)
+   0.6021    7.5982 ^ hold277/X (sg13g2_dlygate4sd3_1)
+   0.2293    7.8275 ^ output73/X (sg13g2_buf_1)
+   0.0029    7.8304 ^ PRDATA[0] (out)
+             7.8304   data arrival time
+
+  20.0000   20.0000   clock apb_clock (rise edge)
+   0.0000   20.0000   clock network delay (propagated)
+  -0.2000   19.8000   clock uncertainty
+   0.0000   19.8000   clock reconvergence pessimism
+  -4.0000   15.8000   output external delay
+            15.8000   data required time
+-------------------------------------------------------------
+            15.8000   data required time
+            -7.8304   data arrival time
+-------------------------------------------------------------
+             7.9696   slack (MET)
+
+
+APB read offset 0x0C
+Startpoint: _2388_ (rising edge-triggered flip-flop clocked by apb_clock)
+Endpoint: PRDATA[22] (output port clocked by apb_clock)
+Path Group: apb_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock apb_clock (rise edge)
+   0.0000    0.0000   clock source latency
+   0.0000    0.0000 ^ PCLK (in)
+   0.1331    0.1331 ^ clkbuf_0_PCLK/X (sg13g2_buf_16)
+   0.1655    0.2986 ^ clkbuf_4_0_0_PCLK/X (sg13g2_buf_8)
+   0.0027    0.3013 ^ _2388_/CLK (sg13g2_dfrbpq_1)
+   0.3619    0.6632 ^ _2388_/Q (sg13g2_dfrbpq_1)
+   0.4495    1.1127 ^ _1295_/X (sg13g2_xor2_1)
+   0.4266    1.5393 ^ _1335_/Y (sg13g2_xnor2_1)
+   0.5616    2.1009 ^ _1379_/Y (sg13g2_xnor2_1)
+   0.3013    2.4023 ^ _1381_/Y (sg13g2_xnor2_1)
+   0.2104    2.6127 ^ _1383_/Y (sg13g2_xnor2_1)
+   0.2211    2.8339 ^ _1384_/Y (sg13g2_xnor2_1)
+   0.2489    3.0828 v _1385_/Y (sg13g2_xnor2_1)
+   0.2769    3.3597 v fanout118/X (sg13g2_buf_1)
+   1.7833    5.1430 ^ _1511_/Y (sg13g2_nor4_1)
+   0.4784    5.6214 v _1687_/Y (sg13g2_a21oi_1)
+   0.7684    6.3898 v hold304/X (sg13g2_dlygate4sd3_1)
+   0.2210    6.6108 ^ _1688_/Y (sg13g2_nor2_1)
+   0.6692    7.2800 ^ hold305/X (sg13g2_dlygate4sd3_1)
+   0.0942    7.3741 v _1690_/Y (sg13g2_nand2_1)
+   0.1089    7.4830 ^ _1697_/Y (sg13g2_a21oi_1)
+   0.6017    8.0847 ^ hold306/X (sg13g2_dlygate4sd3_1)
+   0.1207    8.2055 ^ output87/X (sg13g2_buf_1)
+   0.6793    8.8847 ^ hold307/X (sg13g2_dlygate4sd3_1)
+   0.0022    8.8869 ^ PRDATA[22] (out)
+             8.8869   data arrival time
+
+  20.0000   20.0000   clock apb_clock (rise edge)
+   0.0000   20.0000   clock network delay (propagated)
+  -0.2000   19.8000   clock uncertainty
+   0.0000   19.8000   clock reconvergence pessimism
+  -4.0000   15.8000   output external delay
+            15.8000   data required time
+-------------------------------------------------------------
+            15.8000   data required time
+            -8.8869   data arrival time
+-------------------------------------------------------------
+             6.9131   slack (MET)
+
+
+
+Variant tmr
+OpenROAD dcf36133a369abc8f3c5e5738cd4d82e4903c0e0 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+APB read offset 0x00
+Startpoint: _3395_ (rising edge-triggered flip-flop clocked by apb_clock)
+Endpoint: PRDATA[2] (output port clocked by apb_clock)
+Path Group: apb_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock apb_clock (rise edge)
+   0.0000    0.0000   clock source latency
+   0.0000    0.0000 ^ PCLK (in)
+   0.1277    0.1277 ^ clkbuf_0_PCLK/X (sg13g2_buf_16)
+   0.1498    0.2775 ^ clkbuf_2_3__f_PCLK/X (sg13g2_buf_16)
+   0.1463    0.4238 ^ clkbuf_leaf_11_PCLK/X (sg13g2_buf_8)
+   0.0021    0.4259 ^ _3395_/CLK (sg13g2_dfrbpq_1)
+   0.3104    0.7363 ^ _3395_/Q (sg13g2_dfrbpq_1)
+   0.5868    1.3231 ^ hold533/X (sg13g2_dlygate4sd3_1)
+   0.0496    1.3727 v _1909_/Y (sg13g2_a21oi_1)
+   0.6112    1.9839 v hold534/X (sg13g2_dlygate4sd3_1)
+   0.1913    2.1752 ^ _1910_/Y (sg13g2_a21oi_1)
+   0.6599    2.8350 ^ hold535/X (sg13g2_dlygate4sd3_1)
+   0.0968    2.9318 v _1911_/Y (sg13g2_a22oi_1)
+   0.6140    3.5459 v hold536/X (sg13g2_dlygate4sd3_1)
+   0.1245    3.6704 ^ _1912_/Y (sg13g2_a21oi_1)
+   0.6084    4.2787 ^ hold537/X (sg13g2_dlygate4sd3_1)
+   0.1087    4.3875 ^ output95/X (sg13g2_buf_1)
+   0.6621    5.0496 ^ hold538/X (sg13g2_dlygate4sd3_1)
+   0.0007    5.0503 ^ PRDATA[2] (out)
+             5.0503   data arrival time
+
+  20.0000   20.0000   clock apb_clock (rise edge)
+   0.0000   20.0000   clock network delay (propagated)
+  -0.2000   19.8000   clock uncertainty
+   0.0000   19.8000   clock reconvergence pessimism
+  -4.0000   15.8000   output external delay
+            15.8000   data required time
+-------------------------------------------------------------
+            15.8000   data required time
+            -5.0503   data arrival time
+-------------------------------------------------------------
+            10.7497   slack (MET)
+
+
+APB read offset 0x04
+Startpoint: _3438_ (rising edge-triggered flip-flop clocked by apb_clock)
+Endpoint: PRDATA[13] (output port clocked by apb_clock)
+Path Group: apb_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock apb_clock (rise edge)
+   0.0000    0.0000   clock source latency
+   0.0000    0.0000 ^ PCLK (in)
+   0.1277    0.1277 ^ clkbuf_0_PCLK/X (sg13g2_buf_16)
+   0.1532    0.2809 ^ clkbuf_2_0__f_PCLK/X (sg13g2_buf_16)
+   0.1595    0.4403 ^ clkbuf_leaf_9_PCLK/X (sg13g2_buf_8)
+   0.0006    0.4409 ^ _3438_/CLK (sg13g2_dfrbpq_1)
+   0.2941    0.7350 ^ _3438_/Q (sg13g2_dfrbpq_1)
+   0.6038    1.3388 ^ hold576/X (sg13g2_dlygate4sd3_1)
+   0.1284    1.4672 v _2028_/Y (sg13g2_nand2_1)
+   0.6422    2.1094 v hold577/X (sg13g2_dlygate4sd3_1)
+   0.1515    2.2609 ^ _2031_/Y (sg13g2_nand2_1)
+   0.6835    2.9444 ^ hold578/X (sg13g2_dlygate4sd3_1)
+   0.1019    3.0463 v _2033_/Y (sg13g2_nand2_1)
+   0.6073    3.6536 v hold579/X (sg13g2_dlygate4sd3_1)
+   0.1774    3.8310 ^ _2041_/Y (sg13g2_a21oi_1)
+   0.6577    4.4886 ^ hold580/X (sg13g2_dlygate4sd3_1)
+   0.2075    4.6962 ^ output77/X (sg13g2_buf_1)
+   0.0007    4.6969 ^ PRDATA[13] (out)
+             4.6969   data arrival time
+
+  20.0000   20.0000   clock apb_clock (rise edge)
+   0.0000   20.0000   clock network delay (propagated)
+  -0.2000   19.8000   clock uncertainty
+   0.0000   19.8000   clock reconvergence pessimism
+  -4.0000   15.8000   output external delay
+            15.8000   data required time
+-------------------------------------------------------------
+            15.8000   data required time
+            -4.6969   data arrival time
+-------------------------------------------------------------
+            11.1031   slack (MET)
+
+
+APB read offset 0x08
+Startpoint: _3392_ (rising edge-triggered flip-flop clocked by apb_clock)
+Endpoint: PRDATA[0] (output port clocked by apb_clock)
+Path Group: apb_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock apb_clock (rise edge)
+   0.0000    0.0000   clock source latency
+   0.0000    0.0000 ^ PCLK (in)
+   0.1277    0.1277 ^ clkbuf_0_PCLK/X (sg13g2_buf_16)
+   0.1520    0.2797 ^ clkbuf_2_2__f_PCLK/X (sg13g2_buf_16)
+   0.1498    0.4296 ^ clkbuf_leaf_7_PCLK/X (sg13g2_buf_8)
+   0.0030    0.4326 ^ _3392_/CLK (sg13g2_dfrbpq_1)
+   0.4027    0.8353 ^ _3392_/Q (sg13g2_dfrbpq_1)
+   0.2241    1.0594 ^ _1885_/X (sg13g2_a21o_1)
+   0.2173    1.2767 v _1886_/Y (sg13g2_o21ai_1)
+   0.1051    1.3818 ^ _1887_/Y (sg13g2_inv_1)
+   0.1013    1.4831 v _1888_/Y (sg13g2_a22oi_1)
+   0.6137    2.0968 v hold493/X (sg13g2_dlygate4sd3_1)
+   0.1350    2.2318 ^ _1889_/Y (sg13g2_a21oi_1)
+   0.6003    2.8321 ^ hold494/X (sg13g2_dlygate4sd3_1)
+   0.1985    3.0306 ^ output73/X (sg13g2_buf_1)
+   0.0017    3.0322 ^ PRDATA[0] (out)
+             3.0322   data arrival time
+
+  20.0000   20.0000   clock apb_clock (rise edge)
+   0.0000   20.0000   clock network delay (propagated)
+  -0.2000   19.8000   clock uncertainty
+   0.0000   19.8000   clock reconvergence pessimism
+  -4.0000   15.8000   output external delay
+            15.8000   data required time
+-------------------------------------------------------------
+            15.8000   data required time
+            -3.0322   data arrival time
+-------------------------------------------------------------
+            12.7678   slack (MET)
+
+
+APB read offset 0x0C
+Startpoint: _3275_ (rising edge-triggered flip-flop clocked by apb_clock)
+Endpoint: PRDATA[12] (output port clocked by apb_clock)
+Path Group: apb_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock apb_clock (rise edge)
+   0.0000    0.0000   clock source latency
+   0.0000    0.0000 ^ PCLK (in)
+   0.1277    0.1277 ^ clkbuf_0_PCLK/X (sg13g2_buf_16)
+   0.1532    0.2809 ^ clkbuf_2_0__f_PCLK/X (sg13g2_buf_16)
+   0.1512    0.4320 ^ clkbuf_leaf_24_PCLK/X (sg13g2_buf_8)
+   0.0016    0.4336 ^ _3275_/CLK (sg13g2_dfrbpq_1)
+   0.2972    0.7308 ^ _3275_/Q (sg13g2_dfrbpq_1)
+   0.5824    1.3132 ^ hold561/X (sg13g2_dlygate4sd3_1)
+   0.0761    1.3893 v _2024_/Y (sg13g2_a21oi_1)
+   0.6379    2.0272 v hold562/X (sg13g2_dlygate4sd3_1)
+   0.1725    2.1997 ^ _2025_/Y (sg13g2_nor2_1)
+   0.6560    2.8557 ^ hold563/X (sg13g2_dlygate4sd3_1)
+   0.0900    2.9457 v _2026_/Y (sg13g2_a22oi_1)
+   0.6189    3.5647 v hold564/X (sg13g2_dlygate4sd3_1)
+   0.1832    3.7478 ^ _2027_/Y (sg13g2_a21oi_1)
+   0.6547    4.4025 ^ hold565/X (sg13g2_dlygate4sd3_1)
+   0.2034    4.6058 ^ output76/X (sg13g2_buf_1)
+   0.0011    4.6069 ^ PRDATA[12] (out)
+             4.6069   data arrival time
+
+  20.0000   20.0000   clock apb_clock (rise edge)
+   0.0000   20.0000   clock network delay (propagated)
+  -0.2000   19.8000   clock uncertainty
+   0.0000   19.8000   clock reconvergence pessimism
+  -4.0000   15.8000   output external delay
+            15.8000   data required time
+-------------------------------------------------------------
+            15.8000   data required time
+            -4.6069   data arrival time
+-------------------------------------------------------------
+            11.1931   slack (MET)
+
+
+
+Variant split
+OpenROAD dcf36133a369abc8f3c5e5738cd4d82e4903c0e0 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+APB read offset 0x00
+Startpoint: _2567_ (rising edge-triggered flip-flop clocked by apb_clock)
+Endpoint: PRDATA[2] (output port clocked by apb_clock)
+Path Group: apb_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock apb_clock (rise edge)
+   0.0000    0.0000   clock source latency
+   0.0000    0.0000 ^ PCLK (in)
+   0.1343    0.1343 ^ clkbuf_0_PCLK/X (sg13g2_buf_16)
+   0.1643    0.2986 ^ clkbuf_4_8_0_PCLK/X (sg13g2_buf_8)
+   0.0023    0.3009 ^ _2567_/CLK (sg13g2_dfrbpq_1)
+   0.3754    0.6763 ^ _2567_/Q (sg13g2_dfrbpq_1)
+   0.3365    1.0127 ^ _1574_/X (sg13g2_xor2_1)
+   0.2211    1.2338 ^ _1575_/Y (sg13g2_xnor2_1)
+   0.2842    1.5180 ^ _1576_/Y (sg13g2_xnor2_1)
+   0.3658    1.8838 ^ _1580_/Y (sg13g2_xnor2_1)
+   0.3008    2.1846 ^ _1581_/Y (sg13g2_xnor2_1)
+   0.2574    2.4419 v _1583_/Y (sg13g2_xnor2_1)
+   0.3450    2.7869 ^ _1605_/Y (sg13g2_nor2_1)
+   0.4371    3.2241 v _1606_/Y (sg13g2_nand2_1)
+   0.4232    3.6472 v fanout108/X (sg13g2_buf_1)
+   0.2165    3.8638 ^ _1736_/Y (sg13g2_nor2_1)
+   0.2435    4.1073 ^ _1737_/X (sg13g2_xor2_1)
+   0.6209    4.7282 ^ hold315/X (sg13g2_dlygate4sd3_1)
+   0.0893    4.8175 v _1738_/Y (sg13g2_a22oi_1)
+   0.6099    5.4273 v hold316/X (sg13g2_dlygate4sd3_1)
+   0.1932    5.6205 ^ _1739_/Y (sg13g2_a21oi_1)
+   0.6559    6.2765 ^ hold317/X (sg13g2_dlygate4sd3_1)
+   0.1094    6.3859 ^ output95/X (sg13g2_buf_1)
+   0.6625    7.0483 ^ hold318/X (sg13g2_dlygate4sd3_1)
+   0.0007    7.0490 ^ PRDATA[2] (out)
+             7.0490   data arrival time
+
+  20.0000   20.0000   clock apb_clock (rise edge)
+   0.0000   20.0000   clock network delay (propagated)
+  -0.2000   19.8000   clock uncertainty
+   0.0000   19.8000   clock reconvergence pessimism
+  -4.0000   15.8000   output external delay
+            15.8000   data required time
+-------------------------------------------------------------
+            15.8000   data required time
+            -7.0490   data arrival time
+-------------------------------------------------------------
+             8.7510   slack (MET)
+
+
+APB read offset 0x04
+Startpoint: _2567_ (rising edge-triggered flip-flop clocked by apb_clock)
+Endpoint: PRDATA[6] (output port clocked by apb_clock)
+Path Group: apb_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock apb_clock (rise edge)
+   0.0000    0.0000   clock source latency
+   0.0000    0.0000 ^ PCLK (in)
+   0.1343    0.1343 ^ clkbuf_0_PCLK/X (sg13g2_buf_16)
+   0.1643    0.2986 ^ clkbuf_4_8_0_PCLK/X (sg13g2_buf_8)
+   0.0023    0.3009 ^ _2567_/CLK (sg13g2_dfrbpq_1)
+   0.3754    0.6763 ^ _2567_/Q (sg13g2_dfrbpq_1)
+   0.3365    1.0127 ^ _1574_/X (sg13g2_xor2_1)
+   0.2211    1.2338 ^ _1575_/Y (sg13g2_xnor2_1)
+   0.2842    1.5180 ^ _1576_/Y (sg13g2_xnor2_1)
+   0.3658    1.8838 ^ _1580_/Y (sg13g2_xnor2_1)
+   0.3008    2.1846 ^ _1581_/Y (sg13g2_xnor2_1)
+   0.3019    2.4865 ^ _1583_/Y (sg13g2_xnor2_1)
+   0.4140    2.9005 v _1710_/Y (sg13g2_nand3_1)
+   0.3776    3.2781 v fanout113/X (sg13g2_buf_1)
+   0.3517    3.6297 ^ _1769_/Y (sg13g2_nor2_1)
+   0.2753    3.9050 ^ _1771_/X (sg13g2_xor2_1)
+   0.6149    4.5200 ^ hold310/X (sg13g2_dlygate4sd3_1)
+   0.0769    4.5969 v _1772_/Y (sg13g2_nand2_1)
+   0.5983    5.1952 v hold311/X (sg13g2_dlygate4sd3_1)
+   0.1324    5.3276 ^ _1776_/Y (sg13g2_a21oi_1)
+   0.6128    5.9405 ^ hold312/X (sg13g2_dlygate4sd3_1)
+   0.1062    6.0466 ^ output101/X (sg13g2_buf_1)
+   0.6622    6.7088 ^ hold313/X (sg13g2_dlygate4sd3_1)
+   0.0007    6.7095 ^ PRDATA[6] (out)
+             6.7095   data arrival time
+
+  20.0000   20.0000   clock apb_clock (rise edge)
+   0.0000   20.0000   clock network delay (propagated)
+  -0.2000   19.8000   clock uncertainty
+   0.0000   19.8000   clock reconvergence pessimism
+  -4.0000   15.8000   output external delay
+            15.8000   data required time
+-------------------------------------------------------------
+            15.8000   data required time
+            -6.7095   data arrival time
+-------------------------------------------------------------
+             9.0905   slack (MET)
+
+
+APB read offset 0x08
+Startpoint: _2606_ (rising edge-triggered flip-flop clocked by apb_clock)
+Endpoint: PRDATA[0] (output port clocked by apb_clock)
+Path Group: apb_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock apb_clock (rise edge)
+   0.0000    0.0000   clock source latency
+   0.0000    0.0000 ^ PCLK (in)
+   0.1343    0.1343 ^ clkbuf_0_PCLK/X (sg13g2_buf_16)
+   0.1623    0.2966 ^ clkbuf_4_2_0_PCLK/X (sg13g2_buf_8)
+   0.0021    0.2986 ^ _2606_/CLK (sg13g2_dfrbpq_1)
+   0.3670    0.6657 ^ _2606_/Q (sg13g2_dfrbpq_1)
+   0.4695    1.1352 ^ _1325_/X (sg13g2_xor2_1)
+   0.3097    1.4449 ^ _1326_/Y (sg13g2_xnor2_1)
+   0.2843    1.7292 ^ _1330_/Y (sg13g2_xnor2_1)
+   0.2711    2.0003 ^ _1396_/Y (sg13g2_xnor2_1)
+   0.3602    2.3605 ^ _1397_/X (sg13g2_xor2_1)
+   0.3428    2.7033 ^ fanout123/X (sg13g2_buf_1)
+   0.6123    3.3156 v _1429_/Y (sg13g2_nand4_1)
+   0.2425    3.5581 ^ _1451_/Y (sg13g2_nor2_1)
+   0.5754    4.1335 ^ _1452_/Y (sg13g2_xnor2_1)
+   0.3111    4.4446 ^ _1529_/Y (sg13g2_nor2b_1)
+   0.3222    4.7668 v _1530_/Y (sg13g2_nand3_1)
+   0.3266    5.0934 ^ _1534_/Y (sg13g2_nor4_1)
+   0.3057    5.3991 v _1540_/Y (sg13g2_nand4_1)
+   0.1435    5.5427 ^ _1541_/Y (sg13g2_nand3_1)
+   0.5984    6.1411 ^ hold282/X (sg13g2_dlygate4sd3_1)
+   0.1001    6.2412 v _1717_/Y (sg13g2_a21oi_1)
+   0.6189    6.8601 v hold283/X (sg13g2_dlygate4sd3_1)
+   0.1996    7.0598 v output73/X (sg13g2_buf_1)
+   0.0026    7.0623 v PRDATA[0] (out)
+             7.0623   data arrival time
+
+  20.0000   20.0000   clock apb_clock (rise edge)
+   0.0000   20.0000   clock network delay (propagated)
+  -0.2000   19.8000   clock uncertainty
+   0.0000   19.8000   clock reconvergence pessimism
+  -4.0000   15.8000   output external delay
+            15.8000   data required time
+-------------------------------------------------------------
+            15.8000   data required time
+            -7.0623   data arrival time
+-------------------------------------------------------------
+             8.7377   slack (MET)
+
+
+APB read offset 0x0C
+Startpoint: _2606_ (rising edge-triggered flip-flop clocked by apb_clock)
+Endpoint: PRDATA[2] (output port clocked by apb_clock)
+Path Group: apb_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock apb_clock (rise edge)
+   0.0000    0.0000   clock source latency
+   0.0000    0.0000 ^ PCLK (in)
+   0.1343    0.1343 ^ clkbuf_0_PCLK/X (sg13g2_buf_16)
+   0.1623    0.2966 ^ clkbuf_4_2_0_PCLK/X (sg13g2_buf_8)
+   0.0021    0.2986 ^ _2606_/CLK (sg13g2_dfrbpq_1)
+   0.3670    0.6657 ^ _2606_/Q (sg13g2_dfrbpq_1)
+   0.4695    1.1352 ^ _1325_/X (sg13g2_xor2_1)
+   0.3097    1.4449 ^ _1326_/Y (sg13g2_xnor2_1)
+   0.2843    1.7292 ^ _1330_/Y (sg13g2_xnor2_1)
+   0.2711    2.0003 ^ _1396_/Y (sg13g2_xnor2_1)
+   0.3602    2.3605 ^ _1397_/X (sg13g2_xor2_1)
+   0.3428    2.7033 ^ fanout123/X (sg13g2_buf_1)
+   0.6398    3.3431 v _1434_/Y (sg13g2_nand4_1)
+   0.3705    3.7136 ^ _1435_/Y (sg13g2_o21ai_1)
+   0.3972    4.1108 v _1437_/Y (sg13g2_nand2_1)
+   0.2052    4.3160 ^ _1738_/Y (sg13g2_a22oi_1)
+   0.6025    4.9185 ^ hold316/X (sg13g2_dlygate4sd3_1)
+   0.1562    5.0747 v _1739_/Y (sg13g2_a21oi_1)
+   0.6658    5.7405 v hold317/X (sg13g2_dlygate4sd3_1)
+   0.1106    5.8511 v output95/X (sg13g2_buf_1)
+   0.6924    6.5435 v hold318/X (sg13g2_dlygate4sd3_1)
+   0.0007    6.5442 v PRDATA[2] (out)
+             6.5442   data arrival time
+
+  20.0000   20.0000   clock apb_clock (rise edge)
+   0.0000   20.0000   clock network delay (propagated)
+  -0.2000   19.8000   clock uncertainty
+   0.0000   19.8000   clock reconvergence pessimism
+  -4.0000   15.8000   output external delay
+            15.8000   data required time
+-------------------------------------------------------------
+            15.8000   data required time
+            -6.5442   data arrival time
+-------------------------------------------------------------
+             9.2558   slack (MET)
+
+
+
+Variant compact
+OpenROAD dcf36133a369abc8f3c5e5738cd4d82e4903c0e0 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+APB read offset 0x00
+Startpoint: _2443_ (rising edge-triggered flip-flop clocked by apb_clock)
+Endpoint: PRDATA[31] (output port clocked by apb_clock)
+Path Group: apb_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock apb_clock (rise edge)
+   0.0000    0.0000   clock source latency
+   0.0000    0.0000 ^ PCLK (in)
+   0.1408    0.1408 ^ clkbuf_0_PCLK/X (sg13g2_buf_16)
+   0.1668    0.3076 ^ clkbuf_4_0_0_PCLK/X (sg13g2_buf_8)
+   0.0016    0.3092 ^ _2443_/CLK (sg13g2_dfrbpq_1)
+   0.3476    0.6568 ^ _2443_/Q (sg13g2_dfrbpq_1)
+   0.3868    1.0436 ^ _1244_/X (sg13g2_xor2_1)
+   0.4190    1.4626 ^ _1246_/Y (sg13g2_xnor2_1)
+   0.3864    1.8489 ^ _1251_/Y (sg13g2_xnor2_1)
+   0.4348    2.2837 ^ _1259_/Y (sg13g2_xnor2_1)
+   0.2633    2.5469 ^ _1431_/Y (sg13g2_xnor2_1)
+   0.2389    2.7858 ^ _1432_/Y (sg13g2_xnor2_1)
+   0.3767    3.1625 v _1434_/Y (sg13g2_xnor2_1)
+   1.8071    4.9696 ^ _1529_/Y (sg13g2_nor4_1)
+   0.3831    5.3527 v _1827_/Y (sg13g2_nand2_1)
+   0.6620    6.0147 ^ _1828_/Y (sg13g2_xnor2_1)
+   0.2727    6.2874 v _1829_/Y (sg13g2_a221oi_1)
+   0.6998    6.9872 v hold279/X (sg13g2_dlygate4sd3_1)
+   0.1549    7.1421 ^ _1830_/Y (sg13g2_nor2_1)
+   0.6683    7.8104 ^ hold280/X (sg13g2_dlygate4sd3_1)
+   0.1241    7.9345 ^ output97/X (sg13g2_buf_1)
+   0.6637    8.5983 ^ hold281/X (sg13g2_dlygate4sd3_1)
+   0.0007    8.5989 ^ PRDATA[31] (out)
+             8.5989   data arrival time
+
+  20.0000   20.0000   clock apb_clock (rise edge)
+   0.0000   20.0000   clock network delay (propagated)
+  -0.2000   19.8000   clock uncertainty
+   0.0000   19.8000   clock reconvergence pessimism
+  -4.0000   15.8000   output external delay
+            15.8000   data required time
+-------------------------------------------------------------
+            15.8000   data required time
+            -8.5989   data arrival time
+-------------------------------------------------------------
+             7.2011   slack (MET)
+
+
+APB read offset 0x04
+Startpoint: _2443_ (rising edge-triggered flip-flop clocked by apb_clock)
+Endpoint: PRDATA[31] (output port clocked by apb_clock)
+Path Group: apb_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock apb_clock (rise edge)
+   0.0000    0.0000   clock source latency
+   0.0000    0.0000 ^ PCLK (in)
+   0.1408    0.1408 ^ clkbuf_0_PCLK/X (sg13g2_buf_16)
+   0.1668    0.3076 ^ clkbuf_4_0_0_PCLK/X (sg13g2_buf_8)
+   0.0016    0.3092 ^ _2443_/CLK (sg13g2_dfrbpq_1)
+   0.3476    0.6568 ^ _2443_/Q (sg13g2_dfrbpq_1)
+   0.3868    1.0436 ^ _1244_/X (sg13g2_xor2_1)
+   0.4190    1.4626 ^ _1246_/Y (sg13g2_xnor2_1)
+   0.3864    1.8489 ^ _1251_/Y (sg13g2_xnor2_1)
+   0.4348    2.2837 ^ _1259_/Y (sg13g2_xnor2_1)
+   0.2633    2.5469 ^ _1431_/Y (sg13g2_xnor2_1)
+   0.2389    2.7858 ^ _1432_/Y (sg13g2_xnor2_1)
+   0.2637    3.0495 ^ _1433_/X (sg13g2_xor2_1)
+   0.2970    3.3465 ^ fanout115/X (sg13g2_buf_1)
+   1.3841    4.7306 v _1486_/Y (sg13g2_nand4_1)
+   0.3459    5.0766 ^ _1824_/Y (sg13g2_nor2_1)
+   0.3888    5.4654 ^ _1825_/X (sg13g2_xor2_1)
+   0.2148    5.6802 v _1829_/Y (sg13g2_a221oi_1)
+   0.6604    6.3406 v hold279/X (sg13g2_dlygate4sd3_1)
+   0.1549    6.4954 ^ _1830_/Y (sg13g2_nor2_1)
+   0.6683    7.1638 ^ hold280/X (sg13g2_dlygate4sd3_1)
+   0.1241    7.2879 ^ output97/X (sg13g2_buf_1)
+   0.6637    7.9516 ^ hold281/X (sg13g2_dlygate4sd3_1)
+   0.0007    7.9523 ^ PRDATA[31] (out)
+             7.9523   data arrival time
+
+  20.0000   20.0000   clock apb_clock (rise edge)
+   0.0000   20.0000   clock network delay (propagated)
+  -0.2000   19.8000   clock uncertainty
+   0.0000   19.8000   clock reconvergence pessimism
+  -4.0000   15.8000   output external delay
+            15.8000   data required time
+-------------------------------------------------------------
+            15.8000   data required time
+            -7.9523   data arrival time
+-------------------------------------------------------------
+             7.8477   slack (MET)
+
+
+APB read offset 0x08
+Startpoint: _2443_ (rising edge-triggered flip-flop clocked by apb_clock)
+Endpoint: PRDATA[0] (output port clocked by apb_clock)
+Path Group: apb_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock apb_clock (rise edge)
+   0.0000    0.0000   clock source latency
+   0.0000    0.0000 ^ PCLK (in)
+   0.1408    0.1408 ^ clkbuf_0_PCLK/X (sg13g2_buf_16)
+   0.1668    0.3076 ^ clkbuf_4_0_0_PCLK/X (sg13g2_buf_8)
+   0.0016    0.3092 ^ _2443_/CLK (sg13g2_dfrbpq_1)
+   0.3476    0.6568 ^ _2443_/Q (sg13g2_dfrbpq_1)
+   0.3868    1.0436 ^ _1244_/X (sg13g2_xor2_1)
+   0.4190    1.4626 ^ _1246_/Y (sg13g2_xnor2_1)
+   0.3864    1.8489 ^ _1251_/Y (sg13g2_xnor2_1)
+   0.4348    2.2837 ^ _1259_/Y (sg13g2_xnor2_1)
+   0.2633    2.5469 ^ _1431_/Y (sg13g2_xnor2_1)
+   0.2389    2.7858 ^ _1432_/Y (sg13g2_xnor2_1)
+   0.3767    3.1625 v _1434_/Y (sg13g2_xnor2_1)
+   1.8071    4.9696 ^ _1529_/Y (sg13g2_nor4_1)
+   0.4147    5.3843 v _1530_/Y (sg13g2_nand2_1)
+   0.5291    5.9133 v _1531_/Y (sg13g2_xnor2_1)
+   0.4455    6.3588 ^ _1575_/Y (sg13g2_nor4_1)
+   0.4748    6.8336 v _1580_/Y (sg13g2_nand4_1)
+   0.1737    7.0073 ^ _1581_/Y (sg13g2_nand3_1)
+   0.6104    7.6177 ^ hold273/X (sg13g2_dlygate4sd3_1)
+   0.0977    7.7154 v _1596_/Y (sg13g2_a21oi_1)
+   0.6563    8.3717 v hold274/X (sg13g2_dlygate4sd3_1)
+   0.1402    8.5119 v output73/X (sg13g2_buf_1)
+   0.7131    9.2250 v hold275/X (sg13g2_dlygate4sd3_1)
+   0.0012    9.2262 v PRDATA[0] (out)
+             9.2262   data arrival time
+
+  20.0000   20.0000   clock apb_clock (rise edge)
+   0.0000   20.0000   clock network delay (propagated)
+  -0.2000   19.8000   clock uncertainty
+   0.0000   19.8000   clock reconvergence pessimism
+  -4.0000   15.8000   output external delay
+            15.8000   data required time
+-------------------------------------------------------------
+            15.8000   data required time
+            -9.2262   data arrival time
+-------------------------------------------------------------
+             6.5738   slack (MET)
+
+
+APB read offset 0x0C
+Startpoint: _2443_ (rising edge-triggered flip-flop clocked by apb_clock)
+Endpoint: PRDATA[14] (output port clocked by apb_clock)
+Path Group: apb_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock apb_clock (rise edge)
+   0.0000    0.0000   clock source latency
+   0.0000    0.0000 ^ PCLK (in)
+   0.1408    0.1408 ^ clkbuf_0_PCLK/X (sg13g2_buf_16)
+   0.1668    0.3076 ^ clkbuf_4_0_0_PCLK/X (sg13g2_buf_8)
+   0.0016    0.3092 ^ _2443_/CLK (sg13g2_dfrbpq_1)
+   0.3476    0.6568 ^ _2443_/Q (sg13g2_dfrbpq_1)
+   0.3868    1.0436 ^ _1244_/X (sg13g2_xor2_1)
+   0.4190    1.4626 ^ _1246_/Y (sg13g2_xnor2_1)
+   0.3864    1.8489 ^ _1251_/Y (sg13g2_xnor2_1)
+   0.4348    2.2837 ^ _1259_/Y (sg13g2_xnor2_1)
+   0.2633    2.5469 ^ _1431_/Y (sg13g2_xnor2_1)
+   0.2389    2.7858 ^ _1432_/Y (sg13g2_xnor2_1)
+   0.3767    3.1625 v _1434_/Y (sg13g2_xnor2_1)
+   1.8071    4.9696 ^ _1529_/Y (sg13g2_nor4_1)
+   0.4147    5.3843 v _1530_/Y (sg13g2_nand2_1)
+   0.6355    6.0198 ^ _1531_/Y (sg13g2_xnor2_1)
+   0.3071    6.3269 v _1704_/Y (sg13g2_a221oi_1)
+   0.6912    7.0180 v hold349/X (sg13g2_dlygate4sd3_1)
+   0.1804    7.1984 ^ _1705_/Y (sg13g2_nor2_1)
+   0.7035    7.9019 ^ hold350/X (sg13g2_dlygate4sd3_1)
+   0.2270    8.1289 ^ output78/X (sg13g2_buf_1)
+   0.0012    8.1301 ^ PRDATA[14] (out)
+             8.1301   data arrival time
+
+  20.0000   20.0000   clock apb_clock (rise edge)
+   0.0000   20.0000   clock network delay (propagated)
+  -0.2000   19.8000   clock uncertainty
+   0.0000   19.8000   clock reconvergence pessimism
+  -4.0000   15.8000   output external delay
+            15.8000   data required time
+-------------------------------------------------------------
+            15.8000   data required time
+            -8.1301   data arrival time
+-------------------------------------------------------------
+             7.6699   slack (MET)
+
+

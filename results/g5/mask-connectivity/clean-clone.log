@@ -1,0 +1,44 @@
+c55dbe82c85ddf17fe56689a18a46a38b6d0ae50
+rakshak_chip.gds: OK
+rakshak_chip.odb: OK
+OpenROAD dcf36133a369abc8f3c5e5738cd4d82e4903c0e0 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[WARNING ORD-0039] .openroad ignored with -python
+Exported 80010 placed endpoints
+Probed 80010 endpoints across 1630 observed expected nets
+Missing endpoints: 0
+Endpoints spanning multiple components: 0
+Endpoints with unresolved hierarchical components: 0
+Expected nets split across components: 0
+Components with multiple expected nets: 0
+missing examples: []
+ambiguous examples: []
+split examples: []
+merged examples: []
+Probed 2 endpoints across 1 observed expected nets
+Missing endpoints: 0
+Endpoints spanning multiple components: 0
+Endpoints with unresolved hierarchical components: 0
+Expected nets split across components: 1
+Components with multiple expected nets: 0
+missing examples: []
+ambiguous examples: []
+split examples: ['_0001_']
+merged examples: []
+Confirmed the intended open control
+open control exit 1
+Probed 6 endpoints across 2 observed expected nets
+Missing endpoints: 0
+Endpoints spanning multiple components: 0
+Endpoints with unresolved hierarchical components: 0
+Expected nets split across components: 0
+Components with multiple expected nets: 1
+missing examples: []
+ambiguous examples: []
+split examples: []
+merged examples: [('DATA_PAD[0]', 'DATA_PAD[1]')]
+Confirmed the intended short control
+short control exit 1
+Replay endpoint and geometry CSVs are byte-identical to the initial outputs.

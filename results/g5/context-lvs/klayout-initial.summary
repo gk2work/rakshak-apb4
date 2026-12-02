@@ -1,0 +1,36 @@
+top-level LVS of rakshak_chip, klayout: FAIL
+circuit pairs: 49 Match, 2 Mismatch, 1 Skipped
+not matched: None: Circuits rakshak_chip and RAKSHAK_CHIP could not be compared because the following subcircuits failed to compare:n  A: sg13g2_Clamp_N8N8D,sg13g2_Clamp_P8N8Dn  B: SG13G2_CLAMP_N8N8D,SG13G2_CLAMP_P8N8D
+not matched: rakshak_chip / RAKSHAK_CHIP: Skipped, Circuits rakshak_chip and RAKSHAK_CHIP could not be compared because the following subcircuits failed to compare:   A: sg13g2_Clamp_N8N8D,sg13g2_Clamp_P8N8D   B: SG13G2_CLAMP_N8N8D,SG13G2_CLAMP_P8N8D
+not matched: sg13g2_Clamp_N8N8D / SG13G2_CLAMP_N8N8D: Mismatch
+not matched: sg13g2_Clamp_N8N8D: Net pad is not matching any net from reference netlist
+not matched: sg13g2_Clamp_N8N8D: Net pad is not matching any net from reference netlist
+not matched: sg13g2_Clamp_N8N8D: Net pad is not matching any net from reference netlist
+not matched: sg13g2_Clamp_N8N8D: Net pad is not matching any net from reference netlist
+not matched: sg13g2_Clamp_N8N8D: Net gate is not matching any net from reference netlist
+not matched: sg13g2_Clamp_N8N8D: Net iovss is not matching any net from reference netlist
+not matched: sg13g2_Clamp_N8N8D: No equivalent pin iovss from netlist found in reference netlist.nThis is an indication that additional physical connections are made to the subcircuit cell.
+not matched: sg13g2_Clamp_N8N8D: No equivalent pin pad from netlist found in reference netlist.nThis is an indication that additional physical connections are made to the subcircuit cell.
+not matched: sg13g2_Clamp_N8N8D: No equivalent pin pad from netlist found in reference netlist.nThis is an indication that additional physical connections are made to the subcircuit cell.
+not matched: sg13g2_Clamp_N8N8D: No equivalent pin pad from netlist found in reference netlist.nThis is an indication that additional physical connections are made to the subcircuit cell.
+not matched: sg13g2_Clamp_N8N8D: No equivalent pin pad from netlist found in reference netlist.nThis is an indication that additional physical connections are made to the subcircuit cell.
+not matched: sg13g2_Clamp_N8N8D: No equivalent pin gate from netlist found in reference netlist.nThis is an indication that additional physical connections are made to the subcircuit cell.
+not matched: sg13g2_Clamp_N8N8D: No equivalent pin GATE from reference netlist found in netlist.nThis is an indication that a physical connection is not made to the subcircuit.
+not matched: sg13g2_Clamp_N8N8D: No equivalent pin IOVSS from reference netlist found in netlist.nThis is an indication that a physical connection is not made to the subcircuit.
+not matched: sg13g2_Clamp_N8N8D: No equivalent pin PAD from reference netlist found in netlist.nThis is an indication that a physical connection is not made to the subcircuit.
+not matched: sg13g2_Clamp_P8N8D / SG13G2_CLAMP_P8N8D: Mismatch
+not matched: sg13g2_Clamp_P8N8D: Net pad is not matching any net from reference netlist
+not matched: sg13g2_Clamp_P8N8D: Net pad is not matching any net from reference netlist
+not matched: sg13g2_Clamp_P8N8D: Net pad is not matching any net from reference netlist
+not matched: sg13g2_Clamp_P8N8D: Net pad is not matching any net from reference netlist
+not matched: sg13g2_Clamp_P8N8D: Net gate is not matching any net from reference netlist
+not matched: sg13g2_Clamp_P8N8D: Net iovdd is not matching any net from reference netlist
+not matched: sg13g2_Clamp_P8N8D: No equivalent pin iovdd from netlist found in reference netlist.nThis is an indication that additional physical connections are made to the subcircuit cell.
+not matched: sg13g2_Clamp_P8N8D: No equivalent pin pad from netlist found in reference netlist.nThis is an indication that additional physical connections are made to the subcircuit cell.
+not matched: sg13g2_Clamp_P8N8D: No equivalent pin pad from netlist found in reference netlist.nThis is an indication that additional physical connections are made to the subcircuit cell.
+not matched: sg13g2_Clamp_P8N8D: No equivalent pin pad from netlist found in reference netlist.nThis is an indication that additional physical connections are made to the subcircuit cell.
+not matched: sg13g2_Clamp_P8N8D: No equivalent pin pad from netlist found in reference netlist.nThis is an indication that additional physical connections are made to the subcircuit cell.
+not matched: sg13g2_Clamp_P8N8D: No equivalent pin gate from netlist found in reference netlist.nThis is an indication that additional physical connections are made to the subcircuit cell.
+not matched: sg13g2_Clamp_P8N8D: No equivalent pin GATE from reference netlist found in netlist.nThis is an indication that a physical connection is not made to the subcircuit.
+not matched: sg13g2_Clamp_P8N8D: No equivalent pin IOVDD from reference netlist found in netlist.nThis is an indication that a physical connection is not made to the subcircuit.
+not matched: sg13g2_Clamp_P8N8D: No equivalent pin PAD from reference netlist found in netlist.nThis is an indication that a physical connection is not made to the subcircuit.

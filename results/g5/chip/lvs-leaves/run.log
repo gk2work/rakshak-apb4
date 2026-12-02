@@ -1,0 +1,30 @@
+sg13g2_inv_1 (-240,-220;1680,4170) 0.001
+sg13g2_DCNDiode (-2280,-2280;35340,12540) 0.001
+sg13g2_DCPDiode (-1840,-1840;34900,12100) 0.001
+sg13g2_inv_1 tool exit 0
+2026-12-02 01:49:32 +0000: Memory Usage (431248K) : [schematic_netlist] purge_nets: SKIPPED
+2026-12-02 01:49:32 +0000: Memory Usage (431248K) : [schematic_netlist] purge_devices: SKIPPED
+2026-12-02 01:49:32 +0000: Memory Usage (431248K) : Starting SG13G2 LVS Comparison in strict port mode.
+2026-12-02 01:49:32 +0000: Memory Usage (431248K) : flag_missing_ports enabled: missing/mislabeled top-level ports are treated as errors.
+2026-12-02 01:49:32 +0000: Memory Usage (431376K) : ==========================================
+2026-12-02 01:49:32 +0000: Memory Usage (431376K) : INFO : Congratulations! Netlists match.
+2026-12-02 01:49:32 +0000: Memory Usage (431376K) : ==========================================
+2026-12-02 01:49:32 +0000: Memory Usage (431376K) : LVS Total Run time 0.603812 seconds
+sg13g2_DCNDiode tool exit 0
+2026-12-02 01:49:33 +0000: Memory Usage (428624K) : [schematic_netlist] purge_nets: SKIPPED
+2026-12-02 01:49:33 +0000: Memory Usage (428624K) : [schematic_netlist] purge_devices: SKIPPED
+2026-12-02 01:49:33 +0000: Memory Usage (428624K) : Starting SG13G2 LVS Comparison in strict port mode.
+2026-12-02 01:49:33 +0000: Memory Usage (428624K) : flag_missing_ports enabled: missing/mislabeled top-level ports are treated as errors.
+2026-12-02 01:49:33 +0000: Memory Usage (428752K) : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-02 01:49:33 +0000: Memory Usage (428752K) : ERROR : Netlists don't match
+2026-12-02 01:49:33 +0000: Memory Usage (428752K) : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-02 01:49:33 +0000: Memory Usage (428752K) : LVS Total Run time 0.547371 seconds
+sg13g2_DCPDiode tool exit 0
+2026-12-02 01:49:35 +0000: Memory Usage (431040K) : [schematic_netlist] purge_nets: SKIPPED
+2026-12-02 01:49:35 +0000: Memory Usage (431040K) : [schematic_netlist] purge_devices: SKIPPED
+2026-12-02 01:49:35 +0000: Memory Usage (431040K) : Starting SG13G2 LVS Comparison in strict port mode.
+2026-12-02 01:49:35 +0000: Memory Usage (431040K) : flag_missing_ports enabled: missing/mislabeled top-level ports are treated as errors.
+2026-12-02 01:49:35 +0000: Memory Usage (431168K) : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-02 01:49:35 +0000: Memory Usage (431168K) : ERROR : Netlists don't match
+2026-12-02 01:49:35 +0000: Memory Usage (431168K) : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-02 01:49:35 +0000: Memory Usage (431168K) : LVS Total Run time 0.539897 seconds

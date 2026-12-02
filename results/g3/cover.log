@@ -1,0 +1,65 @@
+SBY 15:12:37 [build/g3-formal_prove] Removing directory '/local-review/Downloads/Rakshak/build/g3-formal_prove'.
+SBY 15:12:37 [build/g3-formal_cover] Removing directory '/local-review/Downloads/Rakshak/build/g3-formal_cover'.
+SBY 15:12:37 [build/g3-formal_cover] Copy '/local-review/Downloads/Rakshak/rtl/rakshak_apb_baseline.sv' to '/local-review/Downloads/Rakshak/build/g3-formal_cover/src/rakshak_apb_baseline.sv'.
+SBY 15:12:37 [build/g3-formal_cover] Copy '/local-review/Downloads/Rakshak/formal/baseline_formal.sv' to '/local-review/Downloads/Rakshak/build/g3-formal_cover/src/baseline_formal.sv'.
+SBY 15:12:37 [build/g3-formal_cover] engine_0: smtbmc z3
+SBY 15:12:37 [build/g3-formal_cover] base: starting process "cd build/g3-formal_cover/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 15:12:37 [build/g3-formal_cover] base: finished (returncode=0)
+SBY 15:12:37 [build/g3-formal_cover] prep: starting process "cd build/g3-formal_cover/model; yosys -ql design_prep.log design_prep.ys"
+SBY 15:12:37 [build/g3-formal_cover] prep: finished (returncode=0)
+SBY 15:12:37 [build/g3-formal_cover] smt2: starting process "cd build/g3-formal_cover/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY 15:12:37 [build/g3-formal_cover] smt2: finished (returncode=0)
+SBY 15:12:37 [build/g3-formal_cover] engine_0: starting process "cd build/g3-formal_cover; yosys-smtbmc -s z3 --presat -c --noprogress -t 12  --append 0 --dump-vcd engine_0/trace%.vcd --dump-yw engine_0/trace%.yw --dump-vlogtb engine_0/trace%_tb.v --dump-smtc engine_0/trace%.smtc model/design_smt2.smt2"
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Solver: z3
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Checking cover reachability in step 0..
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Reached cover statement in step 2 at baseline_formal: baseline_formal.sv:99.9-99.59 (_witness_.check_cover_baseline_formal_sv_99_127)
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at baseline_formal: baseline_formal.sv:96.9-96.53 (_witness_.check_cover_baseline_formal_sv_96_116)
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace1.vcd
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace1_tb.v
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace1.smtc
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace1.yw
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at baseline_formal: baseline_formal.sv:97.9-97.70 (_witness_.check_cover_baseline_formal_sv_97_119)
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace2.vcd
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace2_tb.v
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace2.smtc
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace2.yw
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at baseline_formal: baseline_formal.sv:98.9-98.51 (_witness_.check_cover_baseline_formal_sv_98_123)
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace3.vcd
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace3_tb.v
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace3.smtc
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace3.yw
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Checking cover reachability in step 5..
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Reached cover statement in step 5 at baseline_formal: baseline_formal.sv:95.9-95.45 (_witness_.check_cover_baseline_formal_sv_95_114)
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace4.vcd
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace4_tb.v
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace4.smtc
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace4.yw
+SBY 15:12:37 [build/g3-formal_cover] engine_0: ##   0:00:00  Status: passed
+SBY 15:12:37 [build/g3-formal_cover] engine_0: finished (returncode=0)
+SBY 15:12:37 [build/g3-formal_cover] engine_0: Status returned by engine: pass
+SBY 15:12:37 [build/g3-formal_cover] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 15:12:37 [build/g3-formal_cover] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 15:12:37 [build/g3-formal_cover] summary: engine_0 (smtbmc z3) returned pass
+SBY 15:12:37 [build/g3-formal_cover] summary: cover trace: build/g3-formal_cover/engine_0/trace0.vcd
+SBY 15:12:37 [build/g3-formal_cover] summary:   reached cover statement baseline_formal._witness_.check_cover_baseline_formal_sv_99_127 at baseline_formal.sv:99.9-99.59 step 2
+SBY 15:12:37 [build/g3-formal_cover] summary: cover trace: build/g3-formal_cover/engine_0/trace1.vcd
+SBY 15:12:37 [build/g3-formal_cover] summary:   reached cover statement baseline_formal._witness_.check_cover_baseline_formal_sv_96_116 at baseline_formal.sv:96.9-96.53 step 3
+SBY 15:12:37 [build/g3-formal_cover] summary: cover trace: build/g3-formal_cover/engine_0/trace2.vcd
+SBY 15:12:37 [build/g3-formal_cover] summary:   reached cover statement baseline_formal._witness_.check_cover_baseline_formal_sv_97_119 at baseline_formal.sv:97.9-97.70 step 3
+SBY 15:12:37 [build/g3-formal_cover] summary: cover trace: build/g3-formal_cover/engine_0/trace3.vcd
+SBY 15:12:37 [build/g3-formal_cover] summary:   reached cover statement baseline_formal._witness_.check_cover_baseline_formal_sv_98_123 at baseline_formal.sv:98.9-98.51 step 3
+SBY 15:12:37 [build/g3-formal_cover] summary: cover trace: build/g3-formal_cover/engine_0/trace4.vcd
+SBY 15:12:37 [build/g3-formal_cover] summary:   reached cover statement baseline_formal._witness_.check_cover_baseline_formal_sv_95_114 at baseline_formal.sv:95.9-95.45 step 5
+SBY 15:12:37 [build/g3-formal_cover] DONE (PASS, rc=0)

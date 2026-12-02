@@ -1,0 +1,9 @@
+Yosys 0.64 (git sha1 d8dab5b32666564eca8e18f412973853ce006e61, clang++ 21.0.0 -fPIC -O3)
+read_verilog -sv rtl/rakshak_apb_access.sv rtl/rakshak_hamming.sv rtl/rakshak_state_code.sv rtl/rakshak_apb_protected.sv; hierarchy -top rakshak_apb_protected -chparam VARIANT 0; synth -top rakshak_apb_protected -flatten; check -assert; write_json build/g4-audit-uniform.json
+PASS uniform: 104 independent Q outputs, APB-only production ports.
+read_verilog -sv rtl/rakshak_apb_access.sv rtl/rakshak_hamming.sv rtl/rakshak_state_code.sv rtl/rakshak_apb_protected.sv; hierarchy -top rakshak_apb_protected -chparam VARIANT 1; synth -top rakshak_apb_protected -flatten; check -assert; write_json build/g4-audit-tmr.json
+PASS tmr: 291 independent Q outputs, APB-only production ports.
+read_verilog -sv rtl/rakshak_apb_access.sv rtl/rakshak_hamming.sv rtl/rakshak_state_code.sv rtl/rakshak_apb_protected.sv; hierarchy -top rakshak_apb_protected -chparam VARIANT 2; synth -top rakshak_apb_protected -flatten; check -assert; write_json build/g4-audit-split.json
+PASS split: 109 independent Q outputs, APB-only production ports.
+read_verilog -sv rtl/rakshak_apb_access.sv rtl/rakshak_hamming.sv rtl/rakshak_state_code.sv rtl/rakshak_apb_protected.sv; hierarchy -top rakshak_apb_protected -chparam VARIANT 3; synth -top rakshak_apb_protected -flatten; check -assert; write_json build/g4-audit-compact.json
+PASS compact: 103 independent Q outputs, APB-only production ports.

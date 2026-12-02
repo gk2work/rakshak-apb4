@@ -1,0 +1,28 @@
+[tasks]
+uniform
+tmr
+split
+compact
+
+[options]
+mode bmc
+depth 1
+timeout 120
+
+[engines]
+smtbmc boolector
+
+[script]
+read -formal -sv rakshak_hamming.sv rakshak_state_code.sv state_code_formal.sv
+uniform: chparam -set VARIANT 0 state_code_formal
+tmr: chparam -set VARIANT 1 state_code_formal
+split: chparam -set VARIANT 2 state_code_formal
+compact: chparam -set VARIANT 3 state_code_formal
+prep -top state_code_formal -flatten
+techmap
+opt -full
+
+[files]
+rtl/rakshak_hamming.sv
+rtl/rakshak_state_code.sv
+formal/state_code_formal.sv

@@ -1,0 +1,1235 @@
+/local-review/bin/python sim/run_baseline.py verilator
+- V e r i l a t i o n   R e p o r t: Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905
+- Verilator: Built from 0.050 MB sources in 3 modules, into 0.061 MB in 6 C++ files needing 0.000 MB
+- Verilator: Walltime 0.035 s (elab=0.007, cvt=0.014, bld=0.000); cpu 0.016 s on 1 threads; allocated 10.984 MB
+c++  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=1 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension      -Os  -c -o verilator.o /local-review/lib/python3.12/site-packages/cocotb/share/lib/verilator/verilator.cpp
+c++ -Os  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=1 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension      -c -o verilated.o /opt/homebrew/Cellar/verilator/5.052/share/verilator/include/verilated.cpp
+c++ -Os  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=1 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension      -c -o verilated_dpi.o /opt/homebrew/Cellar/verilator/5.052/share/verilator/include/verilated_dpi.cpp
+c++ -Os  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=1 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension      -c -o verilated_vpi.o /opt/homebrew/Cellar/verilator/5.052/share/verilator/include/verilated_vpi.cpp
+c++ -Os  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=1 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension      -c -o verilated_threads.o /opt/homebrew/Cellar/verilator/5.052/share/verilator/include/verilated_threads.cpp
+python3 /opt/homebrew/Cellar/verilator/5.052/share/verilator/bin/verilator_includer -DVL_INCLUDE_OPT=include Vtop.cpp Vtop___024root__0.cpp Vtop__Dpi.cpp Vtop___024root__Slow.cpp Vtop___024root__0__Slow.cpp Vtop__Syms__Slow.cpp > Vtop__ALL.cpp
+c++ -Os  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=1 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension      -c -o Vtop__ALL.o Vtop__ALL.cpp
+c++  -Wl,-U,__Z15vl_time_stamp64v,-U,__Z13sc_time_stampv,-U,_vlog_startup_routines   -rdynamic verilator.o verilated.o verilated_dpi.o verilated_vpi.o verilated_threads.o Vtop__ALL.a   -Wl,-rpath,/local-review/lib/python3.12/site-packages/cocotb/libs -L/local-review/lib/python3.12/site-packages/cocotb/libs -lcocotbvpi_verilator  -pthread -lpthread -ldl   -o rakshak_apb_baseline
+rm Vtop__ALL.verilator_deplist.tmp
+     -.--ns INFO     gpi                                ..mbed/gpi_embed.cpp:94   in _embed_init_python              Using Python 3.12.10 interpreter at /local-review/bin/python
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:79   in gpi_print_registered_impl       VPI registered
+     0.00ns INFO     cocotb                             Running on Verilator version 5.052 2026-09-05
+     0.00ns INFO     cocotb                             Seeding Python random module with supplied seed 20261201
+     0.00ns INFO     cocotb                             Initialized cocotb v2.0.1 from /local-review/lib/python3.12/site-packages/cocotb
+     0.00ns INFO     cocotb.regression                  pytest not found, install it to enable better AssertionError messages
+     0.00ns INFO     cocotb                             Running tests
+     0.00ns INFO     cocotb.regression                  running test_baseline.map_reset_and_traffic (1/2)
+ 22220.00ns INFO     cocotb.rakshak_apb_baseline        Checked 1109 APB completions with seed 20261201
+ 22220.00ns INFO     cocotb.regression                  test_baseline.map_reset_and_traffic passed
+ 22220.00ns INFO     cocotb.regression                  running test_baseline.counter_wrap_from_preloaded_state (2/2)
+ 22290.00ns INFO     cocotb.regression                  test_baseline.counter_wrap_from_preloaded_state passed
+ 22290.00ns INFO     cocotb.regression                  *********************************************************************************************************
+                                                        ** TEST                                             STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        *********************************************************************************************************
+                                                        ** test_baseline.map_reset_and_traffic               PASS       22220.00           0.07     308752.09  **
+                                                        ** test_baseline.counter_wrap_from_preloaded_state   PASS          70.00           0.00     282308.92  **
+                                                        *********************************************************************************************************
+                                                        ** TESTS=2 PASS=2 FAIL=0 SKIP=0                                 22290.00           0.07     303508.83  **
+                                                        *********************************************************************************************************
+- :0: Verilog $finish
+/local-review/bin/python sim/run_baseline.py icarus
+     -.--ns INFO     gpi                                ..mbed/gpi_embed.cpp:94   in _embed_init_python              Using Python 3.12.10 interpreter at /local-review/bin/python
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:79   in gpi_print_registered_impl       VPI registered
+     0.00ns INFO     cocotb                             Running on Icarus Verilog version 12.0 (stable)
+     0.00ns INFO     cocotb                             Seeding Python random module with supplied seed 20261201
+     0.00ns INFO     cocotb                             Initialized cocotb v2.0.1 from /local-review/lib/python3.12/site-packages/cocotb
+     0.00ns INFO     cocotb.regression                  pytest not found, install it to enable better AssertionError messages
+     0.00ns INFO     cocotb                             Running tests
+     0.00ns INFO     cocotb.regression                  running test_baseline.map_reset_and_traffic (1/2)
+ 22220.00ns INFO     cocotb.rakshak_apb_baseline        Checked 1109 APB completions with seed 20261201
+ 22220.00ns INFO     cocotb.regression                  test_baseline.map_reset_and_traffic passed
+ 22220.00ns INFO     cocotb.regression                  running test_baseline.counter_wrap_from_preloaded_state (2/2)
+ 22290.00ns INFO     cocotb.regression                  test_baseline.counter_wrap_from_preloaded_state passed
+ 22290.00ns INFO     cocotb.regression                  *********************************************************************************************************
+                                                        ** TEST                                             STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        *********************************************************************************************************
+                                                        ** test_baseline.map_reset_and_traffic               PASS       22220.00           0.10     230209.21  **
+                                                        ** test_baseline.counter_wrap_from_preloaded_state   PASS          70.00           0.00     199457.39  **
+                                                        *********************************************************************************************************
+                                                        ** TESTS=2 PASS=2 FAIL=0 SKIP=0                                 22290.00           0.10     228105.37  **
+                                                        *********************************************************************************************************
+mkdir -p build
+sby -f --prefix build/g3-formal formal/baseline.sby
+SBY 21:03:51 [build/g3-formal_prove] Removing directory '/local-review/source/build/g3-formal_prove'.
+SBY 21:03:51 [build/g3-formal_prove] Copy '/local-review/source/rtl/rakshak_apb_access.sv' to '/local-review/source/build/g3-formal_prove/src/rakshak_apb_access.sv'.
+SBY 21:03:51 [build/g3-formal_prove] Copy '/local-review/source/rtl/rakshak_apb_baseline.sv' to '/local-review/source/build/g3-formal_prove/src/rakshak_apb_baseline.sv'.
+SBY 21:03:51 [build/g3-formal_prove] Copy '/local-review/source/formal/baseline_formal.sv' to '/local-review/source/build/g3-formal_prove/src/baseline_formal.sv'.
+SBY 21:03:51 [build/g3-formal_prove] engine_0: smtbmc z3
+SBY 21:03:51 [build/g3-formal_cover] Removing directory '/local-review/source/build/g3-formal_cover'.
+SBY 21:03:51 [build/g3-formal_cover] Copy '/local-review/source/rtl/rakshak_apb_access.sv' to '/local-review/source/build/g3-formal_cover/src/rakshak_apb_access.sv'.
+SBY 21:03:51 [build/g3-formal_cover] Copy '/local-review/source/rtl/rakshak_apb_baseline.sv' to '/local-review/source/build/g3-formal_cover/src/rakshak_apb_baseline.sv'.
+SBY 21:03:51 [build/g3-formal_cover] Copy '/local-review/source/formal/baseline_formal.sv' to '/local-review/source/build/g3-formal_cover/src/baseline_formal.sv'.
+SBY 21:03:51 [build/g3-formal_cover] engine_0: smtbmc z3
+SBY 21:03:51 [build/g3-formal_prove] base: starting process "cd build/g3-formal_prove/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 21:03:51 [build/g3-formal_cover] base: starting process "cd build/g3-formal_cover/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 21:03:51 [build/g3-formal_cover] base: finished (returncode=0)
+SBY 21:03:51 [build/g3-formal_cover] prep: starting process "cd build/g3-formal_cover/model; yosys -ql design_prep.log design_prep.ys"
+SBY 21:03:51 [build/g3-formal_prove] base: finished (returncode=0)
+SBY 21:03:51 [build/g3-formal_prove] prep: starting process "cd build/g3-formal_prove/model; yosys -ql design_prep.log design_prep.ys"
+SBY 21:03:51 [build/g3-formal_cover] prep: finished (returncode=0)
+SBY 21:03:51 [build/g3-formal_cover] smt2: starting process "cd build/g3-formal_cover/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY 21:03:51 [build/g3-formal_prove] prep: finished (returncode=0)
+SBY 21:03:51 [build/g3-formal_prove] smt2: starting process "cd build/g3-formal_prove/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY 21:03:51 [build/g3-formal_cover] smt2: finished (returncode=0)
+SBY 21:03:51 [build/g3-formal_cover] engine_0: starting process "cd build/g3-formal_cover; yosys-smtbmc -s z3 --presat -c --noprogress -t 12  --append 0 --dump-vcd engine_0/trace%.vcd --dump-yw engine_0/trace%.yw --dump-vlogtb engine_0/trace%_tb.v --dump-smtc engine_0/trace%.smtc model/design_smt2.smt2"
+SBY 21:03:51 [build/g3-formal_prove] smt2: finished (returncode=0)
+SBY 21:03:51 [build/g3-formal_prove] engine_0.basecase: starting process "cd build/g3-formal_prove; yosys-smtbmc -s z3 --presat --noprogress -t 12  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2"
+SBY 21:03:51 [build/g3-formal_cover] engine_0: ##   0:00:00  Solver: z3
+SBY 21:03:51 [build/g3-formal_prove] engine_0.induction: starting process "cd build/g3-formal_prove; yosys-smtbmc -s z3 --presat -i --noprogress -t 12  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2"
+SBY 21:03:51 [build/g3-formal_prove] engine_0.basecase: ##   0:00:00  Solver: z3
+SBY 21:03:51 [build/g3-formal_cover] engine_0: ##   0:00:00  Checking cover reachability in step 0..
+SBY 21:03:51 [build/g3-formal_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY 21:03:51 [build/g3-formal_cover] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY 21:03:51 [build/g3-formal_cover] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY 21:03:51 [build/g3-formal_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY 21:03:51 [build/g3-formal_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 1..
+SBY 21:03:51 [build/g3-formal_cover] engine_0: ##   0:00:00  Reached cover statement in step 2 at baseline_formal: baseline_formal.sv:99.9-99.59 (_witness_.check_cover_baseline_formal_sv_99_127)
+SBY 21:03:51 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+SBY 21:03:51 [build/g3-formal_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 1..
+SBY 21:03:51 [build/g3-formal_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 2..
+SBY 21:03:51 [build/g3-formal_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 2..
+SBY 21:03:51 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+SBY 21:03:51 [build/g3-formal_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 3..
+SBY 21:03:51 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+SBY 21:03:51 [build/g3-formal_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 3..
+SBY 21:03:51 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+SBY 21:03:51 [build/g3-formal_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 4..
+SBY 21:03:51 [build/g3-formal_cover] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY 21:03:51 [build/g3-formal_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 21:03:51 [build/g3-formal_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 4..
+SBY 21:03:51 [build/g3-formal_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at baseline_formal: baseline_formal.sv:98.9-98.51 (_witness_.check_cover_baseline_formal_sv_98_123)
+SBY 21:03:51 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace1.vcd
+SBY 21:03:51 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace1_tb.v
+SBY 21:03:51 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace1.smtc
+SBY 21:03:51 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace1.yw
+SBY 21:03:51 [build/g3-formal_prove] engine_0.induction: ##   0:00:00  Solver: z3
+SBY 21:03:51 [build/g3-formal_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 21:03:51 [build/g3-formal_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 5..
+SBY 21:03:51 [build/g3-formal_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at baseline_formal: baseline_formal.sv:96.9-96.53 (_witness_.check_cover_baseline_formal_sv_96_116)
+SBY 21:03:51 [build/g3-formal_prove] engine_0.induction: ##   0:00:00  Trying induction in step 12..
+SBY 21:03:51 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace2.vcd
+SBY 21:03:51 [build/g3-formal_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 5..
+SBY 21:03:52 [build/g3-formal_prove] engine_0.induction: ##   0:00:00  Trying induction in step 11..
+SBY 21:03:52 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace2_tb.v
+SBY 21:03:52 [build/g3-formal_prove] engine_0.induction: ##   0:00:00  Trying induction in step 10..
+SBY 21:03:52 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace2.smtc
+SBY 21:03:52 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace2.yw
+SBY 21:03:52 [build/g3-formal_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 21:03:52 [build/g3-formal_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at baseline_formal: baseline_formal.sv:97.9-97.70 (_witness_.check_cover_baseline_formal_sv_97_119)
+SBY 21:03:52 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace3.vcd
+SBY 21:03:52 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace3_tb.v
+SBY 21:03:52 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace3.smtc
+SBY 21:03:52 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace3.yw
+SBY 21:03:52 [build/g3-formal_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 21:03:52 [build/g3-formal_cover] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY 21:03:52 [build/g3-formal_cover] engine_0: ##   0:00:00  Checking cover reachability in step 5..
+SBY 21:03:52 [build/g3-formal_cover] engine_0: ##   0:00:00  Reached cover statement in step 5 at baseline_formal: baseline_formal.sv:95.9-95.45 (_witness_.check_cover_baseline_formal_sv_95_114)
+SBY 21:03:52 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace4.vcd
+SBY 21:03:52 [build/g3-formal_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 6..
+SBY 21:03:52 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace4_tb.v
+SBY 21:03:52 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace4.smtc
+SBY 21:03:52 [build/g3-formal_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace4.yw
+SBY 21:03:52 [build/g3-formal_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 6..
+SBY 21:03:52 [build/g3-formal_cover] engine_0: ##   0:00:00  Status: passed
+SBY 21:03:52 [build/g3-formal_cover] engine_0: finished (returncode=0)
+SBY 21:03:52 [build/g3-formal_cover] engine_0: Status returned by engine: pass
+SBY 21:03:52 [build/g3-formal_cover] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 21:03:52 [build/g3-formal_cover] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 21:03:52 [build/g3-formal_cover] summary: engine_0 (smtbmc z3) returned pass
+SBY 21:03:52 [build/g3-formal_cover] summary: cover trace: build/g3-formal_cover/engine_0/trace0.vcd
+SBY 21:03:52 [build/g3-formal_cover] summary:   reached cover statement baseline_formal._witness_.check_cover_baseline_formal_sv_99_127 at baseline_formal.sv:99.9-99.59 step 2
+SBY 21:03:52 [build/g3-formal_cover] summary: cover trace: build/g3-formal_cover/engine_0/trace1.vcd
+SBY 21:03:52 [build/g3-formal_cover] summary:   reached cover statement baseline_formal._witness_.check_cover_baseline_formal_sv_98_123 at baseline_formal.sv:98.9-98.51 step 3
+SBY 21:03:52 [build/g3-formal_cover] summary: cover trace: build/g3-formal_cover/engine_0/trace2.vcd
+SBY 21:03:52 [build/g3-formal_cover] summary:   reached cover statement baseline_formal._witness_.check_cover_baseline_formal_sv_96_116 at baseline_formal.sv:96.9-96.53 step 3
+SBY 21:03:52 [build/g3-formal_cover] summary: cover trace: build/g3-formal_cover/engine_0/trace3.vcd
+SBY 21:03:52 [build/g3-formal_cover] summary:   reached cover statement baseline_formal._witness_.check_cover_baseline_formal_sv_97_119 at baseline_formal.sv:97.9-97.70 step 3
+SBY 21:03:52 [build/g3-formal_cover] summary: cover trace: build/g3-formal_cover/engine_0/trace4.vcd
+SBY 21:03:52 [build/g3-formal_cover] summary:   reached cover statement baseline_formal._witness_.check_cover_baseline_formal_sv_95_114 at baseline_formal.sv:95.9-95.45 step 5
+SBY 21:03:52 [build/g3-formal_cover] DONE (PASS, rc=0)
+SBY 21:03:52 [build/g3-formal_prove] engine_0.induction: ##   0:00:00  Temporal induction successful.
+SBY 21:03:52 [build/g3-formal_prove] engine_0.induction: ##   0:00:00  Status: passed
+SBY 21:03:52 [build/g3-formal_prove] engine_0.induction: finished (returncode=0)
+SBY 21:03:52 [build/g3-formal_prove] engine_0.induction: Status returned by engine for induction: pass
+SBY 21:03:52 [build/g3-formal_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 7..
+SBY 21:03:52 [build/g3-formal_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 7..
+SBY 21:03:52 [build/g3-formal_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 8..
+SBY 21:03:52 [build/g3-formal_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 8..
+SBY 21:03:52 [build/g3-formal_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 9..
+SBY 21:03:52 [build/g3-formal_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 9..
+SBY 21:03:52 [build/g3-formal_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 10..
+SBY 21:03:52 [build/g3-formal_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 10..
+SBY 21:03:52 [build/g3-formal_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 11..
+SBY 21:03:52 [build/g3-formal_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 11..
+SBY 21:03:52 [build/g3-formal_prove] engine_0.basecase: ##   0:00:01  Status: passed
+SBY 21:03:52 [build/g3-formal_prove] engine_0.basecase: finished (returncode=0)
+SBY 21:03:52 [build/g3-formal_prove] engine_0.basecase: Status returned by engine for basecase: pass
+SBY 21:03:52 [build/g3-formal_prove] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:01 (1)
+SBY 21:03:52 [build/g3-formal_prove] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:01 (1)
+SBY 21:03:52 [build/g3-formal_prove] summary: engine_0 (smtbmc z3) returned pass for basecase
+SBY 21:03:52 [build/g3-formal_prove] summary: engine_0 (smtbmc z3) returned pass for induction
+SBY 21:03:52 [build/g3-formal_prove] summary: engine_0 did not produce any traces
+SBY 21:03:52 [build/g3-formal_prove] summary: successful proof by k-induction.
+SBY 21:03:52 [build/g3-formal_prove] DONE (PASS, rc=0)
+PYTHON="/local-review/bin/python" SBY="sby" ./formal/check_baseline_mutation.sh
+SBY 21:03:53 [proof] Copy '/local-review/source/build/g3-mutation.3OiDpj/rtl/rakshak_apb_access.sv' to '/local-review/source/build/g3-mutation.3OiDpj/proof/src/rakshak_apb_access.sv'.
+SBY 21:03:53 [proof] Copy '/local-review/source/build/g3-mutation.3OiDpj/rtl/rakshak_apb_baseline.sv' to '/local-review/source/build/g3-mutation.3OiDpj/proof/src/rakshak_apb_baseline.sv'.
+SBY 21:03:53 [proof] Copy '/local-review/source/build/g3-mutation.3OiDpj/formal/baseline_formal.sv' to '/local-review/source/build/g3-mutation.3OiDpj/proof/src/baseline_formal.sv'.
+SBY 21:03:53 [proof] engine_0: smtbmc z3
+SBY 21:03:53 [proof] base: starting process "cd proof/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 21:03:53 [proof] base: finished (returncode=0)
+SBY 21:03:53 [proof] prep: starting process "cd proof/model; yosys -ql design_prep.log design_prep.ys"
+SBY 21:03:53 [proof] prep: finished (returncode=0)
+SBY 21:03:53 [proof] smt2: starting process "cd proof/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY 21:03:53 [proof] smt2: finished (returncode=0)
+SBY 21:03:53 [proof] engine_0.basecase: starting process "cd proof; yosys-smtbmc -s z3 --presat --noprogress -t 12  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2"
+SBY 21:03:53 [proof] engine_0.induction: starting process "cd proof; yosys-smtbmc -s z3 --presat -i --noprogress -t 12  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2"
+SBY 21:03:53 [proof] engine_0.basecase: ##   0:00:00  Solver: z3
+SBY 21:03:53 [proof] engine_0.induction: ##   0:00:00  Solver: z3
+SBY 21:03:53 [proof] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY 21:03:53 [proof] engine_0.induction: ##   0:00:00  Trying induction in step 12..
+SBY 21:03:53 [proof] engine_0.induction: ##   0:00:00  Trying induction in step 11..
+SBY 21:03:53 [proof] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY 21:03:53 [proof] engine_0.induction: ##   0:00:00  Trying induction in step 10..
+SBY 21:03:53 [proof] engine_0.basecase: ##   0:00:00  Checking assumptions in step 1..
+SBY 21:03:53 [proof] engine_0.basecase: ##   0:00:00  Checking assertions in step 1..
+SBY 21:03:53 [proof] engine_0.basecase: ##   0:00:00  Checking assumptions in step 2..
+SBY 21:03:53 [proof] engine_0.basecase: ##   0:00:00  Checking assertions in step 2..
+SBY 21:03:53 [proof] engine_0.basecase: ##   0:00:00  BMC failed!
+SBY 21:03:53 [proof] engine_0.basecase: ##   0:00:00  Assert failed in baseline_formal: baseline_formal.sv:83.9-83.51 (_witness_.check_assert_baseline_formal_sv_83_94)
+SBY 21:03:53 [proof] engine_0.basecase: ##   0:00:00  Writing trace to VCD file: engine_0/trace.vcd
+SBY 21:03:53 [proof] engine_0.basecase: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace_tb.v
+SBY 21:03:53 [proof] engine_0.induction: ##   0:00:00  Trying induction in step 9..
+SBY 21:03:53 [proof] engine_0.basecase: ##   0:00:00  Writing trace to constraints file: engine_0/trace.smtc
+SBY 21:03:53 [proof] engine_0.basecase: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace.yw
+SBY 21:03:53 [proof] engine_0.basecase: ##   0:00:00  Status: failed
+SBY 21:03:53 [proof] engine_0.induction: ##   0:00:00  Trying induction in step 8..
+SBY 21:03:53 [proof] engine_0.basecase: finished (returncode=1)
+SBY 21:03:53 [proof] engine_0.basecase: Status returned by engine for basecase: FAIL
+SBY 21:03:53 [proof] engine_0.induction: terminating process
+SBY 21:03:53 [proof] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 21:03:53 [proof] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 21:03:53 [proof] summary: engine_0 (smtbmc z3) returned FAIL for basecase
+SBY 21:03:53 [proof] summary: counterexample trace [basecase]: proof/engine_0/trace.vcd
+SBY 21:03:53 [proof] summary:   failed assertion baseline_formal._witness_.check_assert_baseline_formal_sv_83_94 at baseline_formal.sv:83.9-83.51 step 2
+SBY 21:03:53 [proof] DONE (FAIL, rc=2)
+SBY 21:03:53 The following tasks failed: ['prove']
+Expected early-commit mutation counterexample in /local-review/source/build/g3-mutation.3OiDpj/proof/engine_0/trace.vcd
+for variant in uniform tmr split compact; do /local-review/bin/python sim/run_protected.py "$variant" || exit; done
+- V e r i l a t i o n   R e p o r t: Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905
+- Verilator: Built from 0.096 MB sources in 5 modules, into 0.371 MB in 6 C++ files needing 0.000 MB
+- Verilator: Walltime 0.084 s (elab=0.052, cvt=0.026, bld=0.000); cpu 0.083 s on 1 threads; allocated 15.000 MB
+c++  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=1 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension      -Os  -c -o verilator.o /local-review/lib/python3.12/site-packages/cocotb/share/lib/verilator/verilator.cpp
+c++ -Os  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=1 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension      -c -o verilated.o /opt/homebrew/Cellar/verilator/5.052/share/verilator/include/verilated.cpp
+c++ -Os  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=1 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension      -c -o verilated_dpi.o /opt/homebrew/Cellar/verilator/5.052/share/verilator/include/verilated_dpi.cpp
+c++ -Os  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=1 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension      -c -o verilated_vpi.o /opt/homebrew/Cellar/verilator/5.052/share/verilator/include/verilated_vpi.cpp
+c++ -Os  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=1 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension      -c -o verilated_threads.o /opt/homebrew/Cellar/verilator/5.052/share/verilator/include/verilated_threads.cpp
+python3 /opt/homebrew/Cellar/verilator/5.052/share/verilator/bin/verilator_includer -DVL_INCLUDE_OPT=include Vtop.cpp Vtop___024root__0.cpp Vtop__Dpi.cpp Vtop___024root__Slow.cpp Vtop___024root__0__Slow.cpp Vtop__Syms__Slow.cpp > Vtop__ALL.cpp
+c++ -Os  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=1 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension      -c -o Vtop__ALL.o Vtop__ALL.cpp
+c++  -Wl,-U,__Z15vl_time_stamp64v,-U,__Z13sc_time_stampv,-U,_vlog_startup_routines   -rdynamic verilator.o verilated.o verilated_dpi.o verilated_vpi.o verilated_threads.o Vtop__ALL.a   -Wl,-rpath,/local-review/lib/python3.12/site-packages/cocotb/libs -L/local-review/lib/python3.12/site-packages/cocotb/libs -lcocotbvpi_verilator  -pthread -lpthread -ldl   -o rakshak_apb_protected
+rm Vtop__ALL.verilator_deplist.tmp
+     -.--ns INFO     gpi                                ..mbed/gpi_embed.cpp:94   in _embed_init_python              Using Python 3.12.10 interpreter at /local-review/bin/python
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:79   in gpi_print_registered_impl       VPI registered
+     0.00ns INFO     cocotb                             Running on Verilator version 5.052 2026-09-05
+     0.00ns INFO     cocotb                             Seeding Python random module with supplied seed 20261201
+     0.00ns INFO     cocotb                             Initialized cocotb v2.0.1 from /local-review/lib/python3.12/site-packages/cocotb
+     0.00ns INFO     cocotb.regression                  pytest not found, install it to enable better AssertionError messages
+     0.00ns INFO     cocotb                             Running tests
+     0.00ns INFO     cocotb.regression                  running test_protected.all_sites_and_phases (1/2)
+ 59280.00ns INFO     cocotb.rakshak_apb_protected       Checked 2704 APB completions and 1456 injections across 104 sites
+ 59280.00ns INFO     cocotb.regression                  test_protected.all_sites_and_phases passed
+ 59280.00ns INFO     cocotb.regression                  running test_protected.matched_fault_free_traffic (2/2)
+ 79850.00ns INFO     cocotb.rakshak_apb_protected       Checked 1028 fault-free APB completions with seed 20261201
+ 79850.00ns INFO     cocotb.regression                  test_protected.matched_fault_free_traffic passed
+ 79850.00ns INFO     cocotb.regression                  ***************************************************************************************************
+                                                        ** TEST                                       STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        ***************************************************************************************************
+                                                        ** test_protected.all_sites_and_phases         PASS       59280.00           0.20     300323.40  **
+                                                        ** test_protected.matched_fault_free_traffic   PASS       20570.00           0.09     239497.54  **
+                                                        ***************************************************************************************************
+                                                        ** TESTS=2 PASS=2 FAIL=0 SKIP=0                           79850.00           0.28     280743.71  **
+                                                        ***************************************************************************************************
+- :0: Verilog $finish
+- V e r i l a t i o n   R e p o r t: Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905
+- Verilator: Built from 0.096 MB sources in 5 modules, into 0.123 MB in 6 C++ files needing 0.000 MB
+- Verilator: Walltime 0.014 s (elab=0.001, cvt=0.007, bld=0.000); cpu 0.014 s on 1 threads; allocated 12.328 MB
+c++  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=1 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension      -Os  -c -o verilator.o /local-review/lib/python3.12/site-packages/cocotb/share/lib/verilator/verilator.cpp
+c++ -Os  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=1 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension      -c -o verilated.o /opt/homebrew/Cellar/verilator/5.052/share/verilator/include/verilated.cpp
+c++ -Os  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=1 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension      -c -o verilated_dpi.o /opt/homebrew/Cellar/verilator/5.052/share/verilator/include/verilated_dpi.cpp
+c++ -Os  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=1 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension      -c -o verilated_vpi.o /opt/homebrew/Cellar/verilator/5.052/share/verilator/include/verilated_vpi.cpp
+c++ -Os  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=1 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension      -c -o verilated_threads.o /opt/homebrew/Cellar/verilator/5.052/share/verilator/include/verilated_threads.cpp
+python3 /opt/homebrew/Cellar/verilator/5.052/share/verilator/bin/verilator_includer -DVL_INCLUDE_OPT=include Vtop.cpp Vtop___024root__0.cpp Vtop__Dpi.cpp Vtop___024root__Slow.cpp Vtop___024root__0__Slow.cpp Vtop__Syms__Slow.cpp > Vtop__ALL.cpp
+c++ -Os  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=1 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension      -c -o Vtop__ALL.o Vtop__ALL.cpp
+c++  -Wl,-U,__Z15vl_time_stamp64v,-U,__Z13sc_time_stampv,-U,_vlog_startup_routines   -rdynamic verilator.o verilated.o verilated_dpi.o verilated_vpi.o verilated_threads.o Vtop__ALL.a   -Wl,-rpath,/local-review/lib/python3.12/site-packages/cocotb/libs -L/local-review/lib/python3.12/site-packages/cocotb/libs -lcocotbvpi_verilator  -pthread -lpthread -ldl   -o rakshak_apb_protected
+rm Vtop__ALL.verilator_deplist.tmp
+     -.--ns INFO     gpi                                ..mbed/gpi_embed.cpp:94   in _embed_init_python              Using Python 3.12.10 interpreter at /local-review/bin/python
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:79   in gpi_print_registered_impl       VPI registered
+     0.00ns INFO     cocotb                             Running on Verilator version 5.052 2026-09-05
+     0.00ns INFO     cocotb                             Seeding Python random module with supplied seed 20261201
+     0.00ns INFO     cocotb                             Initialized cocotb v2.0.1 from /local-review/lib/python3.12/site-packages/cocotb
+     0.00ns INFO     cocotb.regression                  pytest not found, install it to enable better AssertionError messages
+     0.00ns INFO     cocotb                             Running tests
+     0.00ns INFO     cocotb.regression                  running test_protected.all_sites_and_phases (1/2)
+165870.00ns INFO     cocotb.rakshak_apb_protected       Checked 7566 APB completions and 4074 injections across 291 sites
+165870.00ns INFO     cocotb.regression                  test_protected.all_sites_and_phases passed
+165870.00ns INFO     cocotb.regression                  running test_protected.matched_fault_free_traffic (2/2)
+186440.00ns INFO     cocotb.rakshak_apb_protected       Checked 1028 fault-free APB completions with seed 20261201
+186440.00ns INFO     cocotb.regression                  test_protected.matched_fault_free_traffic passed
+186440.00ns INFO     cocotb.regression                  ***************************************************************************************************
+                                                        ** TEST                                       STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        ***************************************************************************************************
+                                                        ** test_protected.all_sites_and_phases         PASS      165870.00           0.49     335222.90  **
+                                                        ** test_protected.matched_fault_free_traffic   PASS       20570.00           0.06     329974.69  **
+                                                        ***************************************************************************************************
+                                                        ** TESTS=2 PASS=2 FAIL=0 SKIP=0                          186440.00           0.56     333960.14  **
+                                                        ***************************************************************************************************
+- :0: Verilog $finish
+- V e r i l a t i o n   R e p o r t: Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905
+- Verilator: Built from 0.096 MB sources in 5 modules, into 0.431 MB in 6 C++ files needing 0.000 MB
+- Verilator: Walltime 0.069 s (elab=0.034, cvt=0.029, bld=0.000); cpu 0.068 s on 1 threads; allocated 14.750 MB
+c++  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=1 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension      -Os  -c -o verilator.o /local-review/lib/python3.12/site-packages/cocotb/share/lib/verilator/verilator.cpp
+c++ -Os  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=1 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension      -c -o verilated.o /opt/homebrew/Cellar/verilator/5.052/share/verilator/include/verilated.cpp
+c++ -Os  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=1 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension      -c -o verilated_dpi.o /opt/homebrew/Cellar/verilator/5.052/share/verilator/include/verilated_dpi.cpp
+c++ -Os  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=1 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension      -c -o verilated_vpi.o /opt/homebrew/Cellar/verilator/5.052/share/verilator/include/verilated_vpi.cpp
+c++ -Os  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=1 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension      -c -o verilated_threads.o /opt/homebrew/Cellar/verilator/5.052/share/verilator/include/verilated_threads.cpp
+python3 /opt/homebrew/Cellar/verilator/5.052/share/verilator/bin/verilator_includer -DVL_INCLUDE_OPT=include Vtop.cpp Vtop___024root__0.cpp Vtop__Dpi.cpp Vtop___024root__Slow.cpp Vtop___024root__0__Slow.cpp Vtop__Syms__Slow.cpp > Vtop__ALL.cpp
+c++ -Os  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=1 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension      -c -o Vtop__ALL.o Vtop__ALL.cpp
+c++  -Wl,-U,__Z15vl_time_stamp64v,-U,__Z13sc_time_stampv,-U,_vlog_startup_routines   -rdynamic verilator.o verilated.o verilated_dpi.o verilated_vpi.o verilated_threads.o Vtop__ALL.a   -Wl,-rpath,/local-review/lib/python3.12/site-packages/cocotb/libs -L/local-review/lib/python3.12/site-packages/cocotb/libs -lcocotbvpi_verilator  -pthread -lpthread -ldl   -o rakshak_apb_protected
+rm Vtop__ALL.verilator_deplist.tmp
+     -.--ns INFO     gpi                                ..mbed/gpi_embed.cpp:94   in _embed_init_python              Using Python 3.12.10 interpreter at /local-review/bin/python
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:79   in gpi_print_registered_impl       VPI registered
+     0.00ns INFO     cocotb                             Running on Verilator version 5.052 2026-09-05
+     0.00ns INFO     cocotb                             Seeding Python random module with supplied seed 20261201
+     0.00ns INFO     cocotb                             Initialized cocotb v2.0.1 from /local-review/lib/python3.12/site-packages/cocotb
+     0.00ns INFO     cocotb.regression                  pytest not found, install it to enable better AssertionError messages
+     0.00ns INFO     cocotb                             Running tests
+     0.00ns INFO     cocotb.regression                  running test_protected.all_sites_and_phases (1/2)
+ 62130.00ns INFO     cocotb.rakshak_apb_protected       Checked 2834 APB completions and 1526 injections across 109 sites
+ 62130.00ns INFO     cocotb.regression                  test_protected.all_sites_and_phases passed
+ 62130.00ns INFO     cocotb.regression                  running test_protected.matched_fault_free_traffic (2/2)
+ 82700.00ns INFO     cocotb.rakshak_apb_protected       Checked 1028 fault-free APB completions with seed 20261201
+ 82700.00ns INFO     cocotb.regression                  test_protected.matched_fault_free_traffic passed
+ 82700.00ns INFO     cocotb.regression                  ***************************************************************************************************
+                                                        ** TEST                                       STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        ***************************************************************************************************
+                                                        ** test_protected.all_sites_and_phases         PASS       62130.00           0.17     362280.16  **
+                                                        ** test_protected.matched_fault_free_traffic   PASS       20570.00           0.06     359732.62  **
+                                                        ***************************************************************************************************
+                                                        ** TESTS=2 PASS=2 FAIL=0 SKIP=0                           82700.00           0.23     360395.68  **
+                                                        ***************************************************************************************************
+- :0: Verilog $finish
+- V e r i l a t i o n   R e p o r t: Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905
+- Verilator: Built from 0.096 MB sources in 5 modules, into 0.365 MB in 6 C++ files needing 0.000 MB
+- Verilator: Walltime 0.081 s (elab=0.049, cvt=0.025, bld=0.000); cpu 0.079 s on 1 threads; allocated 14.891 MB
+c++  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=1 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension      -Os  -c -o verilator.o /local-review/lib/python3.12/site-packages/cocotb/share/lib/verilator/verilator.cpp
+c++ -Os  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=1 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension      -c -o verilated.o /opt/homebrew/Cellar/verilator/5.052/share/verilator/include/verilated.cpp
+c++ -Os  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=1 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension      -c -o verilated_dpi.o /opt/homebrew/Cellar/verilator/5.052/share/verilator/include/verilated_dpi.cpp
+c++ -Os  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=1 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension      -c -o verilated_vpi.o /opt/homebrew/Cellar/verilator/5.052/share/verilator/include/verilated_vpi.cpp
+c++ -Os  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=1 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension      -c -o verilated_threads.o /opt/homebrew/Cellar/verilator/5.052/share/verilator/include/verilated_threads.cpp
+python3 /opt/homebrew/Cellar/verilator/5.052/share/verilator/bin/verilator_includer -DVL_INCLUDE_OPT=include Vtop.cpp Vtop___024root__0.cpp Vtop__Dpi.cpp Vtop___024root__Slow.cpp Vtop___024root__0__Slow.cpp Vtop__Syms__Slow.cpp > Vtop__ALL.cpp
+c++ -Os  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.052/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=1 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension      -c -o Vtop__ALL.o Vtop__ALL.cpp
+c++  -Wl,-U,__Z15vl_time_stamp64v,-U,__Z13sc_time_stampv,-U,_vlog_startup_routines   -rdynamic verilator.o verilated.o verilated_dpi.o verilated_vpi.o verilated_threads.o Vtop__ALL.a   -Wl,-rpath,/local-review/lib/python3.12/site-packages/cocotb/libs -L/local-review/lib/python3.12/site-packages/cocotb/libs -lcocotbvpi_verilator  -pthread -lpthread -ldl   -o rakshak_apb_protected
+rm Vtop__ALL.verilator_deplist.tmp
+     -.--ns INFO     gpi                                ..mbed/gpi_embed.cpp:94   in _embed_init_python              Using Python 3.12.10 interpreter at /local-review/bin/python
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:79   in gpi_print_registered_impl       VPI registered
+     0.00ns INFO     cocotb                             Running on Verilator version 5.052 2026-09-05
+     0.00ns INFO     cocotb                             Seeding Python random module with supplied seed 20261201
+     0.00ns INFO     cocotb                             Initialized cocotb v2.0.1 from /local-review/lib/python3.12/site-packages/cocotb
+     0.00ns INFO     cocotb.regression                  pytest not found, install it to enable better AssertionError messages
+     0.00ns INFO     cocotb                             Running tests
+     0.00ns INFO     cocotb.regression                  running test_protected.all_sites_and_phases (1/2)
+ 58710.00ns INFO     cocotb.rakshak_apb_protected       Checked 2678 APB completions and 1442 injections across 103 sites
+ 58710.00ns INFO     cocotb.regression                  test_protected.all_sites_and_phases passed
+ 58710.00ns INFO     cocotb.regression                  running test_protected.matched_fault_free_traffic (2/2)
+ 79280.00ns INFO     cocotb.rakshak_apb_protected       Checked 1028 fault-free APB completions with seed 20261201
+ 79280.00ns INFO     cocotb.regression                  test_protected.matched_fault_free_traffic passed
+ 79280.00ns INFO     cocotb.regression                  ***************************************************************************************************
+                                                        ** TEST                                       STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        ***************************************************************************************************
+                                                        ** test_protected.all_sites_and_phases         PASS       58710.00           0.17     353542.40  **
+                                                        ** test_protected.matched_fault_free_traffic   PASS       20570.00           0.06     348095.38  **
+                                                        ***************************************************************************************************
+                                                        ** TESTS=2 PASS=2 FAIL=0 SKIP=0                           79280.00           0.23     350725.32  **
+                                                        ***************************************************************************************************
+- :0: Verilog $finish
+sby -f -j2 --prefix build/g4-code formal/state_code.sby
+SBY 21:04:05 [build/g4-code_uniform] Removing directory '/local-review/source/build/g4-code_uniform'.
+SBY 21:04:05 [build/g4-code_uniform] Copy '/local-review/source/rtl/rakshak_hamming.sv' to '/local-review/source/build/g4-code_uniform/src/rakshak_hamming.sv'.
+SBY 21:04:05 [build/g4-code_uniform] Copy '/local-review/source/rtl/rakshak_state_code.sv' to '/local-review/source/build/g4-code_uniform/src/rakshak_state_code.sv'.
+SBY 21:04:05 [build/g4-code_uniform] Copy '/local-review/source/formal/state_code_formal.sv' to '/local-review/source/build/g4-code_uniform/src/state_code_formal.sv'.
+SBY 21:04:05 [build/g4-code_uniform] engine_0: smtbmc boolector
+SBY 21:04:05 [build/g4-code_tmr] Removing directory '/local-review/source/build/g4-code_tmr'.
+SBY 21:04:05 [build/g4-code_tmr] Copy '/local-review/source/rtl/rakshak_hamming.sv' to '/local-review/source/build/g4-code_tmr/src/rakshak_hamming.sv'.
+SBY 21:04:05 [build/g4-code_tmr] Copy '/local-review/source/rtl/rakshak_state_code.sv' to '/local-review/source/build/g4-code_tmr/src/rakshak_state_code.sv'.
+SBY 21:04:05 [build/g4-code_tmr] Copy '/local-review/source/formal/state_code_formal.sv' to '/local-review/source/build/g4-code_tmr/src/state_code_formal.sv'.
+SBY 21:04:05 [build/g4-code_tmr] engine_0: smtbmc boolector
+SBY 21:04:05 [build/g4-code_split] Removing directory '/local-review/source/build/g4-code_split'.
+SBY 21:04:05 [build/g4-code_split] Copy '/local-review/source/rtl/rakshak_hamming.sv' to '/local-review/source/build/g4-code_split/src/rakshak_hamming.sv'.
+SBY 21:04:05 [build/g4-code_split] Copy '/local-review/source/rtl/rakshak_state_code.sv' to '/local-review/source/build/g4-code_split/src/rakshak_state_code.sv'.
+SBY 21:04:05 [build/g4-code_split] Copy '/local-review/source/formal/state_code_formal.sv' to '/local-review/source/build/g4-code_split/src/state_code_formal.sv'.
+SBY 21:04:05 [build/g4-code_split] engine_0: smtbmc boolector
+SBY 21:04:05 [build/g4-code_compact] Removing directory '/local-review/source/build/g4-code_compact'.
+SBY 21:04:05 [build/g4-code_compact] Copy '/local-review/source/rtl/rakshak_hamming.sv' to '/local-review/source/build/g4-code_compact/src/rakshak_hamming.sv'.
+SBY 21:04:05 [build/g4-code_compact] Copy '/local-review/source/rtl/rakshak_state_code.sv' to '/local-review/source/build/g4-code_compact/src/rakshak_state_code.sv'.
+SBY 21:04:05 [build/g4-code_compact] Copy '/local-review/source/formal/state_code_formal.sv' to '/local-review/source/build/g4-code_compact/src/state_code_formal.sv'.
+SBY 21:04:05 [build/g4-code_compact] engine_0: smtbmc boolector
+SBY 21:04:05 [build/g4-code_uniform] base: starting process "cd build/g4-code_uniform/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 21:04:05 [build/g4-code_tmr] base: starting process "cd build/g4-code_tmr/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 21:04:05 [build/g4-code_tmr] base: finished (returncode=0)
+SBY 21:04:05 [build/g4-code_split] base: starting process "cd build/g4-code_split/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 21:04:06 [build/g4-code_split] base: finished (returncode=0)
+SBY 21:04:06 [build/g4-code_compact] base: starting process "cd build/g4-code_compact/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 21:04:08 [build/g4-code_uniform] base: finished (returncode=0)
+SBY 21:04:08 [build/g4-code_tmr] prep: starting process "cd build/g4-code_tmr/model; yosys -ql design_prep.log design_prep.ys"
+SBY 21:04:08 [build/g4-code_tmr] prep: finished (returncode=0)
+SBY 21:04:08 [build/g4-code_split] prep: starting process "cd build/g4-code_split/model; yosys -ql design_prep.log design_prep.ys"
+SBY 21:04:08 [build/g4-code_split] prep: finished (returncode=0)
+SBY 21:04:08 [build/g4-code_uniform] prep: starting process "cd build/g4-code_uniform/model; yosys -ql design_prep.log design_prep.ys"
+SBY 21:04:08 [build/g4-code_uniform] prep: finished (returncode=0)
+SBY 21:04:08 [build/g4-code_tmr] smt2: starting process "cd build/g4-code_tmr/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY 21:04:08 [build/g4-code_tmr] smt2: finished (returncode=0)
+SBY 21:04:08 [build/g4-code_split] smt2: starting process "cd build/g4-code_split/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY 21:04:08 [build/g4-code_split] smt2: finished (returncode=0)
+SBY 21:04:08 [build/g4-code_uniform] smt2: starting process "cd build/g4-code_uniform/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY 21:04:08 [build/g4-code_uniform] smt2: finished (returncode=0)
+SBY 21:04:08 [build/g4-code_tmr] engine_0: starting process "cd build/g4-code_tmr; yosys-smtbmc -s boolector --presat --unroll --noprogress -t 1  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2"
+SBY 21:04:08 [build/g4-code_tmr] engine_0: ##   0:00:00  Solver: boolector
+SBY 21:04:08 [build/g4-code_tmr] engine_0: ##   0:00:00  Checking assumptions in step 0..
+SBY 21:04:08 [build/g4-code_tmr] engine_0: ##   0:00:00  Checking assertions in step 0..
+SBY 21:04:08 [build/g4-code_tmr] engine_0: ##   0:00:00  Status: passed
+SBY 21:04:08 [build/g4-code_tmr] engine_0: finished (returncode=0)
+SBY 21:04:08 [build/g4-code_tmr] engine_0: Status returned by engine: pass
+SBY 21:04:08 [build/g4-code_tmr] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:03 (3)
+SBY 21:04:08 [build/g4-code_tmr] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:04 (4)
+SBY 21:04:08 [build/g4-code_tmr] summary: engine_0 (smtbmc boolector) returned pass
+SBY 21:04:08 [build/g4-code_tmr] summary: engine_0 did not produce any traces
+SBY 21:04:08 [build/g4-code_tmr] DONE (PASS, rc=0)
+SBY 21:04:08 [build/g4-code_split] engine_0: starting process "cd build/g4-code_split; yosys-smtbmc -s boolector --presat --unroll --noprogress -t 1  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2"
+SBY 21:04:08 [build/g4-code_split] engine_0: ##   0:00:00  Solver: boolector
+SBY 21:04:08 [build/g4-code_split] engine_0: ##   0:00:00  Checking assumptions in step 0..
+SBY 21:04:08 [build/g4-code_split] engine_0: ##   0:00:00  Checking assertions in step 0..
+SBY 21:04:09 [build/g4-code_split] engine_0: ##   0:00:00  Status: passed
+SBY 21:04:09 [build/g4-code_split] engine_0: finished (returncode=0)
+SBY 21:04:09 [build/g4-code_split] engine_0: Status returned by engine: pass
+SBY 21:04:09 [build/g4-code_split] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:03 (3)
+SBY 21:04:09 [build/g4-code_split] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:05 (5)
+SBY 21:04:09 [build/g4-code_split] summary: engine_0 (smtbmc boolector) returned pass
+SBY 21:04:09 [build/g4-code_split] summary: engine_0 did not produce any traces
+SBY 21:04:09 [build/g4-code_split] DONE (PASS, rc=0)
+SBY 21:04:09 [build/g4-code_uniform] engine_0: starting process "cd build/g4-code_uniform; yosys-smtbmc -s boolector --presat --unroll --noprogress -t 1  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2"
+SBY 21:04:09 [build/g4-code_uniform] engine_0: ##   0:00:00  Solver: boolector
+SBY 21:04:09 [build/g4-code_uniform] engine_0: ##   0:00:00  Checking assumptions in step 0..
+SBY 21:04:09 [build/g4-code_uniform] engine_0: ##   0:00:00  Checking assertions in step 0..
+SBY 21:04:09 [build/g4-code_compact] base: finished (returncode=0)
+SBY 21:04:09 [build/g4-code_compact] prep: starting process "cd build/g4-code_compact/model; yosys -ql design_prep.log design_prep.ys"
+SBY 21:04:09 [build/g4-code_compact] prep: finished (returncode=0)
+SBY 21:04:09 [build/g4-code_compact] smt2: starting process "cd build/g4-code_compact/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY 21:04:09 [build/g4-code_compact] smt2: finished (returncode=0)
+SBY 21:04:09 [build/g4-code_compact] engine_0: starting process "cd build/g4-code_compact; yosys-smtbmc -s boolector --presat --unroll --noprogress -t 1  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2"
+SBY 21:04:09 [build/g4-code_uniform] engine_0: ##   0:00:00  Status: passed
+SBY 21:04:09 [build/g4-code_uniform] engine_0: finished (returncode=0)
+SBY 21:04:09 [build/g4-code_uniform] engine_0: Status returned by engine: pass
+SBY 21:04:09 [build/g4-code_uniform] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:04 (4)
+SBY 21:04:09 [build/g4-code_uniform] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:08 (8)
+SBY 21:04:09 [build/g4-code_uniform] summary: engine_0 (smtbmc boolector) returned pass
+SBY 21:04:09 [build/g4-code_uniform] summary: engine_0 did not produce any traces
+SBY 21:04:09 [build/g4-code_uniform] DONE (PASS, rc=0)
+SBY 21:04:09 [build/g4-code_compact] engine_0: ##   0:00:00  Solver: boolector
+SBY 21:04:09 [build/g4-code_compact] engine_0: ##   0:00:00  Checking assumptions in step 0..
+SBY 21:04:09 [build/g4-code_compact] engine_0: ##   0:00:00  Checking assertions in step 0..
+SBY 21:04:10 [build/g4-code_compact] engine_0: ##   0:00:00  Status: passed
+SBY 21:04:10 [build/g4-code_compact] engine_0: finished (returncode=0)
+SBY 21:04:10 [build/g4-code_compact] engine_0: Status returned by engine: pass
+SBY 21:04:10 [build/g4-code_compact] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:04 (4)
+SBY 21:04:10 [build/g4-code_compact] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:09 (9)
+SBY 21:04:10 [build/g4-code_compact] summary: engine_0 (smtbmc boolector) returned pass
+SBY 21:04:10 [build/g4-code_compact] summary: engine_0 did not produce any traces
+SBY 21:04:10 [build/g4-code_compact] DONE (PASS, rc=0)
+sby -f -j2 --prefix build/g4-formal formal/protected.sby
+SBY 21:04:10 [build/g4-formal_uniform_prove] Removing directory '/local-review/source/build/g4-formal_uniform_prove'.
+SBY 21:04:10 [build/g4-formal_uniform_prove] Copy '/local-review/source/rtl/rakshak_apb_access.sv' to '/local-review/source/build/g4-formal_uniform_prove/src/rakshak_apb_access.sv'.
+SBY 21:04:10 [build/g4-formal_uniform_prove] Copy '/local-review/source/rtl/rakshak_hamming.sv' to '/local-review/source/build/g4-formal_uniform_prove/src/rakshak_hamming.sv'.
+SBY 21:04:10 [build/g4-formal_uniform_prove] Copy '/local-review/source/rtl/rakshak_state_code.sv' to '/local-review/source/build/g4-formal_uniform_prove/src/rakshak_state_code.sv'.
+SBY 21:04:10 [build/g4-formal_uniform_prove] Copy '/local-review/source/rtl/rakshak_apb_protected.sv' to '/local-review/source/build/g4-formal_uniform_prove/src/rakshak_apb_protected.sv'.
+SBY 21:04:10 [build/g4-formal_uniform_prove] Copy '/local-review/source/formal/protected_formal.sv' to '/local-review/source/build/g4-formal_uniform_prove/src/protected_formal.sv'.
+SBY 21:04:10 [build/g4-formal_uniform_prove] engine_0: smtbmc boolector
+SBY 21:04:10 [build/g4-formal_uniform_nominal] Removing directory '/local-review/source/build/g4-formal_uniform_nominal'.
+SBY 21:04:10 [build/g4-formal_uniform_nominal] Copy '/local-review/source/rtl/rakshak_apb_access.sv' to '/local-review/source/build/g4-formal_uniform_nominal/src/rakshak_apb_access.sv'.
+SBY 21:04:10 [build/g4-formal_uniform_nominal] Copy '/local-review/source/rtl/rakshak_hamming.sv' to '/local-review/source/build/g4-formal_uniform_nominal/src/rakshak_hamming.sv'.
+SBY 21:04:10 [build/g4-formal_uniform_nominal] Copy '/local-review/source/rtl/rakshak_state_code.sv' to '/local-review/source/build/g4-formal_uniform_nominal/src/rakshak_state_code.sv'.
+SBY 21:04:10 [build/g4-formal_uniform_nominal] Copy '/local-review/source/rtl/rakshak_apb_protected.sv' to '/local-review/source/build/g4-formal_uniform_nominal/src/rakshak_apb_protected.sv'.
+SBY 21:04:10 [build/g4-formal_uniform_nominal] Copy '/local-review/source/formal/protected_formal.sv' to '/local-review/source/build/g4-formal_uniform_nominal/src/protected_formal.sv'.
+SBY 21:04:10 [build/g4-formal_uniform_nominal] engine_0: smtbmc boolector
+SBY 21:04:10 [build/g4-formal_uniform_cover] Removing directory '/local-review/source/build/g4-formal_uniform_cover'.
+SBY 21:04:10 [build/g4-formal_uniform_cover] Copy '/local-review/source/rtl/rakshak_apb_access.sv' to '/local-review/source/build/g4-formal_uniform_cover/src/rakshak_apb_access.sv'.
+SBY 21:04:10 [build/g4-formal_uniform_cover] Copy '/local-review/source/rtl/rakshak_hamming.sv' to '/local-review/source/build/g4-formal_uniform_cover/src/rakshak_hamming.sv'.
+SBY 21:04:10 [build/g4-formal_uniform_cover] Copy '/local-review/source/rtl/rakshak_state_code.sv' to '/local-review/source/build/g4-formal_uniform_cover/src/rakshak_state_code.sv'.
+SBY 21:04:10 [build/g4-formal_uniform_cover] Copy '/local-review/source/rtl/rakshak_apb_protected.sv' to '/local-review/source/build/g4-formal_uniform_cover/src/rakshak_apb_protected.sv'.
+SBY 21:04:10 [build/g4-formal_uniform_cover] Copy '/local-review/source/formal/protected_formal.sv' to '/local-review/source/build/g4-formal_uniform_cover/src/protected_formal.sv'.
+SBY 21:04:10 [build/g4-formal_uniform_cover] engine_0: smtbmc z3
+SBY 21:04:10 [build/g4-formal_tmr_prove] Removing directory '/local-review/source/build/g4-formal_tmr_prove'.
+SBY 21:04:10 [build/g4-formal_tmr_prove] Copy '/local-review/source/rtl/rakshak_apb_access.sv' to '/local-review/source/build/g4-formal_tmr_prove/src/rakshak_apb_access.sv'.
+SBY 21:04:10 [build/g4-formal_tmr_prove] Copy '/local-review/source/rtl/rakshak_hamming.sv' to '/local-review/source/build/g4-formal_tmr_prove/src/rakshak_hamming.sv'.
+SBY 21:04:10 [build/g4-formal_tmr_prove] Copy '/local-review/source/rtl/rakshak_state_code.sv' to '/local-review/source/build/g4-formal_tmr_prove/src/rakshak_state_code.sv'.
+SBY 21:04:10 [build/g4-formal_tmr_prove] Copy '/local-review/source/rtl/rakshak_apb_protected.sv' to '/local-review/source/build/g4-formal_tmr_prove/src/rakshak_apb_protected.sv'.
+SBY 21:04:10 [build/g4-formal_tmr_prove] Copy '/local-review/source/formal/protected_formal.sv' to '/local-review/source/build/g4-formal_tmr_prove/src/protected_formal.sv'.
+SBY 21:04:10 [build/g4-formal_tmr_prove] engine_0: smtbmc boolector
+SBY 21:04:10 [build/g4-formal_tmr_nominal] Removing directory '/local-review/source/build/g4-formal_tmr_nominal'.
+SBY 21:04:10 [build/g4-formal_tmr_nominal] Copy '/local-review/source/rtl/rakshak_apb_access.sv' to '/local-review/source/build/g4-formal_tmr_nominal/src/rakshak_apb_access.sv'.
+SBY 21:04:10 [build/g4-formal_tmr_nominal] Copy '/local-review/source/rtl/rakshak_hamming.sv' to '/local-review/source/build/g4-formal_tmr_nominal/src/rakshak_hamming.sv'.
+SBY 21:04:10 [build/g4-formal_tmr_nominal] Copy '/local-review/source/rtl/rakshak_state_code.sv' to '/local-review/source/build/g4-formal_tmr_nominal/src/rakshak_state_code.sv'.
+SBY 21:04:10 [build/g4-formal_tmr_nominal] Copy '/local-review/source/rtl/rakshak_apb_protected.sv' to '/local-review/source/build/g4-formal_tmr_nominal/src/rakshak_apb_protected.sv'.
+SBY 21:04:10 [build/g4-formal_tmr_nominal] Copy '/local-review/source/formal/protected_formal.sv' to '/local-review/source/build/g4-formal_tmr_nominal/src/protected_formal.sv'.
+SBY 21:04:10 [build/g4-formal_tmr_nominal] engine_0: smtbmc boolector
+SBY 21:04:10 [build/g4-formal_tmr_cover] Removing directory '/local-review/source/build/g4-formal_tmr_cover'.
+SBY 21:04:10 [build/g4-formal_tmr_cover] Copy '/local-review/source/rtl/rakshak_apb_access.sv' to '/local-review/source/build/g4-formal_tmr_cover/src/rakshak_apb_access.sv'.
+SBY 21:04:10 [build/g4-formal_tmr_cover] Copy '/local-review/source/rtl/rakshak_hamming.sv' to '/local-review/source/build/g4-formal_tmr_cover/src/rakshak_hamming.sv'.
+SBY 21:04:10 [build/g4-formal_tmr_cover] Copy '/local-review/source/rtl/rakshak_state_code.sv' to '/local-review/source/build/g4-formal_tmr_cover/src/rakshak_state_code.sv'.
+SBY 21:04:10 [build/g4-formal_tmr_cover] Copy '/local-review/source/rtl/rakshak_apb_protected.sv' to '/local-review/source/build/g4-formal_tmr_cover/src/rakshak_apb_protected.sv'.
+SBY 21:04:10 [build/g4-formal_tmr_cover] Copy '/local-review/source/formal/protected_formal.sv' to '/local-review/source/build/g4-formal_tmr_cover/src/protected_formal.sv'.
+SBY 21:04:10 [build/g4-formal_tmr_cover] engine_0: smtbmc z3
+SBY 21:04:10 [build/g4-formal_split_prove] Removing directory '/local-review/source/build/g4-formal_split_prove'.
+SBY 21:04:10 [build/g4-formal_split_prove] Copy '/local-review/source/rtl/rakshak_apb_access.sv' to '/local-review/source/build/g4-formal_split_prove/src/rakshak_apb_access.sv'.
+SBY 21:04:10 [build/g4-formal_split_prove] Copy '/local-review/source/rtl/rakshak_hamming.sv' to '/local-review/source/build/g4-formal_split_prove/src/rakshak_hamming.sv'.
+SBY 21:04:10 [build/g4-formal_split_prove] Copy '/local-review/source/rtl/rakshak_state_code.sv' to '/local-review/source/build/g4-formal_split_prove/src/rakshak_state_code.sv'.
+SBY 21:04:10 [build/g4-formal_split_prove] Copy '/local-review/source/rtl/rakshak_apb_protected.sv' to '/local-review/source/build/g4-formal_split_prove/src/rakshak_apb_protected.sv'.
+SBY 21:04:10 [build/g4-formal_split_prove] Copy '/local-review/source/formal/protected_formal.sv' to '/local-review/source/build/g4-formal_split_prove/src/protected_formal.sv'.
+SBY 21:04:10 [build/g4-formal_split_prove] engine_0: smtbmc boolector
+SBY 21:04:10 [build/g4-formal_split_nominal] Removing directory '/local-review/source/build/g4-formal_split_nominal'.
+SBY 21:04:10 [build/g4-formal_split_nominal] Copy '/local-review/source/rtl/rakshak_apb_access.sv' to '/local-review/source/build/g4-formal_split_nominal/src/rakshak_apb_access.sv'.
+SBY 21:04:10 [build/g4-formal_split_nominal] Copy '/local-review/source/rtl/rakshak_hamming.sv' to '/local-review/source/build/g4-formal_split_nominal/src/rakshak_hamming.sv'.
+SBY 21:04:10 [build/g4-formal_split_nominal] Copy '/local-review/source/rtl/rakshak_state_code.sv' to '/local-review/source/build/g4-formal_split_nominal/src/rakshak_state_code.sv'.
+SBY 21:04:10 [build/g4-formal_split_nominal] Copy '/local-review/source/rtl/rakshak_apb_protected.sv' to '/local-review/source/build/g4-formal_split_nominal/src/rakshak_apb_protected.sv'.
+SBY 21:04:10 [build/g4-formal_split_nominal] Copy '/local-review/source/formal/protected_formal.sv' to '/local-review/source/build/g4-formal_split_nominal/src/protected_formal.sv'.
+SBY 21:04:10 [build/g4-formal_split_nominal] engine_0: smtbmc boolector
+SBY 21:04:10 [build/g4-formal_split_cover] Removing directory '/local-review/source/build/g4-formal_split_cover'.
+SBY 21:04:10 [build/g4-formal_split_cover] Copy '/local-review/source/rtl/rakshak_apb_access.sv' to '/local-review/source/build/g4-formal_split_cover/src/rakshak_apb_access.sv'.
+SBY 21:04:10 [build/g4-formal_split_cover] Copy '/local-review/source/rtl/rakshak_hamming.sv' to '/local-review/source/build/g4-formal_split_cover/src/rakshak_hamming.sv'.
+SBY 21:04:10 [build/g4-formal_split_cover] Copy '/local-review/source/rtl/rakshak_state_code.sv' to '/local-review/source/build/g4-formal_split_cover/src/rakshak_state_code.sv'.
+SBY 21:04:10 [build/g4-formal_split_cover] Copy '/local-review/source/rtl/rakshak_apb_protected.sv' to '/local-review/source/build/g4-formal_split_cover/src/rakshak_apb_protected.sv'.
+SBY 21:04:10 [build/g4-formal_split_cover] Copy '/local-review/source/formal/protected_formal.sv' to '/local-review/source/build/g4-formal_split_cover/src/protected_formal.sv'.
+SBY 21:04:10 [build/g4-formal_split_cover] engine_0: smtbmc z3
+SBY 21:04:10 [build/g4-formal_compact_prove] Removing directory '/local-review/source/build/g4-formal_compact_prove'.
+SBY 21:04:10 [build/g4-formal_compact_prove] Copy '/local-review/source/rtl/rakshak_apb_access.sv' to '/local-review/source/build/g4-formal_compact_prove/src/rakshak_apb_access.sv'.
+SBY 21:04:10 [build/g4-formal_compact_prove] Copy '/local-review/source/rtl/rakshak_hamming.sv' to '/local-review/source/build/g4-formal_compact_prove/src/rakshak_hamming.sv'.
+SBY 21:04:10 [build/g4-formal_compact_prove] Copy '/local-review/source/rtl/rakshak_state_code.sv' to '/local-review/source/build/g4-formal_compact_prove/src/rakshak_state_code.sv'.
+SBY 21:04:10 [build/g4-formal_compact_prove] Copy '/local-review/source/rtl/rakshak_apb_protected.sv' to '/local-review/source/build/g4-formal_compact_prove/src/rakshak_apb_protected.sv'.
+SBY 21:04:10 [build/g4-formal_compact_prove] Copy '/local-review/source/formal/protected_formal.sv' to '/local-review/source/build/g4-formal_compact_prove/src/protected_formal.sv'.
+SBY 21:04:10 [build/g4-formal_compact_prove] engine_0: smtbmc boolector
+SBY 21:04:10 [build/g4-formal_compact_nominal] Removing directory '/local-review/source/build/g4-formal_compact_nominal'.
+SBY 21:04:10 [build/g4-formal_compact_nominal] Copy '/local-review/source/rtl/rakshak_apb_access.sv' to '/local-review/source/build/g4-formal_compact_nominal/src/rakshak_apb_access.sv'.
+SBY 21:04:10 [build/g4-formal_compact_nominal] Copy '/local-review/source/rtl/rakshak_hamming.sv' to '/local-review/source/build/g4-formal_compact_nominal/src/rakshak_hamming.sv'.
+SBY 21:04:10 [build/g4-formal_compact_nominal] Copy '/local-review/source/rtl/rakshak_state_code.sv' to '/local-review/source/build/g4-formal_compact_nominal/src/rakshak_state_code.sv'.
+SBY 21:04:10 [build/g4-formal_compact_nominal] Copy '/local-review/source/rtl/rakshak_apb_protected.sv' to '/local-review/source/build/g4-formal_compact_nominal/src/rakshak_apb_protected.sv'.
+SBY 21:04:10 [build/g4-formal_compact_nominal] Copy '/local-review/source/formal/protected_formal.sv' to '/local-review/source/build/g4-formal_compact_nominal/src/protected_formal.sv'.
+SBY 21:04:10 [build/g4-formal_compact_nominal] engine_0: smtbmc boolector
+SBY 21:04:10 [build/g4-formal_compact_cover] Removing directory '/local-review/source/build/g4-formal_compact_cover'.
+SBY 21:04:10 [build/g4-formal_compact_cover] Copy '/local-review/source/rtl/rakshak_apb_access.sv' to '/local-review/source/build/g4-formal_compact_cover/src/rakshak_apb_access.sv'.
+SBY 21:04:10 [build/g4-formal_compact_cover] Copy '/local-review/source/rtl/rakshak_hamming.sv' to '/local-review/source/build/g4-formal_compact_cover/src/rakshak_hamming.sv'.
+SBY 21:04:10 [build/g4-formal_compact_cover] Copy '/local-review/source/rtl/rakshak_state_code.sv' to '/local-review/source/build/g4-formal_compact_cover/src/rakshak_state_code.sv'.
+SBY 21:04:10 [build/g4-formal_compact_cover] Copy '/local-review/source/rtl/rakshak_apb_protected.sv' to '/local-review/source/build/g4-formal_compact_cover/src/rakshak_apb_protected.sv'.
+SBY 21:04:10 [build/g4-formal_compact_cover] Copy '/local-review/source/formal/protected_formal.sv' to '/local-review/source/build/g4-formal_compact_cover/src/protected_formal.sv'.
+SBY 21:04:10 [build/g4-formal_compact_cover] engine_0: smtbmc z3
+SBY 21:04:10 [build/g4-formal_uniform_prove] base: starting process "cd build/g4-formal_uniform_prove/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 21:04:10 [build/g4-formal_uniform_nominal] base: starting process "cd build/g4-formal_uniform_nominal/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 21:04:13 [build/g4-formal_uniform_nominal] base: finished (returncode=0)
+SBY 21:04:13 [build/g4-formal_uniform_cover] base: starting process "cd build/g4-formal_uniform_cover/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 21:04:13 [build/g4-formal_uniform_prove] base: finished (returncode=0)
+SBY 21:04:13 [build/g4-formal_tmr_prove] base: starting process "cd build/g4-formal_tmr_prove/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 21:04:13 [build/g4-formal_tmr_prove] base: finished (returncode=0)
+SBY 21:04:13 [build/g4-formal_tmr_nominal] base: starting process "cd build/g4-formal_tmr_nominal/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 21:04:14 [build/g4-formal_tmr_nominal] base: finished (returncode=0)
+SBY 21:04:14 [build/g4-formal_tmr_cover] base: starting process "cd build/g4-formal_tmr_cover/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 21:04:14 [build/g4-formal_tmr_cover] base: finished (returncode=0)
+SBY 21:04:14 [build/g4-formal_split_prove] base: starting process "cd build/g4-formal_split_prove/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 21:04:16 [build/g4-formal_split_prove] base: finished (returncode=0)
+SBY 21:04:16 [build/g4-formal_split_nominal] base: starting process "cd build/g4-formal_split_nominal/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 21:04:16 [build/g4-formal_uniform_cover] base: finished (returncode=0)
+SBY 21:04:16 [build/g4-formal_split_cover] base: starting process "cd build/g4-formal_split_cover/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 21:04:17 [build/g4-formal_split_nominal] base: finished (returncode=0)
+SBY 21:04:17 [build/g4-formal_compact_prove] base: starting process "cd build/g4-formal_compact_prove/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 21:04:17 [build/g4-formal_split_cover] base: finished (returncode=0)
+SBY 21:04:17 [build/g4-formal_compact_nominal] base: starting process "cd build/g4-formal_compact_nominal/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 21:04:20 [build/g4-formal_compact_prove] base: finished (returncode=0)
+SBY 21:04:20 [build/g4-formal_compact_cover] base: starting process "cd build/g4-formal_compact_cover/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 21:04:20 [build/g4-formal_compact_nominal] base: finished (returncode=0)
+SBY 21:04:20 [build/g4-formal_uniform_nominal] prep: starting process "cd build/g4-formal_uniform_nominal/model; yosys -ql design_prep.log design_prep.ys"
+SBY 21:04:20 [build/g4-formal_uniform_nominal] prep: finished (returncode=0)
+SBY 21:04:20 [build/g4-formal_uniform_prove] prep: starting process "cd build/g4-formal_uniform_prove/model; yosys -ql design_prep.log design_prep.ys"
+SBY 21:04:21 [build/g4-formal_uniform_prove] prep: finished (returncode=0)
+SBY 21:04:21 [build/g4-formal_tmr_prove] prep: starting process "cd build/g4-formal_tmr_prove/model; yosys -ql design_prep.log design_prep.ys"
+SBY 21:04:21 [build/g4-formal_tmr_prove] prep: finished (returncode=0)
+SBY 21:04:21 [build/g4-formal_tmr_nominal] prep: starting process "cd build/g4-formal_tmr_nominal/model; yosys -ql design_prep.log design_prep.ys"
+SBY 21:04:21 [build/g4-formal_tmr_nominal] prep: finished (returncode=0)
+SBY 21:04:21 [build/g4-formal_tmr_cover] prep: starting process "cd build/g4-formal_tmr_cover/model; yosys -ql design_prep.log design_prep.ys"
+SBY 21:04:21 [build/g4-formal_tmr_cover] prep: finished (returncode=0)
+SBY 21:04:21 [build/g4-formal_split_prove] prep: starting process "cd build/g4-formal_split_prove/model; yosys -ql design_prep.log design_prep.ys"
+SBY 21:04:21 [build/g4-formal_split_prove] prep: finished (returncode=0)
+SBY 21:04:21 [build/g4-formal_uniform_cover] prep: starting process "cd build/g4-formal_uniform_cover/model; yosys -ql design_prep.log design_prep.ys"
+SBY 21:04:21 [build/g4-formal_uniform_cover] prep: finished (returncode=0)
+SBY 21:04:21 [build/g4-formal_split_nominal] prep: starting process "cd build/g4-formal_split_nominal/model; yosys -ql design_prep.log design_prep.ys"
+SBY 21:04:21 [build/g4-formal_split_nominal] prep: finished (returncode=0)
+SBY 21:04:21 [build/g4-formal_split_cover] prep: starting process "cd build/g4-formal_split_cover/model; yosys -ql design_prep.log design_prep.ys"
+SBY 21:04:21 [build/g4-formal_split_cover] prep: finished (returncode=0)
+SBY 21:04:21 [build/g4-formal_compact_prove] prep: starting process "cd build/g4-formal_compact_prove/model; yosys -ql design_prep.log design_prep.ys"
+SBY 21:04:21 [build/g4-formal_compact_prove] prep: finished (returncode=0)
+SBY 21:04:21 [build/g4-formal_compact_nominal] prep: starting process "cd build/g4-formal_compact_nominal/model; yosys -ql design_prep.log design_prep.ys"
+SBY 21:04:21 [build/g4-formal_compact_nominal] prep: finished (returncode=0)
+SBY 21:04:21 [build/g4-formal_uniform_nominal] smt2: starting process "cd build/g4-formal_uniform_nominal/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY 21:04:22 [build/g4-formal_uniform_nominal] smt2: finished (returncode=0)
+SBY 21:04:22 [build/g4-formal_uniform_prove] smt2: starting process "cd build/g4-formal_uniform_prove/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY 21:04:22 [build/g4-formal_uniform_prove] smt2: finished (returncode=0)
+SBY 21:04:22 [build/g4-formal_tmr_prove] smt2: starting process "cd build/g4-formal_tmr_prove/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY 21:04:22 [build/g4-formal_tmr_prove] smt2: finished (returncode=0)
+SBY 21:04:22 [build/g4-formal_tmr_nominal] smt2: starting process "cd build/g4-formal_tmr_nominal/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY 21:04:22 [build/g4-formal_tmr_nominal] smt2: finished (returncode=0)
+SBY 21:04:22 [build/g4-formal_tmr_cover] smt2: starting process "cd build/g4-formal_tmr_cover/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY 21:04:22 [build/g4-formal_tmr_cover] smt2: finished (returncode=0)
+SBY 21:04:22 [build/g4-formal_split_prove] smt2: starting process "cd build/g4-formal_split_prove/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY 21:04:22 [build/g4-formal_split_prove] smt2: finished (returncode=0)
+SBY 21:04:22 [build/g4-formal_uniform_cover] smt2: starting process "cd build/g4-formal_uniform_cover/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY 21:04:22 [build/g4-formal_uniform_cover] smt2: finished (returncode=0)
+SBY 21:04:22 [build/g4-formal_split_nominal] smt2: starting process "cd build/g4-formal_split_nominal/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY 21:04:22 [build/g4-formal_split_nominal] smt2: finished (returncode=0)
+SBY 21:04:22 [build/g4-formal_split_cover] smt2: starting process "cd build/g4-formal_split_cover/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY 21:04:22 [build/g4-formal_split_cover] smt2: finished (returncode=0)
+SBY 21:04:22 [build/g4-formal_compact_prove] smt2: starting process "cd build/g4-formal_compact_prove/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY 21:04:22 [build/g4-formal_compact_prove] smt2: finished (returncode=0)
+SBY 21:04:22 [build/g4-formal_compact_nominal] smt2: starting process "cd build/g4-formal_compact_nominal/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY 21:04:22 [build/g4-formal_compact_nominal] smt2: finished (returncode=0)
+SBY 21:04:22 [build/g4-formal_uniform_nominal] engine_0.basecase: starting process "cd build/g4-formal_uniform_nominal; yosys-smtbmc -s boolector --presat --unroll --noprogress -t 5  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2"
+SBY 21:04:22 [build/g4-formal_uniform_nominal] engine_0.basecase: ##   0:00:00  Solver: boolector
+SBY 21:04:22 [build/g4-formal_uniform_nominal] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY 21:04:22 [build/g4-formal_uniform_nominal] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY 21:04:22 [build/g4-formal_uniform_nominal] engine_0.basecase: ##   0:00:00  Checking assumptions in step 1..
+SBY 21:04:22 [build/g4-formal_uniform_nominal] engine_0.basecase: ##   0:00:00  Checking assertions in step 1..
+SBY 21:04:22 [build/g4-formal_uniform_nominal] engine_0.basecase: ##   0:00:00  Checking assumptions in step 2..
+SBY 21:04:22 [build/g4-formal_uniform_nominal] engine_0.basecase: ##   0:00:00  Checking assertions in step 2..
+SBY 21:04:22 [build/g4-formal_uniform_nominal] engine_0.basecase: ##   0:00:00  Checking assumptions in step 3..
+SBY 21:04:22 [build/g4-formal_uniform_nominal] engine_0.basecase: ##   0:00:00  Checking assertions in step 3..
+SBY 21:04:22 [build/g4-formal_uniform_nominal] engine_0.basecase: ##   0:00:00  Checking assumptions in step 4..
+SBY 21:04:22 [build/g4-formal_uniform_nominal] engine_0.basecase: ##   0:00:00  Checking assertions in step 4..
+SBY 21:04:22 [build/g4-formal_uniform_nominal] engine_0.basecase: ##   0:00:00  Status: passed
+SBY 21:04:22 [build/g4-formal_uniform_nominal] engine_0.basecase: finished (returncode=0)
+SBY 21:04:22 [build/g4-formal_uniform_nominal] engine_0.basecase: Status returned by engine for basecase: pass
+SBY 21:04:22 [build/g4-formal_uniform_nominal] engine_0.induction: starting process "cd build/g4-formal_uniform_nominal; yosys-smtbmc -s boolector --presat --unroll -i --noprogress -t 5  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2"
+SBY 21:04:22 [build/g4-formal_uniform_nominal] engine_0.induction: ##   0:00:00  Solver: boolector
+SBY 21:04:23 [build/g4-formal_uniform_nominal] engine_0.induction: ##   0:00:00  Trying induction in step 5..
+SBY 21:04:23 [build/g4-formal_uniform_nominal] engine_0.induction: ##   0:00:00  Trying induction in step 4..
+SBY 21:04:23 [build/g4-formal_uniform_nominal] engine_0.induction: ##   0:00:00  Trying induction in step 3..
+SBY 21:04:23 [build/g4-formal_compact_cover] base: finished (returncode=0)
+SBY 21:04:23 [build/g4-formal_uniform_prove] engine_0.basecase: starting process "cd build/g4-formal_uniform_prove; yosys-smtbmc -s boolector --presat --unroll --noprogress -t 5  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2"
+SBY 21:04:23 [build/g4-formal_uniform_prove] engine_0.basecase: ##   0:00:00  Solver: boolector
+SBY 21:04:23 [build/g4-formal_uniform_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY 21:04:23 [build/g4-formal_uniform_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY 21:04:23 [build/g4-formal_uniform_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 1..
+SBY 21:04:23 [build/g4-formal_uniform_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 1..
+SBY 21:04:23 [build/g4-formal_uniform_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 2..
+SBY 21:04:23 [build/g4-formal_uniform_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 2..
+SBY 21:04:23 [build/g4-formal_uniform_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 3..
+SBY 21:04:23 [build/g4-formal_uniform_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 3..
+SBY 21:04:24 [build/g4-formal_uniform_nominal] engine_0.induction: ##   0:00:01  Temporal induction successful.
+SBY 21:04:24 [build/g4-formal_uniform_nominal] engine_0.induction: ##   0:00:01  Status: passed
+SBY 21:04:24 [build/g4-formal_uniform_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 4..
+SBY 21:04:24 [build/g4-formal_uniform_nominal] engine_0.induction: finished (returncode=0)
+SBY 21:04:24 [build/g4-formal_uniform_nominal] engine_0.induction: Status returned by engine for induction: pass
+SBY 21:04:24 [build/g4-formal_uniform_nominal] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:13 (13)
+SBY 21:04:24 [build/g4-formal_uniform_nominal] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:27 (27)
+SBY 21:04:24 [build/g4-formal_uniform_nominal] summary: engine_0 (smtbmc boolector) returned pass for basecase
+SBY 21:04:24 [build/g4-formal_uniform_nominal] summary: engine_0 (smtbmc boolector) returned pass for induction
+SBY 21:04:24 [build/g4-formal_uniform_nominal] summary: engine_0 did not produce any traces
+SBY 21:04:24 [build/g4-formal_uniform_nominal] summary: successful proof by k-induction.
+SBY 21:04:24 [build/g4-formal_uniform_nominal] DONE (PASS, rc=0)
+SBY 21:04:24 [build/g4-formal_uniform_prove] engine_0.induction: starting process "cd build/g4-formal_uniform_prove; yosys-smtbmc -s boolector --presat --unroll -i --noprogress -t 5  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2"
+SBY 21:04:24 [build/g4-formal_uniform_prove] engine_0.induction: ##   0:00:00  Solver: boolector
+SBY 21:04:24 [build/g4-formal_uniform_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 4..
+SBY 21:04:24 [build/g4-formal_uniform_prove] engine_0.induction: ##   0:00:00  Trying induction in step 5..
+SBY 21:04:24 [build/g4-formal_uniform_prove] engine_0.induction: ##   0:00:00  Trying induction in step 4..
+SBY 21:04:24 [build/g4-formal_uniform_prove] engine_0.induction: ##   0:00:00  Trying induction in step 3..
+SBY 21:04:24 [build/g4-formal_uniform_prove] engine_0.basecase: ##   0:00:01  Status: passed
+SBY 21:04:24 [build/g4-formal_uniform_prove] engine_0.basecase: finished (returncode=0)
+SBY 21:04:24 [build/g4-formal_uniform_prove] engine_0.basecase: Status returned by engine for basecase: pass
+SBY 21:04:24 [build/g4-formal_tmr_prove] engine_0.basecase: starting process "cd build/g4-formal_tmr_prove; yosys-smtbmc -s boolector --presat --unroll --noprogress -t 5  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2"
+SBY 21:04:24 [build/g4-formal_tmr_prove] engine_0.basecase: ##   0:00:00  Solver: boolector
+SBY 21:04:25 [build/g4-formal_tmr_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY 21:04:25 [build/g4-formal_tmr_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY 21:04:25 [build/g4-formal_tmr_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 1..
+SBY 21:04:25 [build/g4-formal_tmr_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 1..
+SBY 21:04:25 [build/g4-formal_tmr_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 2..
+SBY 21:04:25 [build/g4-formal_tmr_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 2..
+SBY 21:04:25 [build/g4-formal_tmr_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 3..
+SBY 21:04:25 [build/g4-formal_tmr_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 3..
+SBY 21:04:25 [build/g4-formal_tmr_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 4..
+SBY 21:04:25 [build/g4-formal_tmr_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 4..
+SBY 21:04:25 [build/g4-formal_tmr_prove] engine_0.basecase: ##   0:00:00  Status: passed
+SBY 21:04:25 [build/g4-formal_tmr_prove] engine_0.basecase: finished (returncode=0)
+SBY 21:04:25 [build/g4-formal_tmr_prove] engine_0.basecase: Status returned by engine for basecase: pass
+SBY 21:04:25 [build/g4-formal_tmr_prove] engine_0.induction: starting process "cd build/g4-formal_tmr_prove; yosys-smtbmc -s boolector --presat --unroll -i --noprogress -t 5  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2"
+SBY 21:04:25 [build/g4-formal_tmr_prove] engine_0.induction: ##   0:00:00  Solver: boolector
+SBY 21:04:25 [build/g4-formal_tmr_prove] engine_0.induction: ##   0:00:00  Trying induction in step 5..
+SBY 21:04:26 [build/g4-formal_tmr_prove] engine_0.induction: ##   0:00:00  Trying induction in step 4..
+SBY 21:04:26 [build/g4-formal_tmr_prove] engine_0.induction: ##   0:00:00  Trying induction in step 3..
+SBY 21:04:28 [build/g4-formal_tmr_prove] engine_0.induction: ##   0:00:02  Temporal induction successful.
+SBY 21:04:28 [build/g4-formal_tmr_prove] engine_0.induction: ##   0:00:02  Status: passed
+SBY 21:04:28 [build/g4-formal_tmr_prove] engine_0.induction: finished (returncode=0)
+SBY 21:04:28 [build/g4-formal_tmr_prove] engine_0.induction: Status returned by engine for induction: pass
+SBY 21:04:28 [build/g4-formal_tmr_prove] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:17 (17)
+SBY 21:04:28 [build/g4-formal_tmr_prove] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:31 (31)
+SBY 21:04:28 [build/g4-formal_tmr_prove] summary: engine_0 (smtbmc boolector) returned pass for basecase
+SBY 21:04:28 [build/g4-formal_tmr_prove] summary: engine_0 (smtbmc boolector) returned pass for induction
+SBY 21:04:28 [build/g4-formal_tmr_prove] summary: engine_0 did not produce any traces
+SBY 21:04:28 [build/g4-formal_tmr_prove] summary: successful proof by k-induction.
+SBY 21:04:28 [build/g4-formal_tmr_prove] DONE (PASS, rc=0)
+SBY 21:04:28 [build/g4-formal_tmr_nominal] engine_0.basecase: starting process "cd build/g4-formal_tmr_nominal; yosys-smtbmc -s boolector --presat --unroll --noprogress -t 5  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2"
+SBY 21:04:28 [build/g4-formal_tmr_nominal] engine_0.basecase: ##   0:00:00  Solver: boolector
+SBY 21:04:28 [build/g4-formal_tmr_nominal] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY 21:04:28 [build/g4-formal_tmr_nominal] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY 21:04:28 [build/g4-formal_tmr_nominal] engine_0.basecase: ##   0:00:00  Checking assumptions in step 1..
+SBY 21:04:28 [build/g4-formal_tmr_nominal] engine_0.basecase: ##   0:00:00  Checking assertions in step 1..
+SBY 21:04:28 [build/g4-formal_tmr_nominal] engine_0.basecase: ##   0:00:00  Checking assumptions in step 2..
+SBY 21:04:28 [build/g4-formal_tmr_nominal] engine_0.basecase: ##   0:00:00  Checking assertions in step 2..
+SBY 21:04:28 [build/g4-formal_tmr_nominal] engine_0.basecase: ##   0:00:00  Checking assumptions in step 3..
+SBY 21:04:28 [build/g4-formal_tmr_nominal] engine_0.basecase: ##   0:00:00  Checking assertions in step 3..
+SBY 21:04:28 [build/g4-formal_tmr_nominal] engine_0.basecase: ##   0:00:00  Checking assumptions in step 4..
+SBY 21:04:28 [build/g4-formal_tmr_nominal] engine_0.basecase: ##   0:00:00  Checking assertions in step 4..
+SBY 21:04:28 [build/g4-formal_tmr_nominal] engine_0.basecase: ##   0:00:00  Status: passed
+SBY 21:04:28 [build/g4-formal_tmr_nominal] engine_0.basecase: finished (returncode=0)
+SBY 21:04:28 [build/g4-formal_tmr_nominal] engine_0.basecase: Status returned by engine for basecase: pass
+SBY 21:04:28 [build/g4-formal_tmr_nominal] engine_0.induction: starting process "cd build/g4-formal_tmr_nominal; yosys-smtbmc -s boolector --presat --unroll -i --noprogress -t 5  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2"
+SBY 21:04:28 [build/g4-formal_tmr_nominal] engine_0.induction: ##   0:00:00  Solver: boolector
+SBY 21:04:28 [build/g4-formal_tmr_nominal] engine_0.induction: ##   0:00:00  Trying induction in step 5..
+SBY 21:04:28 [build/g4-formal_tmr_nominal] engine_0.induction: ##   0:00:00  Trying induction in step 4..
+SBY 21:04:29 [build/g4-formal_tmr_nominal] engine_0.induction: ##   0:00:00  Trying induction in step 3..
+SBY 21:04:29 [build/g4-formal_tmr_nominal] engine_0.induction: ##   0:00:01  Temporal induction successful.
+SBY 21:04:29 [build/g4-formal_tmr_nominal] engine_0.induction: ##   0:00:01  Status: passed
+SBY 21:04:29 [build/g4-formal_tmr_nominal] engine_0.induction: finished (returncode=0)
+SBY 21:04:29 [build/g4-formal_tmr_nominal] engine_0.induction: Status returned by engine for induction: pass
+SBY 21:04:29 [build/g4-formal_tmr_nominal] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:19 (19)
+SBY 21:04:29 [build/g4-formal_tmr_nominal] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:33 (33)
+SBY 21:04:29 [build/g4-formal_tmr_nominal] summary: engine_0 (smtbmc boolector) returned pass for basecase
+SBY 21:04:29 [build/g4-formal_tmr_nominal] summary: engine_0 (smtbmc boolector) returned pass for induction
+SBY 21:04:29 [build/g4-formal_tmr_nominal] summary: engine_0 did not produce any traces
+SBY 21:04:29 [build/g4-formal_tmr_nominal] summary: successful proof by k-induction.
+SBY 21:04:29 [build/g4-formal_tmr_nominal] DONE (PASS, rc=0)
+SBY 21:04:29 [build/g4-formal_tmr_cover] engine_0: starting process "cd build/g4-formal_tmr_cover; yosys-smtbmc -s z3 --presat -c --noprogress -t 8  --append 0 --dump-vcd engine_0/trace%.vcd --dump-yw engine_0/trace%.yw --dump-vlogtb engine_0/trace%_tb.v --dump-smtc engine_0/trace%.smtc model/design_smt2.smt2"
+SBY 21:04:29 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Solver: z3
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Checking cover reachability in step 0..
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Reached cover statement in step 2 at protected_formal: protected_formal.sv:130.13-130.50 (_witness_.check_cover_protected_formal_sv_130_327)
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Reached cover statement in step 2 at protected_formal: protected_formal.sv:140.9-140.59 (_witness_.check_cover_protected_formal_sv_140_356)
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Reached cover statement in step 2 at protected_formal: protected_formal.sv:131.13-131.35 (_witness_.check_cover_protected_formal_sv_131_331)
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace1.vcd
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace1_tb.v
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace1.smtc
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace1.yw
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at protected_formal: protected_formal.sv:134.13-134.41 (_witness_.check_cover_protected_formal_sv_134_341)
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at protected_formal: protected_formal.sv:135.13-135.44 (_witness_.check_cover_protected_formal_sv_135_343)
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at protected_formal: protected_formal.sv:138.9-138.70 (_witness_.check_cover_protected_formal_sv_138_348)
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace2.vcd
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace2_tb.v
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace2.smtc
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace2.yw
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at protected_formal: protected_formal.sv:137.9-137.53 (_witness_.check_cover_protected_formal_sv_137_345)
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace3.vcd
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace3_tb.v
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace3.smtc
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace3.yw
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at protected_formal: protected_formal.sv:139.9-139.51 (_witness_.check_cover_protected_formal_sv_139_352)
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace4.vcd
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace4_tb.v
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace4.smtc
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace4.yw
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at protected_formal: protected_formal.sv:132.13-132.39 (_witness_.check_cover_protected_formal_sv_132_333)
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace5.vcd
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace5_tb.v
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace5.smtc
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace5.yw
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at protected_formal: protected_formal.sv:133.13-133.73 (_witness_.check_cover_protected_formal_sv_133_335)
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace6.vcd
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace6_tb.v
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace6.smtc
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace6.yw
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Checking cover reachability in step 5..
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Reached cover statement in step 5 at protected_formal: protected_formal.sv:128.9-128.45 (_witness_.check_cover_protected_formal_sv_128_325)
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace7.vcd
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace7_tb.v
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace7.smtc
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace7.yw
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: ##   0:00:00  Status: passed
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: finished (returncode=0)
+SBY 21:04:30 [build/g4-formal_tmr_cover] engine_0: Status returned by engine: pass
+SBY 21:04:30 [build/g4-formal_tmr_cover] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:19 (19)
+SBY 21:04:30 [build/g4-formal_tmr_cover] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:34 (34)
+SBY 21:04:30 [build/g4-formal_tmr_cover] summary: engine_0 (smtbmc z3) returned pass
+SBY 21:04:30 [build/g4-formal_tmr_cover] summary: cover trace: build/g4-formal_tmr_cover/engine_0/trace0.vcd
+SBY 21:04:30 [build/g4-formal_tmr_cover] summary:   reached cover statement protected_formal._witness_.check_cover_protected_formal_sv_130_327 at protected_formal.sv:130.13-130.50 step 2
+SBY 21:04:30 [build/g4-formal_tmr_cover] summary:   reached cover statement protected_formal._witness_.check_cover_protected_formal_sv_140_356 at protected_formal.sv:140.9-140.59 step 2
+SBY 21:04:30 [build/g4-formal_tmr_cover] summary: cover trace: build/g4-formal_tmr_cover/engine_0/trace1.vcd
+SBY 21:04:30 [build/g4-formal_tmr_cover] summary:   reached cover statement protected_formal._witness_.check_cover_protected_formal_sv_131_331 at protected_formal.sv:131.13-131.35 step 2
+SBY 21:04:30 [build/g4-formal_tmr_cover] summary: cover trace: build/g4-formal_tmr_cover/engine_0/trace2.vcd
+SBY 21:04:30 [build/g4-formal_tmr_cover] summary:   reached cover statement protected_formal._witness_.check_cover_protected_formal_sv_134_341 at protected_formal.sv:134.13-134.41 step 3
+SBY 21:04:30 [build/g4-formal_tmr_cover] summary:   reached cover statement protected_formal._witness_.check_cover_protected_formal_sv_135_343 at protected_formal.sv:135.13-135.44 step 3
+SBY 21:04:30 [build/g4-formal_tmr_cover] summary:   reached cover statement protected_formal._witness_.check_cover_protected_formal_sv_138_348 at protected_formal.sv:138.9-138.70 step 3
+SBY 21:04:30 [build/g4-formal_tmr_cover] summary: cover trace: build/g4-formal_tmr_cover/engine_0/trace3.vcd
+SBY 21:04:30 [build/g4-formal_tmr_cover] summary:   reached cover statement protected_formal._witness_.check_cover_protected_formal_sv_137_345 at protected_formal.sv:137.9-137.53 step 3
+SBY 21:04:30 [build/g4-formal_tmr_cover] summary: cover trace: build/g4-formal_tmr_cover/engine_0/trace4.vcd
+SBY 21:04:30 [build/g4-formal_tmr_cover] summary:   reached cover statement protected_formal._witness_.check_cover_protected_formal_sv_139_352 at protected_formal.sv:139.9-139.51 step 3
+SBY 21:04:30 [build/g4-formal_tmr_cover] summary: and 3 further traces
+SBY 21:04:30 [build/g4-formal_tmr_cover] summary: see build/g4-formal_tmr_cover/PASS for a complete summary
+SBY 21:04:30 [build/g4-formal_tmr_cover] DONE (PASS, rc=0)
+SBY 21:04:30 [build/g4-formal_split_prove] engine_0.basecase: starting process "cd build/g4-formal_split_prove; yosys-smtbmc -s boolector --presat --unroll --noprogress -t 5  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2"
+SBY 21:04:30 [build/g4-formal_split_prove] engine_0.basecase: ##   0:00:00  Solver: boolector
+SBY 21:04:30 [build/g4-formal_split_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY 21:04:30 [build/g4-formal_split_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY 21:04:30 [build/g4-formal_split_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 1..
+SBY 21:04:30 [build/g4-formal_split_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 1..
+SBY 21:04:30 [build/g4-formal_split_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 2..
+SBY 21:04:30 [build/g4-formal_split_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 2..
+SBY 21:04:30 [build/g4-formal_split_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 3..
+SBY 21:04:30 [build/g4-formal_split_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 3..
+SBY 21:04:30 [build/g4-formal_split_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 4..
+SBY 21:04:30 [build/g4-formal_split_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 4..
+SBY 21:04:31 [build/g4-formal_uniform_prove] engine_0.induction: ##   0:00:07  Temporal induction successful.
+SBY 21:04:31 [build/g4-formal_uniform_prove] engine_0.induction: ##   0:00:07  Status: passed
+SBY 21:04:31 [build/g4-formal_uniform_prove] engine_0.induction: finished (returncode=0)
+SBY 21:04:31 [build/g4-formal_uniform_prove] engine_0.induction: Status returned by engine for induction: pass
+SBY 21:04:31 [build/g4-formal_uniform_prove] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:20 (20)
+SBY 21:04:31 [build/g4-formal_uniform_prove] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:41 (41)
+SBY 21:04:31 [build/g4-formal_uniform_prove] summary: engine_0 (smtbmc boolector) returned pass for basecase
+SBY 21:04:31 [build/g4-formal_uniform_prove] summary: engine_0 (smtbmc boolector) returned pass for induction
+SBY 21:04:31 [build/g4-formal_uniform_prove] summary: engine_0 did not produce any traces
+SBY 21:04:31 [build/g4-formal_uniform_prove] summary: successful proof by k-induction.
+SBY 21:04:31 [build/g4-formal_uniform_prove] DONE (PASS, rc=0)
+SBY 21:04:31 [build/g4-formal_split_prove] engine_0.induction: starting process "cd build/g4-formal_split_prove; yosys-smtbmc -s boolector --presat --unroll -i --noprogress -t 5  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2"
+SBY 21:04:31 [build/g4-formal_split_prove] engine_0.induction: ##   0:00:00  Solver: boolector
+SBY 21:04:31 [build/g4-formal_split_prove] engine_0.induction: ##   0:00:00  Trying induction in step 5..
+SBY 21:04:31 [build/g4-formal_split_prove] engine_0.induction: ##   0:00:00  Trying induction in step 4..
+SBY 21:04:31 [build/g4-formal_split_prove] engine_0.basecase: ##   0:00:01  Status: passed
+SBY 21:04:31 [build/g4-formal_split_prove] engine_0.basecase: finished (returncode=0)
+SBY 21:04:31 [build/g4-formal_split_prove] engine_0.basecase: Status returned by engine for basecase: pass
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: starting process "cd build/g4-formal_uniform_cover; yosys-smtbmc -s z3 --presat -c --noprogress -t 8  --append 0 --dump-vcd engine_0/trace%.vcd --dump-yw engine_0/trace%.yw --dump-vlogtb engine_0/trace%_tb.v --dump-smtc engine_0/trace%.smtc model/design_smt2.smt2"
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Solver: z3
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Checking cover reachability in step 0..
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Reached cover statement in step 2 at protected_formal: protected_formal.sv:130.13-130.50 (_witness_.check_cover_protected_formal_sv_130_327)
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Reached cover statement in step 2 at protected_formal: protected_formal.sv:140.9-140.59 (_witness_.check_cover_protected_formal_sv_140_356)
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Reached cover statement in step 2 at protected_formal: protected_formal.sv:131.13-131.35 (_witness_.check_cover_protected_formal_sv_131_331)
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace1.vcd
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace1_tb.v
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace1.smtc
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace1.yw
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at protected_formal: protected_formal.sv:134.13-134.41 (_witness_.check_cover_protected_formal_sv_134_341)
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at protected_formal: protected_formal.sv:135.13-135.44 (_witness_.check_cover_protected_formal_sv_135_343)
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at protected_formal: protected_formal.sv:138.9-138.70 (_witness_.check_cover_protected_formal_sv_138_348)
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace2.vcd
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace2_tb.v
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace2.smtc
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace2.yw
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at protected_formal: protected_formal.sv:132.13-132.39 (_witness_.check_cover_protected_formal_sv_132_333)
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace3.vcd
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace3_tb.v
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace3.smtc
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace3.yw
+SBY 21:04:31 [build/g4-formal_split_prove] engine_0.induction: ##   0:00:00  Trying induction in step 3..
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at protected_formal: protected_formal.sv:139.9-139.51 (_witness_.check_cover_protected_formal_sv_139_352)
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace4.vcd
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace4_tb.v
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace4.smtc
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace4.yw
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at protected_formal: protected_formal.sv:137.9-137.53 (_witness_.check_cover_protected_formal_sv_137_345)
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace5.vcd
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace5_tb.v
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace5.smtc
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace5.yw
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at protected_formal: protected_formal.sv:133.13-133.73 (_witness_.check_cover_protected_formal_sv_133_335)
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace6.vcd
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace6_tb.v
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace6.smtc
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace6.yw
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Checking cover reachability in step 5..
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Reached cover statement in step 5 at protected_formal: protected_formal.sv:128.9-128.45 (_witness_.check_cover_protected_formal_sv_128_325)
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace7.vcd
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace7_tb.v
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace7.smtc
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace7.yw
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: ##   0:00:00  Status: passed
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: finished (returncode=0)
+SBY 21:04:31 [build/g4-formal_uniform_cover] engine_0: Status returned by engine: pass
+SBY 21:04:31 [build/g4-formal_uniform_cover] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:21 (21)
+SBY 21:04:31 [build/g4-formal_uniform_cover] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:42 (42)
+SBY 21:04:31 [build/g4-formal_uniform_cover] summary: engine_0 (smtbmc z3) returned pass
+SBY 21:04:31 [build/g4-formal_uniform_cover] summary: cover trace: build/g4-formal_uniform_cover/engine_0/trace0.vcd
+SBY 21:04:31 [build/g4-formal_uniform_cover] summary:   reached cover statement protected_formal._witness_.check_cover_protected_formal_sv_130_327 at protected_formal.sv:130.13-130.50 step 2
+SBY 21:04:31 [build/g4-formal_uniform_cover] summary:   reached cover statement protected_formal._witness_.check_cover_protected_formal_sv_140_356 at protected_formal.sv:140.9-140.59 step 2
+SBY 21:04:31 [build/g4-formal_uniform_cover] summary: cover trace: build/g4-formal_uniform_cover/engine_0/trace1.vcd
+SBY 21:04:31 [build/g4-formal_uniform_cover] summary:   reached cover statement protected_formal._witness_.check_cover_protected_formal_sv_131_331 at protected_formal.sv:131.13-131.35 step 2
+SBY 21:04:31 [build/g4-formal_uniform_cover] summary: cover trace: build/g4-formal_uniform_cover/engine_0/trace2.vcd
+SBY 21:04:31 [build/g4-formal_uniform_cover] summary:   reached cover statement protected_formal._witness_.check_cover_protected_formal_sv_134_341 at protected_formal.sv:134.13-134.41 step 3
+SBY 21:04:31 [build/g4-formal_uniform_cover] summary:   reached cover statement protected_formal._witness_.check_cover_protected_formal_sv_135_343 at protected_formal.sv:135.13-135.44 step 3
+SBY 21:04:31 [build/g4-formal_uniform_cover] summary:   reached cover statement protected_formal._witness_.check_cover_protected_formal_sv_138_348 at protected_formal.sv:138.9-138.70 step 3
+SBY 21:04:31 [build/g4-formal_uniform_cover] summary: cover trace: build/g4-formal_uniform_cover/engine_0/trace3.vcd
+SBY 21:04:31 [build/g4-formal_uniform_cover] summary:   reached cover statement protected_formal._witness_.check_cover_protected_formal_sv_132_333 at protected_formal.sv:132.13-132.39 step 3
+SBY 21:04:31 [build/g4-formal_uniform_cover] summary: cover trace: build/g4-formal_uniform_cover/engine_0/trace4.vcd
+SBY 21:04:31 [build/g4-formal_uniform_cover] summary:   reached cover statement protected_formal._witness_.check_cover_protected_formal_sv_139_352 at protected_formal.sv:139.9-139.51 step 3
+SBY 21:04:31 [build/g4-formal_uniform_cover] summary: and 3 further traces
+SBY 21:04:31 [build/g4-formal_uniform_cover] summary: see build/g4-formal_uniform_cover/PASS for a complete summary
+SBY 21:04:31 [build/g4-formal_uniform_cover] DONE (PASS, rc=0)
+SBY 21:04:31 [build/g4-formal_split_nominal] engine_0.basecase: starting process "cd build/g4-formal_split_nominal; yosys-smtbmc -s boolector --presat --unroll --noprogress -t 5  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2"
+SBY 21:04:31 [build/g4-formal_split_nominal] engine_0.basecase: ##   0:00:00  Solver: boolector
+SBY 21:04:31 [build/g4-formal_split_nominal] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY 21:04:31 [build/g4-formal_split_nominal] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY 21:04:31 [build/g4-formal_split_nominal] engine_0.basecase: ##   0:00:00  Checking assumptions in step 1..
+SBY 21:04:31 [build/g4-formal_split_nominal] engine_0.basecase: ##   0:00:00  Checking assertions in step 1..
+SBY 21:04:31 [build/g4-formal_split_nominal] engine_0.basecase: ##   0:00:00  Checking assumptions in step 2..
+SBY 21:04:31 [build/g4-formal_split_nominal] engine_0.basecase: ##   0:00:00  Checking assertions in step 2..
+SBY 21:04:31 [build/g4-formal_split_nominal] engine_0.basecase: ##   0:00:00  Checking assumptions in step 3..
+SBY 21:04:32 [build/g4-formal_split_nominal] engine_0.basecase: ##   0:00:00  Checking assertions in step 3..
+SBY 21:04:32 [build/g4-formal_split_nominal] engine_0.basecase: ##   0:00:00  Checking assumptions in step 4..
+SBY 21:04:32 [build/g4-formal_split_nominal] engine_0.basecase: ##   0:00:00  Checking assertions in step 4..
+SBY 21:04:32 [build/g4-formal_split_nominal] engine_0.basecase: ##   0:00:00  Status: passed
+SBY 21:04:32 [build/g4-formal_split_nominal] engine_0.basecase: finished (returncode=0)
+SBY 21:04:32 [build/g4-formal_split_nominal] engine_0.basecase: Status returned by engine for basecase: pass
+SBY 21:04:32 [build/g4-formal_split_nominal] engine_0.induction: starting process "cd build/g4-formal_split_nominal; yosys-smtbmc -s boolector --presat --unroll -i --noprogress -t 5  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2"
+SBY 21:04:32 [build/g4-formal_split_nominal] engine_0.induction: ##   0:00:00  Solver: boolector
+SBY 21:04:32 [build/g4-formal_split_nominal] engine_0.induction: ##   0:00:00  Trying induction in step 5..
+SBY 21:04:32 [build/g4-formal_split_nominal] engine_0.induction: ##   0:00:00  Trying induction in step 4..
+SBY 21:04:32 [build/g4-formal_split_nominal] engine_0.induction: ##   0:00:00  Trying induction in step 3..
+SBY 21:04:33 [build/g4-formal_split_nominal] engine_0.induction: ##   0:00:01  Temporal induction successful.
+SBY 21:04:33 [build/g4-formal_split_nominal] engine_0.induction: ##   0:00:01  Status: passed
+SBY 21:04:33 [build/g4-formal_split_nominal] engine_0.induction: finished (returncode=0)
+SBY 21:04:33 [build/g4-formal_split_nominal] engine_0.induction: Status returned by engine for induction: pass
+SBY 21:04:33 [build/g4-formal_split_nominal] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:23 (23)
+SBY 21:04:33 [build/g4-formal_split_nominal] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:44 (44)
+SBY 21:04:33 [build/g4-formal_split_nominal] summary: engine_0 (smtbmc boolector) returned pass for basecase
+SBY 21:04:33 [build/g4-formal_split_nominal] summary: engine_0 (smtbmc boolector) returned pass for induction
+SBY 21:04:33 [build/g4-formal_split_nominal] summary: engine_0 did not produce any traces
+SBY 21:04:33 [build/g4-formal_split_nominal] summary: successful proof by k-induction.
+SBY 21:04:33 [build/g4-formal_split_nominal] DONE (PASS, rc=0)
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: starting process "cd build/g4-formal_split_cover; yosys-smtbmc -s z3 --presat -c --noprogress -t 8  --append 0 --dump-vcd engine_0/trace%.vcd --dump-yw engine_0/trace%.yw --dump-vlogtb engine_0/trace%_tb.v --dump-smtc engine_0/trace%.smtc model/design_smt2.smt2"
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Solver: z3
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Checking cover reachability in step 0..
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Reached cover statement in step 2 at protected_formal: protected_formal.sv:130.13-130.50 (_witness_.check_cover_protected_formal_sv_130_327)
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Reached cover statement in step 2 at protected_formal: protected_formal.sv:140.9-140.59 (_witness_.check_cover_protected_formal_sv_140_356)
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Reached cover statement in step 2 at protected_formal: protected_formal.sv:131.13-131.35 (_witness_.check_cover_protected_formal_sv_131_331)
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace1.vcd
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace1_tb.v
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace1.smtc
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace1.yw
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at protected_formal: protected_formal.sv:134.13-134.41 (_witness_.check_cover_protected_formal_sv_134_341)
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at protected_formal: protected_formal.sv:135.13-135.44 (_witness_.check_cover_protected_formal_sv_135_343)
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at protected_formal: protected_formal.sv:138.9-138.70 (_witness_.check_cover_protected_formal_sv_138_348)
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace2.vcd
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace2_tb.v
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace2.smtc
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace2.yw
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at protected_formal: protected_formal.sv:132.13-132.39 (_witness_.check_cover_protected_formal_sv_132_333)
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace3.vcd
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace3_tb.v
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace3.smtc
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace3.yw
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at protected_formal: protected_formal.sv:139.9-139.51 (_witness_.check_cover_protected_formal_sv_139_352)
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace4.vcd
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace4_tb.v
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace4.smtc
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace4.yw
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at protected_formal: protected_formal.sv:133.13-133.73 (_witness_.check_cover_protected_formal_sv_133_335)
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace5.vcd
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace5_tb.v
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace5.smtc
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace5.yw
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at protected_formal: protected_formal.sv:137.9-137.53 (_witness_.check_cover_protected_formal_sv_137_345)
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace6.vcd
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace6_tb.v
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace6.smtc
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace6.yw
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Checking cover reachability in step 5..
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Reached cover statement in step 5 at protected_formal: protected_formal.sv:128.9-128.45 (_witness_.check_cover_protected_formal_sv_128_325)
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace7.vcd
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace7_tb.v
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace7.smtc
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace7.yw
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: ##   0:00:00  Status: passed
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: finished (returncode=0)
+SBY 21:04:33 [build/g4-formal_split_cover] engine_0: Status returned by engine: pass
+SBY 21:04:33 [build/g4-formal_split_cover] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:23 (23)
+SBY 21:04:33 [build/g4-formal_split_cover] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:44 (44)
+SBY 21:04:33 [build/g4-formal_split_cover] summary: engine_0 (smtbmc z3) returned pass
+SBY 21:04:33 [build/g4-formal_split_cover] summary: cover trace: build/g4-formal_split_cover/engine_0/trace0.vcd
+SBY 21:04:33 [build/g4-formal_split_cover] summary:   reached cover statement protected_formal._witness_.check_cover_protected_formal_sv_130_327 at protected_formal.sv:130.13-130.50 step 2
+SBY 21:04:33 [build/g4-formal_split_cover] summary:   reached cover statement protected_formal._witness_.check_cover_protected_formal_sv_140_356 at protected_formal.sv:140.9-140.59 step 2
+SBY 21:04:33 [build/g4-formal_split_cover] summary: cover trace: build/g4-formal_split_cover/engine_0/trace1.vcd
+SBY 21:04:33 [build/g4-formal_split_cover] summary:   reached cover statement protected_formal._witness_.check_cover_protected_formal_sv_131_331 at protected_formal.sv:131.13-131.35 step 2
+SBY 21:04:33 [build/g4-formal_split_cover] summary: cover trace: build/g4-formal_split_cover/engine_0/trace2.vcd
+SBY 21:04:33 [build/g4-formal_split_cover] summary:   reached cover statement protected_formal._witness_.check_cover_protected_formal_sv_134_341 at protected_formal.sv:134.13-134.41 step 3
+SBY 21:04:33 [build/g4-formal_split_cover] summary:   reached cover statement protected_formal._witness_.check_cover_protected_formal_sv_135_343 at protected_formal.sv:135.13-135.44 step 3
+SBY 21:04:33 [build/g4-formal_split_cover] summary:   reached cover statement protected_formal._witness_.check_cover_protected_formal_sv_138_348 at protected_formal.sv:138.9-138.70 step 3
+SBY 21:04:33 [build/g4-formal_split_cover] summary: cover trace: build/g4-formal_split_cover/engine_0/trace3.vcd
+SBY 21:04:33 [build/g4-formal_split_cover] summary:   reached cover statement protected_formal._witness_.check_cover_protected_formal_sv_132_333 at protected_formal.sv:132.13-132.39 step 3
+SBY 21:04:33 [build/g4-formal_split_cover] summary: cover trace: build/g4-formal_split_cover/engine_0/trace4.vcd
+SBY 21:04:33 [build/g4-formal_split_cover] summary:   reached cover statement protected_formal._witness_.check_cover_protected_formal_sv_139_352 at protected_formal.sv:139.9-139.51 step 3
+SBY 21:04:33 [build/g4-formal_split_cover] summary: and 3 further traces
+SBY 21:04:33 [build/g4-formal_split_cover] summary: see build/g4-formal_split_cover/PASS for a complete summary
+SBY 21:04:33 [build/g4-formal_split_cover] DONE (PASS, rc=0)
+SBY 21:04:33 [build/g4-formal_compact_prove] engine_0.basecase: starting process "cd build/g4-formal_compact_prove; yosys-smtbmc -s boolector --presat --unroll --noprogress -t 5  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2"
+SBY 21:04:33 [build/g4-formal_compact_prove] engine_0.basecase: ##   0:00:00  Solver: boolector
+SBY 21:04:33 [build/g4-formal_compact_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY 21:04:33 [build/g4-formal_compact_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY 21:04:33 [build/g4-formal_compact_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 1..
+SBY 21:04:33 [build/g4-formal_compact_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 1..
+SBY 21:04:33 [build/g4-formal_compact_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 2..
+SBY 21:04:33 [build/g4-formal_compact_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 2..
+SBY 21:04:33 [build/g4-formal_compact_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 3..
+SBY 21:04:34 [build/g4-formal_compact_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 3..
+SBY 21:04:34 [build/g4-formal_compact_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 4..
+SBY 21:04:34 [build/g4-formal_compact_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 4..
+SBY 21:04:34 [build/g4-formal_compact_prove] engine_0.basecase: ##   0:00:01  Status: passed
+SBY 21:04:34 [build/g4-formal_compact_prove] engine_0.basecase: finished (returncode=0)
+SBY 21:04:34 [build/g4-formal_compact_prove] engine_0.basecase: Status returned by engine for basecase: pass
+SBY 21:04:34 [build/g4-formal_compact_prove] engine_0.induction: starting process "cd build/g4-formal_compact_prove; yosys-smtbmc -s boolector --presat --unroll -i --noprogress -t 5  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2"
+SBY 21:04:34 [build/g4-formal_compact_prove] engine_0.induction: ##   0:00:00  Solver: boolector
+SBY 21:04:34 [build/g4-formal_compact_prove] engine_0.induction: ##   0:00:00  Trying induction in step 5..
+SBY 21:04:35 [build/g4-formal_compact_prove] engine_0.induction: ##   0:00:00  Trying induction in step 4..
+SBY 21:04:35 [build/g4-formal_compact_prove] engine_0.induction: ##   0:00:00  Trying induction in step 3..
+SBY 21:04:36 [build/g4-formal_split_prove] engine_0.induction: ##   0:00:05  Temporal induction successful.
+SBY 21:04:36 [build/g4-formal_split_prove] engine_0.induction: ##   0:00:05  Status: passed
+SBY 21:04:36 [build/g4-formal_split_prove] engine_0.induction: finished (returncode=0)
+SBY 21:04:36 [build/g4-formal_split_prove] engine_0.induction: Status returned by engine for induction: pass
+SBY 21:04:36 [build/g4-formal_split_prove] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:26 (26)
+SBY 21:04:36 [build/g4-formal_split_prove] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:51 (51)
+SBY 21:04:36 [build/g4-formal_split_prove] summary: engine_0 (smtbmc boolector) returned pass for basecase
+SBY 21:04:36 [build/g4-formal_split_prove] summary: engine_0 (smtbmc boolector) returned pass for induction
+SBY 21:04:36 [build/g4-formal_split_prove] summary: engine_0 did not produce any traces
+SBY 21:04:36 [build/g4-formal_split_prove] summary: successful proof by k-induction.
+SBY 21:04:36 [build/g4-formal_split_prove] DONE (PASS, rc=0)
+SBY 21:04:36 [build/g4-formal_compact_nominal] engine_0.basecase: starting process "cd build/g4-formal_compact_nominal; yosys-smtbmc -s boolector --presat --unroll --noprogress -t 5  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2"
+SBY 21:04:36 [build/g4-formal_compact_nominal] engine_0.basecase: ##   0:00:00  Solver: boolector
+SBY 21:04:36 [build/g4-formal_compact_nominal] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY 21:04:36 [build/g4-formal_compact_nominal] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY 21:04:36 [build/g4-formal_compact_nominal] engine_0.basecase: ##   0:00:00  Checking assumptions in step 1..
+SBY 21:04:36 [build/g4-formal_compact_nominal] engine_0.basecase: ##   0:00:00  Checking assertions in step 1..
+SBY 21:04:36 [build/g4-formal_compact_nominal] engine_0.basecase: ##   0:00:00  Checking assumptions in step 2..
+SBY 21:04:36 [build/g4-formal_compact_nominal] engine_0.basecase: ##   0:00:00  Checking assertions in step 2..
+SBY 21:04:36 [build/g4-formal_compact_nominal] engine_0.basecase: ##   0:00:00  Checking assumptions in step 3..
+SBY 21:04:36 [build/g4-formal_compact_nominal] engine_0.basecase: ##   0:00:00  Checking assertions in step 3..
+SBY 21:04:37 [build/g4-formal_compact_nominal] engine_0.basecase: ##   0:00:00  Checking assumptions in step 4..
+SBY 21:04:37 [build/g4-formal_compact_nominal] engine_0.basecase: ##   0:00:00  Checking assertions in step 4..
+SBY 21:04:37 [build/g4-formal_compact_nominal] engine_0.basecase: ##   0:00:00  Status: passed
+SBY 21:04:37 [build/g4-formal_compact_nominal] engine_0.basecase: finished (returncode=0)
+SBY 21:04:37 [build/g4-formal_compact_nominal] engine_0.basecase: Status returned by engine for basecase: pass
+SBY 21:04:37 [build/g4-formal_compact_nominal] engine_0.induction: starting process "cd build/g4-formal_compact_nominal; yosys-smtbmc -s boolector --presat --unroll -i --noprogress -t 5  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2"
+SBY 21:04:37 [build/g4-formal_compact_nominal] engine_0.induction: ##   0:00:00  Solver: boolector
+SBY 21:04:37 [build/g4-formal_compact_nominal] engine_0.induction: ##   0:00:00  Trying induction in step 5..
+SBY 21:04:37 [build/g4-formal_compact_nominal] engine_0.induction: ##   0:00:00  Trying induction in step 4..
+SBY 21:04:37 [build/g4-formal_compact_nominal] engine_0.induction: ##   0:00:00  Trying induction in step 3..
+SBY 21:04:38 [build/g4-formal_compact_nominal] engine_0.induction: ##   0:00:01  Temporal induction successful.
+SBY 21:04:38 [build/g4-formal_compact_nominal] engine_0.induction: ##   0:00:01  Status: passed
+SBY 21:04:38 [build/g4-formal_compact_nominal] engine_0.induction: finished (returncode=0)
+SBY 21:04:38 [build/g4-formal_compact_nominal] engine_0.induction: Status returned by engine for induction: pass
+SBY 21:04:38 [build/g4-formal_compact_nominal] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:28 (28)
+SBY 21:04:38 [build/g4-formal_compact_nominal] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:53 (53)
+SBY 21:04:38 [build/g4-formal_compact_nominal] summary: engine_0 (smtbmc boolector) returned pass for basecase
+SBY 21:04:38 [build/g4-formal_compact_nominal] summary: engine_0 (smtbmc boolector) returned pass for induction
+SBY 21:04:38 [build/g4-formal_compact_nominal] summary: engine_0 did not produce any traces
+SBY 21:04:38 [build/g4-formal_compact_nominal] summary: successful proof by k-induction.
+SBY 21:04:38 [build/g4-formal_compact_nominal] DONE (PASS, rc=0)
+SBY 21:04:38 [build/g4-formal_compact_cover] prep: starting process "cd build/g4-formal_compact_cover/model; yosys -ql design_prep.log design_prep.ys"
+SBY 21:04:38 [build/g4-formal_compact_cover] prep: finished (returncode=0)
+SBY 21:04:38 [build/g4-formal_compact_cover] smt2: starting process "cd build/g4-formal_compact_cover/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY 21:04:38 [build/g4-formal_compact_cover] smt2: finished (returncode=0)
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: starting process "cd build/g4-formal_compact_cover; yosys-smtbmc -s z3 --presat -c --noprogress -t 8  --append 0 --dump-vcd engine_0/trace%.vcd --dump-yw engine_0/trace%.yw --dump-vlogtb engine_0/trace%_tb.v --dump-smtc engine_0/trace%.smtc model/design_smt2.smt2"
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Solver: z3
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Checking cover reachability in step 0..
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Reached cover statement in step 2 at protected_formal: protected_formal.sv:130.13-130.50 (_witness_.check_cover_protected_formal_sv_130_327)
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Reached cover statement in step 2 at protected_formal: protected_formal.sv:140.9-140.59 (_witness_.check_cover_protected_formal_sv_140_356)
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Reached cover statement in step 2 at protected_formal: protected_formal.sv:131.13-131.35 (_witness_.check_cover_protected_formal_sv_131_331)
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace1.vcd
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace1_tb.v
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace1.smtc
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace1.yw
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at protected_formal: protected_formal.sv:134.13-134.41 (_witness_.check_cover_protected_formal_sv_134_341)
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at protected_formal: protected_formal.sv:135.13-135.44 (_witness_.check_cover_protected_formal_sv_135_343)
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at protected_formal: protected_formal.sv:138.9-138.70 (_witness_.check_cover_protected_formal_sv_138_348)
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace2.vcd
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace2_tb.v
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace2.smtc
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace2.yw
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at protected_formal: protected_formal.sv:137.9-137.53 (_witness_.check_cover_protected_formal_sv_137_345)
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace3.vcd
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace3_tb.v
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace3.smtc
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace3.yw
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at protected_formal: protected_formal.sv:139.9-139.51 (_witness_.check_cover_protected_formal_sv_139_352)
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace4.vcd
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace4_tb.v
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace4.smtc
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace4.yw
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at protected_formal: protected_formal.sv:132.13-132.39 (_witness_.check_cover_protected_formal_sv_132_333)
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace5.vcd
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace5_tb.v
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace5.smtc
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace5.yw
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at protected_formal: protected_formal.sv:133.13-133.73 (_witness_.check_cover_protected_formal_sv_133_335)
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace6.vcd
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace6_tb.v
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace6.smtc
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace6.yw
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Checking cover reachability in step 5..
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Reached cover statement in step 5 at protected_formal: protected_formal.sv:128.9-128.45 (_witness_.check_cover_protected_formal_sv_128_325)
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace7.vcd
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace7_tb.v
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace7.smtc
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace7.yw
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: ##   0:00:00  Status: passed
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: finished (returncode=0)
+SBY 21:04:38 [build/g4-formal_compact_cover] engine_0: Status returned by engine: pass
+SBY 21:04:38 [build/g4-formal_compact_cover] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:28 (28)
+SBY 21:04:38 [build/g4-formal_compact_cover] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:53 (53)
+SBY 21:04:38 [build/g4-formal_compact_cover] summary: engine_0 (smtbmc z3) returned pass
+SBY 21:04:38 [build/g4-formal_compact_cover] summary: cover trace: build/g4-formal_compact_cover/engine_0/trace0.vcd
+SBY 21:04:38 [build/g4-formal_compact_cover] summary:   reached cover statement protected_formal._witness_.check_cover_protected_formal_sv_130_327 at protected_formal.sv:130.13-130.50 step 2
+SBY 21:04:38 [build/g4-formal_compact_cover] summary:   reached cover statement protected_formal._witness_.check_cover_protected_formal_sv_140_356 at protected_formal.sv:140.9-140.59 step 2
+SBY 21:04:38 [build/g4-formal_compact_cover] summary: cover trace: build/g4-formal_compact_cover/engine_0/trace1.vcd
+SBY 21:04:38 [build/g4-formal_compact_cover] summary:   reached cover statement protected_formal._witness_.check_cover_protected_formal_sv_131_331 at protected_formal.sv:131.13-131.35 step 2
+SBY 21:04:38 [build/g4-formal_compact_cover] summary: cover trace: build/g4-formal_compact_cover/engine_0/trace2.vcd
+SBY 21:04:38 [build/g4-formal_compact_cover] summary:   reached cover statement protected_formal._witness_.check_cover_protected_formal_sv_134_341 at protected_formal.sv:134.13-134.41 step 3
+SBY 21:04:38 [build/g4-formal_compact_cover] summary:   reached cover statement protected_formal._witness_.check_cover_protected_formal_sv_135_343 at protected_formal.sv:135.13-135.44 step 3
+SBY 21:04:38 [build/g4-formal_compact_cover] summary:   reached cover statement protected_formal._witness_.check_cover_protected_formal_sv_138_348 at protected_formal.sv:138.9-138.70 step 3
+SBY 21:04:38 [build/g4-formal_compact_cover] summary: cover trace: build/g4-formal_compact_cover/engine_0/trace3.vcd
+SBY 21:04:38 [build/g4-formal_compact_cover] summary:   reached cover statement protected_formal._witness_.check_cover_protected_formal_sv_137_345 at protected_formal.sv:137.9-137.53 step 3
+SBY 21:04:38 [build/g4-formal_compact_cover] summary: cover trace: build/g4-formal_compact_cover/engine_0/trace4.vcd
+SBY 21:04:38 [build/g4-formal_compact_cover] summary:   reached cover statement protected_formal._witness_.check_cover_protected_formal_sv_139_352 at protected_formal.sv:139.9-139.51 step 3
+SBY 21:04:38 [build/g4-formal_compact_cover] summary: and 3 further traces
+SBY 21:04:38 [build/g4-formal_compact_cover] summary: see build/g4-formal_compact_cover/PASS for a complete summary
+SBY 21:04:38 [build/g4-formal_compact_cover] DONE (PASS, rc=0)
+SBY 21:04:40 [build/g4-formal_compact_prove] engine_0.induction: ##   0:00:05  Temporal induction successful.
+SBY 21:04:40 [build/g4-formal_compact_prove] engine_0.induction: ##   0:00:05  Status: passed
+SBY 21:04:40 [build/g4-formal_compact_prove] engine_0.induction: finished (returncode=0)
+SBY 21:04:40 [build/g4-formal_compact_prove] engine_0.induction: Status returned by engine for induction: pass
+SBY 21:04:40 [build/g4-formal_compact_prove] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:29 (29)
+SBY 21:04:40 [build/g4-formal_compact_prove] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:59 (59)
+SBY 21:04:40 [build/g4-formal_compact_prove] summary: engine_0 (smtbmc boolector) returned pass for basecase
+SBY 21:04:40 [build/g4-formal_compact_prove] summary: engine_0 (smtbmc boolector) returned pass for induction
+SBY 21:04:40 [build/g4-formal_compact_prove] summary: engine_0 did not produce any traces
+SBY 21:04:40 [build/g4-formal_compact_prove] summary: successful proof by k-induction.
+SBY 21:04:40 [build/g4-formal_compact_prove] DONE (PASS, rc=0)
+PYTHON="/local-review/bin/python" SBY="sby" ./formal/check_protected_mutation.sh
+SBY 21:04:40 [proof] Copy '/local-review/source/build/g4-mutation.zIkh0d/rtl/rakshak_apb_access.sv' to '/local-review/source/build/g4-mutation.zIkh0d/proof/src/rakshak_apb_access.sv'.
+SBY 21:04:40 [proof] Copy '/local-review/source/build/g4-mutation.zIkh0d/rtl/rakshak_hamming.sv' to '/local-review/source/build/g4-mutation.zIkh0d/proof/src/rakshak_hamming.sv'.
+SBY 21:04:40 [proof] Copy '/local-review/source/build/g4-mutation.zIkh0d/rtl/rakshak_state_code.sv' to '/local-review/source/build/g4-mutation.zIkh0d/proof/src/rakshak_state_code.sv'.
+SBY 21:04:40 [proof] Copy '/local-review/source/build/g4-mutation.zIkh0d/rtl/rakshak_apb_protected.sv' to '/local-review/source/build/g4-mutation.zIkh0d/proof/src/rakshak_apb_protected.sv'.
+SBY 21:04:40 [proof] Copy '/local-review/source/build/g4-mutation.zIkh0d/formal/protected_formal.sv' to '/local-review/source/build/g4-mutation.zIkh0d/proof/src/protected_formal.sv'.
+SBY 21:04:40 [proof] engine_0: smtbmc boolector
+SBY 21:04:40 [proof] base: starting process "cd proof/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 21:04:41 [proof] base: finished (returncode=0)
+SBY 21:04:41 [proof] prep: starting process "cd proof/model; yosys -ql design_prep.log design_prep.ys"
+SBY 21:04:41 [proof] prep: finished (returncode=0)
+SBY 21:04:41 [proof] smt2: starting process "cd proof/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY 21:04:41 [proof] smt2: finished (returncode=0)
+SBY 21:04:41 [proof] engine_0.basecase: starting process "cd proof; yosys-smtbmc -s boolector --presat --unroll --noprogress -t 5  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2"
+SBY 21:04:41 [proof] engine_0.induction: starting process "cd proof; yosys-smtbmc -s boolector --presat --unroll -i --noprogress -t 5  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2"
+SBY 21:04:41 [proof] engine_0.basecase: ##   0:00:00  Solver: boolector
+SBY 21:04:41 [proof] engine_0.induction: ##   0:00:00  Solver: boolector
+SBY 21:04:42 [proof] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY 21:04:42 [proof] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY 21:04:42 [proof] engine_0.induction: ##   0:00:00  Trying induction in step 5..
+SBY 21:04:42 [proof] engine_0.basecase: ##   0:00:00  Checking assumptions in step 1..
+SBY 21:04:42 [proof] engine_0.basecase: ##   0:00:00  Checking assertions in step 1..
+SBY 21:04:42 [proof] engine_0.induction: ##   0:00:00  Trying induction in step 4..
+SBY 21:04:42 [proof] engine_0.basecase: ##   0:00:00  Checking assumptions in step 2..
+SBY 21:04:42 [proof] engine_0.basecase: ##   0:00:00  Checking assertions in step 2..
+SBY 21:04:42 [proof] engine_0.basecase: ##   0:00:00  Checking assumptions in step 3..
+SBY 21:04:42 [proof] engine_0.basecase: ##   0:00:00  Checking assertions in step 3..
+SBY 21:04:42 [proof] engine_0.induction: ##   0:00:00  Trying induction in step 3..
+SBY 21:04:42 [proof] engine_0.basecase: ##   0:00:00  BMC failed!
+SBY 21:04:42 [proof] engine_0.basecase: ##   0:00:00  Assert failed in protected_formal: protected_formal.sv:113.13-113.59 (_witness_.check_assert_protected_formal_sv_113_292)
+SBY 21:04:42 [proof] engine_0.basecase: ##   0:00:00  Assert failed in protected_formal: protected_formal.sv:114.13-114.53 (_witness_.check_assert_protected_formal_sv_114_294)
+SBY 21:04:42 [proof] engine_0.basecase: ##   0:00:00  Writing trace to VCD file: engine_0/trace.vcd
+SBY 21:04:42 [proof] engine_0.basecase: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace_tb.v
+SBY 21:04:42 [proof] engine_0.basecase: ##   0:00:00  Writing trace to constraints file: engine_0/trace.smtc
+SBY 21:04:42 [proof] engine_0.basecase: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace.yw
+SBY 21:04:42 [proof] engine_0.basecase: ##   0:00:00  Status: failed
+SBY 21:04:42 [proof] engine_0.basecase: finished (returncode=1)
+SBY 21:04:42 [proof] engine_0.basecase: Status returned by engine for basecase: FAIL
+SBY 21:04:42 [proof] engine_0.induction: terminating process
+SBY 21:04:42 [proof] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:02 (2)
+SBY 21:04:42 [proof] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:02 (2)
+SBY 21:04:42 [proof] summary: engine_0 (smtbmc boolector) returned FAIL for basecase
+SBY 21:04:42 [proof] summary: counterexample trace [basecase]: proof/engine_0/trace.vcd
+SBY 21:04:42 [proof] summary:   failed assertion protected_formal._witness_.check_assert_protected_formal_sv_113_292 at protected_formal.sv:113.13-113.59 step 3
+SBY 21:04:42 [proof] summary:   failed assertion protected_formal._witness_.check_assert_protected_formal_sv_114_294 at protected_formal.sv:114.13-114.53 step 3
+SBY 21:04:42 [proof] DONE (FAIL, rc=2)
+SBY 21:04:42 The following tasks failed: ['split_prove']
+Expected dropped-repair mutation counterexample in /local-review/source/build/g4-mutation.zIkh0d/proof/engine_0/trace.vcd
+/local-review/bin/python formal/audit_protected_state.py
+Yosys 0.64 (git sha1 d8dab5b32666564eca8e18f412973853ce006e61, clang++ 21.0.0 -fPIC -O3)
+read_verilog -sv rtl/rakshak_apb_access.sv rtl/rakshak_hamming.sv rtl/rakshak_state_code.sv rtl/rakshak_apb_protected.sv; hierarchy -top rakshak_apb_protected -chparam VARIANT 0; synth -top rakshak_apb_protected -flatten; check -assert; write_json build/g4-audit-uniform.json
+PASS uniform: 104 independent Q outputs, APB-only production ports.
+read_verilog -sv rtl/rakshak_apb_access.sv rtl/rakshak_hamming.sv rtl/rakshak_state_code.sv rtl/rakshak_apb_protected.sv; hierarchy -top rakshak_apb_protected -chparam VARIANT 1; synth -top rakshak_apb_protected -flatten; check -assert; write_json build/g4-audit-tmr.json
+PASS tmr: 291 independent Q outputs, APB-only production ports.
+read_verilog -sv rtl/rakshak_apb_access.sv rtl/rakshak_hamming.sv rtl/rakshak_state_code.sv rtl/rakshak_apb_protected.sv; hierarchy -top rakshak_apb_protected -chparam VARIANT 2; synth -top rakshak_apb_protected -flatten; check -assert; write_json build/g4-audit-split.json
+PASS split: 109 independent Q outputs, APB-only production ports.
+read_verilog -sv rtl/rakshak_apb_access.sv rtl/rakshak_hamming.sv rtl/rakshak_state_code.sv rtl/rakshak_apb_protected.sv; hierarchy -top rakshak_apb_protected -chparam VARIANT 3; synth -top rakshak_apb_protected -flatten; check -assert; write_json build/g4-audit-compact.json
+PASS compact: 103 independent Q outputs, APB-only production ports.

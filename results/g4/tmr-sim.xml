@@ -1,0 +1,7 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="20261201" />
+    <testcase name="all_sites_and_phases" classname="test_protected" file="/local-review/Downloads/Rakshak/sim/test_protected.py" lineno="46" time="0.4903838634490967" sim_time_ns="165870.0" ratio_time="338245.2245336123" />
+    <testcase name="matched_fault_free_traffic" classname="test_protected" file="/local-review/Downloads/Rakshak/sim/test_protected.py" lineno="85" time="0.060849905014038086" sim_time_ns="20570.0" ratio_time="338044.8990882483" />
+  </testsuite>
+</testsuites>

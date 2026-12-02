@@ -1,0 +1,3 @@
+top-level LVS of rakshak_chip, magic: FAIL
+final result: Netlists do not match.
+cells that did not match on the first try (Netgen then flattens them): 3

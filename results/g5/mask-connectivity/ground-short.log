@@ -1,0 +1,11 @@
+Probed 37553 endpoints across 2 observed expected nets
+Missing endpoints: 0
+Endpoints spanning multiple components: 0
+Endpoints with unresolved hierarchical components: 0
+Expected nets split across components: 0
+Components with multiple expected nets: 1
+missing examples: []
+ambiguous examples: []
+split examples: []
+merged examples: [('IOVSS', 'VSS')]
+Confirmed the intended ground-short control

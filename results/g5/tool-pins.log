@@ -1,0 +1,25 @@
+Linux VM memory bytes 4106539008, CPU count 8
+linux/arm64 ["ghcr.io/librelane/librelane@sha256:32244c826f512166840284332874bd9c26e5fd780b11cf23076c5dae8e2c3e04"]
+LibreLane v3.1.0.dev3
+
+Copyright ©2025-2026 LibreLane Contributors
+
+Adapted from OpenLane 2.0
+Copyright ©2020-2025 Efabless Corporation
+
+Available under the Apache License, version 2. Included with the source code,
+but you can also get a copy at https://www.apache.org/licenses/LICENSE-2.0
+
+Included tools and utilities may be distributed under stricter licenses.
+Yosys 0.66 (git sha1 86f2ddebce7e98ce7cacc27e8a5c14cb53b51b51, clang++ 21.1.8 -fPIC -O3)
+dcf36133a369abc8f3c5e5738cd4d82e4903c0e0 
+KLayout 0.30.9
+8.3.674
+2c7d3b39580f9d165306a008608b8fb28c616a02
+89d42ee6d2fd9b50b86a1aada6fee6673c3e6008
+fe5dfdb174f1e7b70f46ef366831c3a7d2ef44bc90981f13a430d78c55426dd3  libs.tech/klayout/tech/drc/ihp-sg13g2.drc
+cc2f1457cbc6334f8ec726466d470fc7d0bbcf77836510e53b26ea19b401a1ac  libs.tech/klayout/tech/drc/rule_decks/density.drc
+7677a8918689f452e80405ad16a83e744709342574f2aedcc507c2758986b396  libs.ref/sg13g2_stdcell/lib/sg13g2_stdcell_typ_1p20V_25C.lib
+1ac6a0301184b3a8aa1a4a01910967f624c8e869517777f529985f11f04588c3  libs.ref/sg13g2_stdcell/lib/sg13g2_stdcell_slow_1p08V_125C.lib
+f191a3132d0f2f59ca2721884cdb1d8360c8fbf3e0012056af62583dd69ae701  libs.ref/sg13g2_stdcell/lib/sg13g2_stdcell_fast_1p32V_m40C.lib
+fefb19df14f6a440ce8bb7f396531638b6ea00bab6747d8a604d9cbb7ff3c8e7  libs.ref/sg13g2_io/lib/sg13g2_io_slow_1p08V_3p0V_125C.lib

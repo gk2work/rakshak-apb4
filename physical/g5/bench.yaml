@@ -1,0 +1,22 @@
+meta:
+  version: 3
+  flow: Classic
+
+DESIGN_NAME: rakshak_bench
+VERILOG_FILES:
+  - dir::../src/physical/g5/rakshak_bench.sv
+  - dir::../src/rtl/rakshak_apb_access.sv
+  - dir::../src/rtl/rakshak_apb_baseline.sv
+  - dir::../src/rtl/rakshak_apb_protected.sv
+  - dir::../src/rtl/rakshak_state_code.sv
+  - dir::../src/rtl/rakshak_hamming.sv
+
+CLOCK_PORT: PCLK
+CLOCK_PERIOD: 20
+PNR_SDC_FILE: dir::../src/physical/g5/bench.sdc
+SIGNOFF_SDC_FILE: dir::../src/physical/g5/bench.sdc
+FALLBACK_SDC: dir::../src/physical/g5/bench.sdc
+FP_SIZING: absolute
+DIE_AREA: [0, 0, 420, 420]
+CORE_AREA: [20, 20, 400, 400]
+PL_TARGET_DENSITY_PCT: 45

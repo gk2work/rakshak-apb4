@@ -1,0 +1,25 @@
+cell,reference,comparison_status,schematic_ports,extracted_ports
+sg13g2_inv_1,stock,Match,Y A VDD VSS,A VDD VSS Y
+sg13g2_inv_1,normalized,Match,Y A VDD VSS,A VDD VSS Y
+sg13g2_io_inv_x1,stock,NoMatch,nq i vdd vss,i|vdd nq vss
+sg13g2_io_inv_x1,normalized,NoMatch,nq i vdd vss,i|vdd nq vss
+sg13g2_io_nand2_x1,stock,NoMatch,nq i0 i1 vdd vss,i0 i1 nq vdd vss
+sg13g2_io_nand2_x1,normalized,NoMatch,nq i0 i1 vdd vss,i0 i1 nq vdd vss
+sg13g2_DCNDiode,stock,NoMatch,anode cathode guard,anode cathode cathode$1
+sg13g2_DCNDiode,normalized,NoMatch,anode cathode guard,anode cathode cathode$1
+sg13g2_DCPDiode,stock,NoMatch,anode cathode guard,anode anode$1 cathode guard
+sg13g2_DCPDiode,normalized,NoMatch,anode cathode guard,anode anode$1 cathode guard
+sg13g2_IOPadIn,stock,Skipped,pad p2c vdd vss iovdd iovss,iovdd iovss iovss$1 p2c pad vdd vss
+sg13g2_IOPadIn,normalized,Skipped,pad p2c vdd vss iovdd iovss,iovdd iovss iovss$1 p2c pad vdd vss
+sg13g2_IOPadInOut16mA,stock,Skipped,pad c2p p2c c2p_en vdd vss iovdd iovss,c2p c2p_en iovdd iovdd$1 iovss p2c pad vdd vss
+sg13g2_IOPadInOut16mA,normalized,Skipped,pad c2p p2c c2p_en vdd vss iovdd iovss,c2p c2p_en iovdd iovdd$1 iovss p2c pad vdd vss
+sg13g2_IOPadOut30mA,stock,Skipped,pad c2p vdd vss iovdd iovss,c2p iovdd iovdd$1 iovss pad vdd vss
+sg13g2_IOPadOut30mA,normalized,Skipped,pad c2p vdd vss iovdd iovss,c2p iovdd iovdd$1 iovss pad vdd vss
+sg13g2_IOPadVdd,stock,Skipped,vdd vss iovdd iovss,iovss iovss$1 vdd vss
+sg13g2_IOPadVdd,normalized,Skipped,vdd vss iovdd iovss,iovss iovss$1 vdd vss
+sg13g2_IOPadVss,stock,Skipped,vdd vss iovdd iovss,iovdd iovss iovss$1 vss
+sg13g2_IOPadVss,normalized,Skipped,vdd vss iovdd iovss,iovdd iovss iovss$1 vss
+sg13g2_IOPadIOVdd,stock,Skipped,vdd vss iovdd iovss,iovdd iovss iovss$1 vss
+sg13g2_IOPadIOVdd,normalized,Skipped,vdd vss iovdd iovss,iovdd iovss iovss$1 vss
+sg13g2_IOPadIOVss,stock,Skipped,vdd vss iovdd iovss,iovdd iovss vss
+sg13g2_IOPadIOVss,normalized,Skipped,vdd vss iovdd iovss,iovdd iovss vss

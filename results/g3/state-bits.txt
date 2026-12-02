@@ -1,0 +1,3 @@
+scratch 32
+event_count 32
+Total sequential bits: 64

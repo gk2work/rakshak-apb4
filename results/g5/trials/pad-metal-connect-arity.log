@@ -1,0 +1,7 @@
+ERROR: In /scripts/check-pad-metal.lvs: 'connect': wrong number of arguments (given 1, expected 2)
+ERROR: RuntimeError: 'connect': wrong number of arguments (given 1, expected 2) in Executable::execute
+  /scripts/check-pad-metal.lvs:9:in 'block in LVS::LVSExecutable#execute'
+  /scripts/check-pad-metal.lvs:9:in 'Array#each'
+  /scripts/check-pad-metal.lvs:9:in 'LVS::LVSExecutable#execute'
+  :/built-in-macros/lvs_interpreters.lym:31:in 'BasicObject#instance_eval'
+  :/built-in-macros/lvs_interpreters.lym:31:in 'LVS::LVSExecutable#execute'

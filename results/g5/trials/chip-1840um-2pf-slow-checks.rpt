@@ -1,0 +1,245 @@
+
+===========================================================================
+report_checks -unconstrained
+===========================================================================
+======================= nom_slow_1p08V_125C Corner ===================================
+
+Startpoint: RESET_N_PAD (input port clocked by apb_clock)
+Endpoint: DATA_PAD[8] (output port clocked by apb_clock)
+Path Group: apb_clock
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock apb_clock (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                  4.000000    4.000000 ^ input external delay
+     2    0.267806    0.500000    0.000000    4.000000 ^ RESET_N_PAD (inout)
+                                                         RESET_N_PAD (net)
+                      0.666667    0.000000    4.000000 ^ reset_pad/pad (sg13g2_IOPadIn)
+     1    0.026789    0.098678    0.424567    4.424568 ^ reset_pad/p2c (sg13g2_IOPadIn)
+                                                         core.PRESETn (net)
+                      0.074335    0.003494    4.428061 ^ hold213/A (sg13g2_dlygate4sd3_1)
+     1    0.027852    0.199260    0.714106    5.142167 ^ hold213/X (sg13g2_dlygate4sd3_1)
+                                                         net212 (net)
+                      0.199345    0.003870    5.146037 ^ fanout60/A (sg13g2_buf_1)
+     5    0.114976    0.723596    0.645857    5.791894 ^ fanout60/X (sg13g2_buf_1)
+                                                         net60 (net)
+                      0.724293    0.018644    5.810538 ^ fanout56/A (sg13g2_buf_1)
+     8    0.061486    0.393967    0.534044    6.344583 ^ fanout56/X (sg13g2_buf_1)
+                                                         net56 (net)
+                      0.394340    0.010007    6.354589 ^ _1220_/A (sg13g2_nand3_1)
+     3    0.012578    0.256540    0.318786    6.673376 v _1220_/Y (sg13g2_nand3_1)
+                                                         _0456_ (net)
+                      0.256540    0.000385    6.673760 v _1230_/B (sg13g2_nor2_2)
+     5    0.163859    1.058973    0.880738    7.554498 ^ _1230_/Y (sg13g2_nor2_2)
+                                                         drive_data (net)
+                      1.060933    0.037850    7.592348 ^ _1231_/B (sg13g2_nand2_1)
+     3    0.043604    0.551160    0.761953    8.354300 v _1231_/Y (sg13g2_nand2_1)
+                                                         _0464_ (net)
+                      0.551160    0.001850    8.356151 v fanout21/A (sg13g2_buf_1)
+     5    0.085768    0.445866    0.553350    8.909501 v fanout21/X (sg13g2_buf_1)
+                                                         net21 (net)
+                      0.445902    0.003429    8.912930 v fanout20/A (sg13g2_buf_1)
+     8    0.046684    0.248729    0.393238    9.306169 v fanout20/X (sg13g2_buf_1)
+                                                         net20 (net)
+                      0.248741    0.002002    9.308170 v _1645_/B1 (sg13g2_a21oi_1)
+     1    0.110750    1.425520    1.159612   10.467782 ^ _1645_/Y (sg13g2_a21oi_1)
+                                                         core.PRDATA[8] (net)
+                      1.902543    0.037135   10.504917 ^ data[8].pad/c2p (sg13g2_IOPadInOut30mA)
+     2    2.426110    2.377448    3.454345   13.959263 ^ data[8].pad/pad (sg13g2_IOPadInOut30mA)
+                                                         DATA_PAD[8] (net)
+                      1.783086    0.000000   13.959263 ^ DATA_PAD[8] (inout)
+                                             13.959263   data arrival time
+
+                                 20.000000   20.000000   clock apb_clock (rise edge)
+                                  0.000000   20.000000   clock network delay (propagated)
+                                 -0.200000   19.800001   clock uncertainty
+                                  0.000000   19.800001   clock reconvergence pessimism
+                                 -4.000000   15.800000   output external delay
+                                             15.800000   data required time
+---------------------------------------------------------------------------------------------
+                                             15.800000   data required time
+                                            -13.959263   data arrival time
+---------------------------------------------------------------------------------------------
+                                              1.840737   slack (MET)
+
+
+
+
+===========================================================================
+report_checks --slack_max -0.01
+============================================================================
+======================= nom_slow_1p08V_125C Corner ===================================
+
+No paths found.
+
+
+===========================================================================
+ report_check_types -max_slew -max_cap -max_fanout -violators
+============================================================================
+======================= nom_slow_1p08V_125C Corner ===================================
+
+max slew
+
+Pin                                        Limit        Slew       Slack
+------------------------------------------------------------------------
+data[31].pad/pad                        3.500000    3.632277   -0.132278 (VIOLATED)
+data[8].pad/pad                         3.500000    3.541498   -0.041498 (VIOLATED)
+data[9].pad/pad                         3.500000    3.541498   -0.041498 (VIOLATED)
+data[10].pad/pad                        3.500000    3.541497   -0.041497 (VIOLATED)
+data[11].pad/pad                        3.500000    3.541497   -0.041497 (VIOLATED)
+data[26].pad/pad                        3.500000    3.541496   -0.041496 (VIOLATED)
+data[27].pad/pad                        3.500000    3.541496   -0.041496 (VIOLATED)
+data[28].pad/pad                        3.500000    3.541495   -0.041495 (VIOLATED)
+data[29].pad/pad                        3.500000    3.541495   -0.041495 (VIOLATED)
+data[30].pad/pad                        3.500000    3.541495   -0.041495 (VIOLATED)
+data[2].pad/pad                         3.500000    3.541494   -0.041494 (VIOLATED)
+data[0].pad/pad                         3.500000    3.541494   -0.041494 (VIOLATED)
+data[1].pad/pad                         3.500000    3.541494   -0.041494 (VIOLATED)
+data[24].pad/pad                        3.500000    3.541493   -0.041493 (VIOLATED)
+data[7].pad/pad                         3.500000    3.541493   -0.041493 (VIOLATED)
+data[25].pad/pad                        3.500000    3.541493   -0.041493 (VIOLATED)
+data[6].pad/pad                         3.500000    3.541493   -0.041493 (VIOLATED)
+data[16].pad/pad                        3.500000    3.541492   -0.041493 (VIOLATED)
+data[17].pad/pad                        3.500000    3.541492   -0.041493 (VIOLATED)
+data[5].pad/pad                         3.500000    3.541492   -0.041493 (VIOLATED)
+data[18].pad/pad                        3.500000    3.541492   -0.041492 (VIOLATED)
+data[4].pad/pad                         3.500000    3.541492   -0.041492 (VIOLATED)
+data[3].pad/pad                         3.500000    3.541492   -0.041492 (VIOLATED)
+data[21].pad/pad                        3.500000    3.541492   -0.041491 (VIOLATED)
+data[22].pad/pad                        3.500000    3.541492   -0.041491 (VIOLATED)
+data[23].pad/pad                        3.500000    3.541492   -0.041491 (VIOLATED)
+data[20].pad/pad                        3.500000    3.541426   -0.041426 (VIOLATED)
+data[19].pad/pad                        3.500000    3.539853   -0.039853 (VIOLATED)
+data[15].pad/pad                        3.500000    3.534045   -0.034045 (VIOLATED)
+data[14].pad/pad                        3.500000    3.533357   -0.033357 (VIOLATED)
+data[13].pad/pad                        3.500000    3.531983   -0.031984 (VIOLATED)
+data[12].pad/pad                        3.500000    3.530200   -0.030201 (VIOLATED)
+
+max fanout
+
+Pin                                   Limit Fanout  Slack
+---------------------------------------------------------
+clkbuf_0_clk/X                            8     16     -8 (VIOLATED)
+
+
+
+===========================================================================
+report_parasitic_annotation -report_unannotated
+============================================================================
+Found 85 unannotated drivers.
+ CLK_PAD
+ DATA_PAD[0]
+ DATA_PAD[10]
+ DATA_PAD[11]
+ DATA_PAD[12]
+ DATA_PAD[13]
+ DATA_PAD[14]
+ DATA_PAD[15]
+ DATA_PAD[16]
+ DATA_PAD[17]
+ DATA_PAD[18]
+ DATA_PAD[19]
+ DATA_PAD[1]
+ DATA_PAD[20]
+ DATA_PAD[21]
+ DATA_PAD[22]
+ DATA_PAD[23]
+ DATA_PAD[24]
+ DATA_PAD[25]
+ DATA_PAD[26]
+ DATA_PAD[27]
+ DATA_PAD[28]
+ DATA_PAD[29]
+ DATA_PAD[2]
+ DATA_PAD[30]
+ DATA_PAD[31]
+ DATA_PAD[3]
+ DATA_PAD[4]
+ DATA_PAD[5]
+ DATA_PAD[6]
+ DATA_PAD[7]
+ DATA_PAD[8]
+ DATA_PAD[9]
+ REQ_PAD[0]
+ REQ_PAD[10]
+ REQ_PAD[11]
+ REQ_PAD[1]
+ REQ_PAD[2]
+ REQ_PAD[3]
+ REQ_PAD[4]
+ REQ_PAD[5]
+ REQ_PAD[6]
+ REQ_PAD[7]
+ REQ_PAD[8]
+ REQ_PAD[9]
+ RESET_N_PAD
+ RESP_PAD[0]
+ RESP_PAD[1]
+ clkload0/Y
+ clkload1/Y
+ clkload2/Y
+ data\[0\].pad/pad
+ data\[10\].pad/pad
+ data\[11\].pad/pad
+ data\[12\].pad/pad
+ data\[13\].pad/pad
+ data\[14\].pad/pad
+ data\[15\].pad/pad
+ data\[16\].pad/pad
+ data\[17\].pad/pad
+ data\[18\].pad/pad
+ data\[19\].pad/pad
+ data\[1\].pad/pad
+ data\[20\].pad/pad
+ data\[21\].pad/pad
+ data\[22\].pad/pad
+ data\[23\].pad/pad
+ data\[24\].pad/pad
+ data\[25\].pad/pad
+ data\[26\].pad/pad
+ data\[27\].pad/pad
+ data\[28\].pad/pad
+ data\[29\].pad/pad
+ data\[2\].pad/pad
+ data\[30\].pad/pad
+ data\[31\].pad/pad
+ data\[3\].pad/pad
+ data\[4\].pad/pad
+ data\[5\].pad/pad
+ data\[6\].pad/pad
+ data\[7\].pad/pad
+ data\[8\].pad/pad
+ data\[9\].pad/pad
+ responses\[0\].pad/pad
+ responses\[1\].pad/pad
+Found 0 partially unannotated drivers.
+
+===========================================================================
+max slew violation count 32
+max fanout violation count 1
+max cap violation count 0
+============================================================================
+
+===========================================================================
+check_setup -verbose -unconstrained_endpoints -multiple_clock -no_clock -no_input_delay -loops -generated_clocks
+===========================================================================
+Warning: There are 2 input ports missing set_input_delay.
+  RESP_PAD[0]
+  RESP_PAD[1]
+Warning: There are 14 unconstrained endpoints.
+  CLK_PAD
+  REQ_PAD[0]
+  REQ_PAD[10]
+  REQ_PAD[11]
+  REQ_PAD[1]
+  REQ_PAD[2]
+  REQ_PAD[3]
+  REQ_PAD[4]
+  REQ_PAD[5]
+  REQ_PAD[6]
+  REQ_PAD[7]
+  REQ_PAD[8]
+  REQ_PAD[9]
+  RESET_N_PAD

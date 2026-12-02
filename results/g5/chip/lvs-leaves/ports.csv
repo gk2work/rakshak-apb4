@@ -1,0 +1,4 @@
+cell,schematic_ports,extracted_ports,lvs,tool_exit
+sg13g2_inv_1,Y A VDD VSS,A VDD VSS Y,PASS,0
+sg13g2_DCNDiode,anode cathode guard,anode cathode cathode$1,FAIL,0
+sg13g2_DCPDiode,anode cathode guard,anode anode$1 cathode guard,FAIL,0

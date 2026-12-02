@@ -1,0 +1,2 @@
+PASS pad fixture: turnaround, all APB registers, errors and reset.
+physical/g5/chip_tb.sv:66: $finish called at 148000 (1ps)

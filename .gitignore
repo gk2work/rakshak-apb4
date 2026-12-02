@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.env
+*.vcd
+!results/g0/open-tools/logs/*.vcd
+*.fst
+.DS_Store
+build/
+output/pdf/*.pdf
+output/pdf/*.log

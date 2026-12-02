@@ -1,0 +1,194 @@
+
+===========================================================================
+report_checks -unconstrained
+===========================================================================
+======================= nom_fast_1p32V_m40C Corner ===================================
+
+Startpoint: RESET_N_PAD (input port clocked by apb_clock)
+Endpoint: DATA_PAD[24] (output port clocked by apb_clock)
+Path Group: apb_clock
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock apb_clock (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                  4.000000    4.000000 ^ input external delay
+     2    0.260929    0.500000    0.000000    4.000000 ^ RESET_N_PAD (in)
+                                                         RESET_N_PAD (net)
+                      0.666667    0.000000    4.000000 ^ reset_pad/pad (sg13g2_IOPadIn)
+     1    0.027009    0.044190    0.241037    4.241037 ^ reset_pad/p2c (sg13g2_IOPadIn)
+                                                         core.PRESETn (net)
+                      0.034433    0.004494    4.245531 ^ hold244/A (sg13g2_dlygate4sd3_1)
+     1    0.029219    0.085588    0.306073    4.551604 ^ hold244/X (sg13g2_dlygate4sd3_1)
+                                                         net243 (net)
+                      0.085828    0.003932    4.555536 ^ fanout61/A (sg13g2_buf_1)
+     4    0.097782    0.256401    0.228866    4.784402 ^ fanout61/X (sg13g2_buf_1)
+                                                         net61 (net)
+                      0.256677    0.006952    4.791354 ^ fanout60/A (sg13g2_buf_1)
+     8    0.064278    0.171817    0.198806    4.990160 ^ fanout60/X (sg13g2_buf_1)
+                                                         net60 (net)
+                      0.172902    0.011029    5.001189 ^ fanout59/A (sg13g2_buf_1)
+     8    0.056457    0.151730    0.174226    5.175415 ^ fanout59/X (sg13g2_buf_1)
+                                                         net59 (net)
+                      0.152392    0.008141    5.183555 ^ _1220_/A (sg13g2_nand3_1)
+     3    0.016733    0.130666    0.145516    5.329071 v _1220_/Y (sg13g2_nand3_1)
+                                                         _0456_ (net)
+                      0.130730    0.001677    5.330748 v _1230_/B (sg13g2_nor2_2)
+     4    0.134024    0.361805    0.300227    5.630975 ^ _1230_/Y (sg13g2_nor2_2)
+                                                         drive_data (net)
+                      0.361990    0.006989    5.637964 ^ max_cap40/A (sg13g2_buf_8)
+     5    0.210465    0.048894    0.137350    5.775314 ^ max_cap40/X (sg13g2_buf_8)
+                                                         net40 (net)
+                      0.074134    0.021940    5.797255 ^ _1231_/B (sg13g2_nand2_1)
+     1    0.009358    0.117353    0.064617    5.861871 v _1231_/Y (sg13g2_nand2_1)
+                                                         _0464_ (net)
+                      0.117400    0.000642    5.862513 v fanout24/A (sg13g2_buf_1)
+     4    0.067803    0.146797    0.166071    6.028584 v fanout24/X (sg13g2_buf_1)
+                                                         net24 (net)
+                      0.147472    0.008135    6.036719 v fanout22/A (sg13g2_buf_1)
+     4    0.055218    0.121261    0.152174    6.188893 v fanout22/X (sg13g2_buf_1)
+                                                         net22 (net)
+                      0.122337    0.009251    6.198144 v fanout20/A (sg13g2_buf_1)
+     5    0.063061    0.137293    0.159000    6.357145 v fanout20/X (sg13g2_buf_1)
+                                                         net20 (net)
+                      0.137734    0.006442    6.363587 v fanout19/A (sg13g2_buf_1)
+     8    0.047995    0.105810    0.141629    6.505217 v fanout19/X (sg13g2_buf_1)
+                                                         net19 (net)
+                      0.106097    0.004532    6.509748 v _1773_/A (sg13g2_nor2_1)
+     1    0.097558    0.512879    0.394359    6.904107 ^ _1773_/Y (sg13g2_nor2_1)
+                                                         core.PRDATA[24] (net)
+                      0.687100    0.028985    6.933092 ^ data[24].pad/c2p (sg13g2_IOPadInOut16mA)
+     2    1.317147    0.822073    1.176505    8.109597 ^ data[24].pad/pad (sg13g2_IOPadInOut16mA)
+                                                         DATA_PAD[24] (net)
+                      0.616554    0.000000    8.109597 ^ DATA_PAD[24] (inout)
+                                              8.109597   data arrival time
+
+                                 20.000000   20.000000   clock apb_clock (rise edge)
+                                  0.000000   20.000000   clock network delay (propagated)
+                                 -0.200000   19.800001   clock uncertainty
+                                  0.000000   19.800001   clock reconvergence pessimism
+                                 -4.000000   15.800000   output external delay
+                                             15.800000   data required time
+---------------------------------------------------------------------------------------------
+                                             15.800000   data required time
+                                             -8.109597   data arrival time
+---------------------------------------------------------------------------------------------
+                                              7.690403   slack (MET)
+
+
+
+
+===========================================================================
+report_checks --slack_max -0.01
+============================================================================
+======================= nom_fast_1p32V_m40C Corner ===================================
+
+No paths found.
+
+
+===========================================================================
+ report_check_types -max_slew -max_cap -max_fanout -violators
+============================================================================
+======================= nom_fast_1p32V_m40C Corner ===================================
+
+
+
+===========================================================================
+report_parasitic_annotation -report_unannotated
+============================================================================
+Found 83 unannotated drivers.
+ CLK_PAD
+ DATA_PAD[0]
+ DATA_PAD[10]
+ DATA_PAD[11]
+ DATA_PAD[12]
+ DATA_PAD[13]
+ DATA_PAD[14]
+ DATA_PAD[15]
+ DATA_PAD[16]
+ DATA_PAD[17]
+ DATA_PAD[18]
+ DATA_PAD[19]
+ DATA_PAD[1]
+ DATA_PAD[20]
+ DATA_PAD[21]
+ DATA_PAD[22]
+ DATA_PAD[23]
+ DATA_PAD[24]
+ DATA_PAD[25]
+ DATA_PAD[26]
+ DATA_PAD[27]
+ DATA_PAD[28]
+ DATA_PAD[29]
+ DATA_PAD[2]
+ DATA_PAD[30]
+ DATA_PAD[31]
+ DATA_PAD[3]
+ DATA_PAD[4]
+ DATA_PAD[5]
+ DATA_PAD[6]
+ DATA_PAD[7]
+ DATA_PAD[8]
+ DATA_PAD[9]
+ REQ_PAD[0]
+ REQ_PAD[10]
+ REQ_PAD[11]
+ REQ_PAD[1]
+ REQ_PAD[2]
+ REQ_PAD[3]
+ REQ_PAD[4]
+ REQ_PAD[5]
+ REQ_PAD[6]
+ REQ_PAD[7]
+ REQ_PAD[8]
+ REQ_PAD[9]
+ RESET_N_PAD
+ clkload0/Y
+ clkload1/Y
+ clkload2/Y
+ data\[0\].pad/pad
+ data\[10\].pad/pad
+ data\[11\].pad/pad
+ data\[12\].pad/pad
+ data\[13\].pad/pad
+ data\[14\].pad/pad
+ data\[15\].pad/pad
+ data\[16\].pad/pad
+ data\[17\].pad/pad
+ data\[18\].pad/pad
+ data\[19\].pad/pad
+ data\[1\].pad/pad
+ data\[20\].pad/pad
+ data\[21\].pad/pad
+ data\[22\].pad/pad
+ data\[23\].pad/pad
+ data\[24\].pad/pad
+ data\[25\].pad/pad
+ data\[26\].pad/pad
+ data\[27\].pad/pad
+ data\[28\].pad/pad
+ data\[29\].pad/pad
+ data\[2\].pad/pad
+ data\[30\].pad/pad
+ data\[31\].pad/pad
+ data\[3\].pad/pad
+ data\[4\].pad/pad
+ data\[5\].pad/pad
+ data\[6\].pad/pad
+ data\[7\].pad/pad
+ data\[8\].pad/pad
+ data\[9\].pad/pad
+ responses\[0\].pad/pad
+ responses\[1\].pad/pad
+Found 0 partially unannotated drivers.
+
+===========================================================================
+max slew violation count 0
+max fanout violation count 0
+max cap violation count 0
+============================================================================
+
+===========================================================================
+check_setup -verbose -unconstrained_endpoints -multiple_clock -no_clock -no_input_delay -loops -generated_clocks
+===========================================================================

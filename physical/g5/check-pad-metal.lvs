@@ -1,0 +1,35 @@
+# Diagnostic for shorts between the 52 external labels on the mask metal stack.
+# Layer numbers and drawing/fill/slit purposes follow the pinned IHP LVS deck.
+source($input, "rakshak_chip")
+deep
+
+metals = [8, 10, 30, 50, 67, 126, 134].map do |layer|
+  input(layer, 0).join(input(layer, 22)).not(input(layer, 24))
+end
+[19, 29, 49, 66, 125, 133].each_with_index do |layer, index|
+  via = input(layer, 0)
+  connect(metals[index], via)
+  connect(via, metals[index + 1])
+end
+connect(metals.last, labels(134, 25))
+
+circuit = netlist.circuit_by_name("rakshak_chip")
+raise "Missing layout top" unless circuit
+expected = (0...32).map { |i| "DATA_PAD[#{i}]" } +
+           (0...12).map { |i| "REQ_PAD[#{i}]" } +
+           %w[RESP_PAD[0] RESP_PAD[1] CLK_PAD RESET_N_PAD VDD VSS IOVDD IOVSS]
+found = Hash.new(0)
+groups = []
+circuit.each_net do |net|
+  pins = net.name.to_s.split(/[|,]/) & expected
+  pins.each { |pin| found[pin] += 1 }
+  groups << pins if pins.length > 1
+end
+puts "Expected external labels: #{expected.length}"
+puts "Recovered distinct labels: #{found.length}"
+puts "Merged external-label groups: #{groups.inspect}"
+missing = expected - found.keys
+duplicates = found.select { |_, n| n > 1 }
+raise "Missing labels #{missing.inspect}, repeated labels #{duplicates.inspect}" unless missing.empty? && duplicates.empty?
+raise "External metal short found" unless groups.empty?
+puts "All 52 external labels occupy separate metal components."

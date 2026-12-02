@@ -1,0 +1,256 @@
+[15:39:32] INFO     Starting a new run of the 'Classic' flow with    flow.py:654
+                    the tag 'core-split'.                                       
+[15:39:32] INFO     Starting…                                  sequential.py:339
+──────────────────────────────── Verilator Lint ────────────────────────────────
+[15:39:32] VERBOSE  Running 'Verilator.Lint' at                     step.py:1138
+                    'runs/core-split/01-verilator-lint'…                        
+[15:39:32] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/core-split/01-verilator-lint/verilator-li             
+                    nt.log'…                                                    
+%Warning-UNUSEDSIGNAL: /src/rtl/rakshak_apb_protected.sv:15:25: Signal is not   
+used: 'PPROT'                                                                   
+                                                              : ... note: In    
+instance 'rakshak_bench.protected_endpoint.endpoint'                            
+   15 |     input  logic [2:0]  PPROT,                                          
+      |                         ^~~~~                                           
+                       ... For warning description see                          
+https://verilator.org/warn/UNUSEDSIGNAL?v=5.046                                 
+                       ... Use "/* verilator lint_off UNUSEDSIGNAL */" and      
+lint_on around source to disable this message.                                  
+%Warning-UNUSEDSIGNAL: /src/rtl/rakshak_state_code.sv:7:35: Bits of signal are  
+not used: 'encode_data'[96]                                                     
+                                                          : ... note: In        
+instance 'rakshak_bench.protected_endpoint.endpoint.state_code'                 
+    7 |     input  logic [96:0]           encode_data,                          
+      |                                   ^~~~~~~~~~~                           
+- V e r i l a t i o n   R e p o r t: Verilator 5.046 2026-02-28 rev v5.046      
+- Verilator: Built from 0.405 MB sources in 113 modules, into 0.209 MB in 3 C++ 
+files needing 0.000 MB                                                          
+- Verilator: Walltime 0.077 s (elab=0.036, cvt=0.025, bld=0.000); cpu 0.073 s on
+1 threads; allocated 21.727 MB                                                  
+────────────────────────── Lint Timing Errors Checker ──────────────────────────
+[15:39:32] VERBOSE  Running 'Checker.LintTimingConstructs' at       step.py:1138
+                    'runs/core-split/02-checker-linttimingconstruct             
+                    s'…                                                         
+[15:39:32] INFO     Check for Lint Timing Errors clear.           checker.py:412
+───────────────────────────── Lint Errors Checker ──────────────────────────────
+[15:39:32] VERBOSE  Running 'Checker.LintErrors' at                 step.py:1138
+                    'runs/core-split/03-checker-linterrors'…                    
+[15:39:32] INFO     Check for Lint errors clear.                  checker.py:131
+──────────────────────────── Lint Warnings Checker ─────────────────────────────
+[15:39:32] VERBOSE  Running 'Checker.LintWarnings' at               step.py:1138
+                    'runs/core-split/04-checker-lintwarnings'…                  
+[15:39:32] WARNING  2 Lint warnings found.                        checker.py:122
+───────────────────────────── Generate JSON Header ─────────────────────────────
+[15:39:32] VERBOSE  Running 'Yosys.JsonHeader' at                   step.py:1138
+                    'runs/core-split/05-yosys-jsonheader'…                      
+[15:39:32] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/core-split/05-yosys-jsonheader/yosys-json             
+                    header.log'…                                                
+                                                                                
+ /----------------------------------------------------------------------------\ 
+ |  yosys -- Yosys Open SYnthesis Suite                                       | 
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         | 
+ |  Distributed under an ISC-like license, type "license" to see terms        | 
+ \----------------------------------------------------------------------------/ 
+ Yosys 0.66 (git sha1 86f2ddebce7e98ce7cacc27e8a5c14cb53b51b51, clang++ 21.1.8  
+-fPIC -O3)                                                                      
+                                                                                
+1. Executing Verilog-2005 frontend:                                             
+/work/runs/core-split/tmp/79b36e89026e4231aa8cace9ae2945e0.bb.v                 
+Parsing SystemVerilog input from                                                
+`/work/runs/core-split/tmp/79b36e89026e4231aa8cace9ae2945e0.bb.v' to AST        
+representation.                                                                 
+Generating RTLIL representation for module `\sg13g2_a21o_1'.                    
+Generating RTLIL representation for module `\sg13g2_a21o_2'.                    
+Generating RTLIL representation for module `\sg13g2_a21oi_1'.                   
+Generating RTLIL representation for module `\sg13g2_a21oi_2'.                   
+Generating RTLIL representation for module `\sg13g2_a221oi_1'.                  
+Generating RTLIL representation for module `\sg13g2_a22oi_1'.                   
+Generating RTLIL representation for module `\sg13g2_and2_1'.                    
+Generating RTLIL representation for module `\sg13g2_and2_2'.                    
+Generating RTLIL representation for module `\sg13g2_and3_1'.                    
+Generating RTLIL representation for module `\sg13g2_and3_2'.                    
+Generating RTLIL representation for module `\sg13g2_and4_1'.                    
+Generating RTLIL representation for module `\sg13g2_and4_2'.                    
+Generating RTLIL representation for module `\sg13g2_antennanp'.                 
+Generating RTLIL representation for module `\sg13g2_buf_1'.                     
+Generating RTLIL representation for module `\sg13g2_buf_16'.                    
+Generating RTLIL representation for module `\sg13g2_buf_2'.                     
+Generating RTLIL representation for module `\sg13g2_buf_4'.                     
+Generating RTLIL representation for module `\sg13g2_buf_8'.                     
+Generating RTLIL representation for module `\sg13g2_decap_4'.                   
+Generating RTLIL representation for module `\sg13g2_decap_8'.                   
+Generating RTLIL representation for module `\sg13g2_dfrbp_1'.                   
+Generating RTLIL representation for module `\sg13g2_dfrbp_2'.                   
+Generating RTLIL representation for module `\sg13g2_dfrbpq_1'.                  
+Generating RTLIL representation for module `\sg13g2_dfrbpq_2'.                  
+Generating RTLIL representation for module `\sg13g2_dlhq_1'.                    
+Generating RTLIL representation for module `\sg13g2_dlhr_1'.                    
+Generating RTLIL representation for module `\sg13g2_dlhrq_1'.                   
+Generating RTLIL representation for module `\sg13g2_dllr_1'.                    
+Generating RTLIL representation for module `\sg13g2_dllrq_1'.                   
+Generating RTLIL representation for module `\sg13g2_dlygate4sd1_1'.             
+Generating RTLIL representation for module `\sg13g2_dlygate4sd2_1'.             
+Generating RTLIL representation for module `\sg13g2_dlygate4sd3_1'.             
+Generating RTLIL representation for module `\sg13g2_ebufn_2'.                   
+Generating RTLIL representation for module `\sg13g2_ebufn_4'.                   
+Generating RTLIL representation for module `\sg13g2_ebufn_8'.                   
+Generating RTLIL representation for module `\sg13g2_einvn_2'.                   
+Generating RTLIL representation for module `\sg13g2_einvn_4'.                   
+Generating RTLIL representation for module `\sg13g2_einvn_8'.                   
+Generating RTLIL representation for module `\sg13g2_fill_1'.                    
+Generating RTLIL representation for module `\sg13g2_fill_2'.                    
+Generating RTLIL representation for module `\sg13g2_fill_4'.                    
+Generating RTLIL representation for module `\sg13g2_fill_8'.                    
+Generating RTLIL representation for module `\sg13g2_inv_1'.                     
+Generating RTLIL representation for module `\sg13g2_inv_16'.                    
+Generating RTLIL representation for module `\sg13g2_inv_2'.                     
+Generating RTLIL representation for module `\sg13g2_inv_4'.                     
+Generating RTLIL representation for module `\sg13g2_inv_8'.                     
+Generating RTLIL representation for module `\sg13g2_lgcp_1'.                    
+Generating RTLIL representation for module `\sg13g2_mux2_1'.                    
+Generating RTLIL representation for module `\sg13g2_mux2_2'.                    
+Generating RTLIL representation for module `\sg13g2_mux4_1'.                    
+Generating RTLIL representation for module `\sg13g2_nand2_1'.                   
+Generating RTLIL representation for module `\sg13g2_nand2_2'.                   
+Generating RTLIL representation for module `\sg13g2_nand2b_1'.                  
+Generating RTLIL representation for module `\sg13g2_nand2b_2'.                  
+Generating RTLIL representation for module `\sg13g2_nand3_1'.                   
+Generating RTLIL representation for module `\sg13g2_nand3b_1'.                  
+Generating RTLIL representation for module `\sg13g2_nand4_1'.                   
+Generating RTLIL representation for module `\sg13g2_nor2_1'.                    
+Generating RTLIL representation for module `\sg13g2_nor2_2'.                    
+Generating RTLIL representation for module `\sg13g2_nor2b_1'.                   
+Generating RTLIL representation for module `\sg13g2_nor2b_2'.                   
+Generating RTLIL representation for module `\sg13g2_nor3_1'.                    
+Generating RTLIL representation for module `\sg13g2_nor3_2'.                    
+Generating RTLIL representation for module `\sg13g2_nor4_1'.                    
+Generating RTLIL representation for module `\sg13g2_nor4_2'.                    
+Generating RTLIL representation for module `\sg13g2_o21ai_1'.                   
+Generating RTLIL representation for module `\sg13g2_or2_1'.                     
+Generating RTLIL representation for module `\sg13g2_or2_2'.                     
+Generating RTLIL representation for module `\sg13g2_or3_1'.                     
+Generating RTLIL representation for module `\sg13g2_or3_2'.                     
+Generating RTLIL representation for module `\sg13g2_or4_1'.                     
+Generating RTLIL representation for module `\sg13g2_or4_2'.                     
+Generating RTLIL representation for module `\sg13g2_sdfbbp_1'.                  
+Generating RTLIL representation for module `\sg13g2_sdfrbp_1'.                  
+Generating RTLIL representation for module `\sg13g2_sdfrbp_2'.                  
+Generating RTLIL representation for module `\sg13g2_sdfrbpq_1'.                 
+Generating RTLIL representation for module `\sg13g2_sdfrbpq_2'.                 
+Generating RTLIL representation for module `\sg13g2_sighold'.                   
+Generating RTLIL representation for module `\sg13g2_slgcp_1'.                   
+Generating RTLIL representation for module `\sg13g2_tiehi'.                     
+Generating RTLIL representation for module `\sg13g2_tielo'.                     
+Generating RTLIL representation for module `\sg13g2_xnor2_1'.                   
+Generating RTLIL representation for module `\sg13g2_xor2_1'.                    
+Successfully finished Verilog frontend.                                         
+                                                                                
+2. Executing Verilog-2005 frontend:                                             
+/work/runs/core-split/tmp/8d1b8ad02aff4565a5c2452061bed7ae.bb.v                 
+Parsing SystemVerilog input from                                                
+`/work/runs/core-split/tmp/8d1b8ad02aff4565a5c2452061bed7ae.bb.v' to AST        
+representation.                                                                 
+Generating RTLIL representation for module `\sg13g2_Corner'.                    
+Generating RTLIL representation for module `\sg13g2_Filler1000'.                
+Generating RTLIL representation for module `\sg13g2_Filler10000'.               
+Generating RTLIL representation for module `\sg13g2_Filler200'.                 
+Generating RTLIL representation for module `\sg13g2_Filler2000'.                
+Generating RTLIL representation for module `\sg13g2_Filler400'.                 
+Generating RTLIL representation for module `\sg13g2_Filler4000'.                
+Generating RTLIL representation for module `\sg13g2_IOPadAnalog'.               
+Generating RTLIL representation for module `\sg13g2_IOPadIOVdd'.                
+Generating RTLIL representation for module `\sg13g2_IOPadIOVss'.                
+Generating RTLIL representation for module `\sg13g2_IOPadIn'.                   
+Generating RTLIL representation for module `\sg13g2_IOPadInOut16mA'.            
+Generating RTLIL representation for module `\sg13g2_IOPadInOut30mA'.            
+Generating RTLIL representation for module `\sg13g2_IOPadInOut4mA'.             
+Generating RTLIL representation for module `\sg13g2_IOPadOut16mA'.              
+Generating RTLIL representation for module `\sg13g2_IOPadOut30mA'.              
+Generating RTLIL representation for module `\sg13g2_IOPadOut4mA'.               
+Generating RTLIL representation for module `\sg13g2_IOPadTriOut16mA'.           
+Generating RTLIL representation for module `\sg13g2_IOPadTriOut30mA'.           
+Generating RTLIL representation for module `\sg13g2_IOPadTriOut4mA'.            
+Generating RTLIL representation for module `\sg13g2_IOPadVdd'.                  
+Generating RTLIL representation for module `\sg13g2_IOPadVss'.                  
+Successfully finished Verilog frontend.                                         
+                                                                                
+3. Executing Verilog-2005 frontend: /src/physical/g5/rakshak_bench.sv           
+Parsing SystemVerilog input from `/src/physical/g5/rakshak_bench.sv' to AST     
+representation.                                                                 
+Storing AST representation for module `$abstract\rakshak_bench'.                
+Successfully finished Verilog frontend.                                         
+                                                                                
+4. Executing Verilog-2005 frontend: /src/rtl/rakshak_apb_access.sv              
+Parsing SystemVerilog input from `/src/rtl/rakshak_apb_access.sv' to AST        
+representation.                                                                 
+Storing AST representation for module `$abstract\rakshak_apb_access'.           
+Successfully finished Verilog frontend.                                         
+                                                                                
+5. Executing Verilog-2005 frontend: /src/rtl/rakshak_apb_baseline.sv            
+Parsing SystemVerilog input from `/src/rtl/rakshak_apb_baseline.sv' to AST      
+representation.                                                                 
+Storing AST representation for module `$abstract\rakshak_apb_baseline'.         
+Successfully finished Verilog frontend.                                         
+                                                                                
+6. Executing Verilog-2005 frontend: /src/rtl/rakshak_apb_protected.sv           
+Parsing SystemVerilog input from `/src/rtl/rakshak_apb_protected.sv' to AST     
+representation.                                                                 
+Storing AST representation for module `$abstract\rakshak_apb_protected'.        
+Successfully finished Verilog frontend.                                         
+                                                                                
+7. Executing Verilog-2005 frontend: /src/rtl/rakshak_state_code.sv              
+Parsing SystemVerilog input from `/src/rtl/rakshak_state_code.sv' to AST        
+representation.                                                                 
+Storing AST representation for module `$abstract\rakshak_state_code'.           
+Successfully finished Verilog frontend.                                         
+                                                                                
+8. Executing Verilog-2005 frontend: /src/rtl/rakshak_hamming.sv                 
+Parsing SystemVerilog input from `/src/rtl/rakshak_hamming.sv' to AST           
+representation.                                                                 
+Storing AST representation for module `$abstract\rakshak_hamming'.              
+Successfully finished Verilog frontend.                                         
+ERROR: Can't decode value '3"]'!                                                
+[15:39:32] ERROR    Subprocess had a non-zero exit.                 step.py:1383
+[15:39:32] ERROR    Last 10 line(s):                                step.py:1388
+                    7. Executing Verilog-2005 frontend:                         
+                    /src/rtl/rakshak_state_code.sv                              
+                    Parsing SystemVerilog input from                            
+                    `/src/rtl/rakshak_state_code.sv' to AST                     
+                    representation.                                             
+                    Storing AST representation for module                       
+                    `$abstract\rakshak_state_code'.                             
+                    Successfully finished Verilog frontend.                     
+                                                                                
+                    8. Executing Verilog-2005 frontend:                         
+                    /src/rtl/rakshak_hamming.sv                                 
+                    Parsing SystemVerilog input from                            
+                    `/src/rtl/rakshak_hamming.sv' to AST                        
+                    representation.                                             
+                    Storing AST representation for module                       
+                    `$abstract\rakshak_hamming'.                                
+                    Successfully finished Verilog frontend.                     
+                    ERROR: Can't decode value '3"]'!                            
+                                                                                
+[15:39:32] ERROR    Full log file:                                  step.py:1391
+                    'runs/core-split/05-yosys-jsonheader/yosys-json             
+                    header.log'                                                 
+[15:39:32] WARNING  The following warnings were generated by the     flow.py:699
+                    flow:                                                       
+[15:39:32] WARNING  [Checker.LintWarnings] 2 Lint warnings found.    flow.py:701
+[15:39:32] ERROR    The following error was encountered while    __main__.py:189
+                    running the flow:                                           
+                    Generate JSON Header: subprocess (1,                        
+                    ['yosys', '-y',                                             
+                    '/nix/store/9k9an9gig3wy8psajmpm2c6pzl9qkiv1                
+                    -python3-3.13.13-env/lib/python3.13/site-pac                
+                    kages/librelane/scripts/pyosys/json_header.p                
+                    y', '--', '--config-in',                                    
+                    '/work/runs/core-split/05-yosys-jsonheader/c                
+                    onfig.json', '--extra-in',                                  
+                    '/work/runs/core-split/05-yosys-jsonheader/e                
+                    xtra.json', '--output',                                     
+                    '/work/runs/core-split/05-yosys-jsonheader/r                
+                    akshak_bench.h.json']) failed                               
+[15:39:32] ERROR    LibreLane will now quit.                     __main__.py:190

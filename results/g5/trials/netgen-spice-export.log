@@ -1,0 +1,25 @@
+Netgen 1.5.320 compiled on Sun Jun 14 22:56:52 UTC 2026
+Warning: netgen command 'format' use fully-qualified name '::netgen::format'
+Warning: netgen command 'global' use fully-qualified name '::netgen::global'
+Warning:  A case-sensitive file has been read and so the SPICE netlist must be treated case-sensitive to match.
+Call to undefined subcircuit sg13_lv_nmos
+Creating placeholder cell definition.
+Call to undefined subcircuit sg13_lv_pmos
+Creating placeholder cell definition.
+Call to undefined subcircuit dantenna
+Creating placeholder cell definition.
+Call to undefined subcircuit dpantenna
+Creating placeholder cell definition.
+Warning:  A case-sensitive file has been read and so the SPICE netlist must be treated case-sensitive to match.
+Call to undefined subcircuit ptap1
+Creating placeholder cell definition.
+Call to undefined subcircuit sg13_hv_nmos
+Creating placeholder cell definition.
+Call to undefined subcircuit rppd
+Creating placeholder cell definition.
+Call to undefined subcircuit sg13_hv_pmos
+Creating placeholder cell definition.
+Creating placeholder cell definition for module bondpad_70x70_novias.
+Note:  Implicit pin Y in instance clkload0 of sg13g2_inv_1 in cell rakshak_chip
+Note:  Implicit pin Y in instance clkload1 of sg13g2_inv_1 in cell rakshak_chip
+Note:  Implicit pin Y in instance clkload2 of sg13g2_inv_1 in cell rakshak_chip

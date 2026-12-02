@@ -1,0 +1,210 @@
+
+===========================================================================
+report_checks -unconstrained
+===========================================================================
+======================= nom_slow_1p08V_125C Corner ===================================
+
+Startpoint: PADDR[0] (input port clocked by apb_clock)
+Endpoint: _3223_ (rising edge-triggered flip-flop clocked by apb_clock)
+Path Group: apb_clock
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock apb_clock (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                  4.000000    4.000000 v input external delay
+     1    0.005559    0.200000    0.000000    4.000000 v PADDR[0] (in)
+                                                         PADDR[0] (net)
+                      0.200270    0.000135    4.000135 v hold511/A (sg13g2_dlygate4sd3_1)
+     1    0.006364    0.074129    0.700046    4.700181 v hold511/X (sg13g2_dlygate4sd3_1)
+                                                         net510 (net)
+                      0.074129    0.000310    4.700491 v input1/A (sg13g2_buf_1)
+     1    0.004408    0.039135    0.119655    4.820146 v input1/X (sg13g2_buf_1)
+                                                         net1 (net)
+                      0.039135    0.000126    4.820272 v hold512/A (sg13g2_dlygate4sd3_1)
+     1    0.005650    0.070143    0.606773    5.427045 v hold512/X (sg13g2_dlygate4sd3_1)
+                                                         net511 (net)
+                      0.070143    0.000328    5.427373 v _1857_/B (sg13g2_or2_1)
+     4    0.016166    0.107276    0.224189    5.651562 v _1857_/X (sg13g2_or2_1)
+                                                         _1269_ (net)
+                      0.107292    0.001306    5.652868 v hold513/A (sg13g2_dlygate4sd3_1)
+     1    0.004706    0.066664    0.639543    6.292410 v hold513/X (sg13g2_dlygate4sd3_1)
+                                                         net512 (net)
+                      0.066664    0.000318    6.292728 v _1864_/D (sg13g2_nor4_1)
+     1    0.004203    0.207171    0.186848    6.479576 ^ _1864_/Y (sg13g2_nor4_1)
+                                                         _1276_ (net)
+                      0.207171    0.000246    6.479823 ^ hold514/A (sg13g2_dlygate4sd3_1)
+     2    0.008513    0.086951    0.677780    7.157602 ^ hold514/X (sg13g2_dlygate4sd3_1)
+                                                         net513 (net)
+                      0.086951    0.000427    7.158030 ^ _1865_/D (sg13g2_and4_1)
+     1    0.006994    0.083865    0.289103    7.447133 ^ _1865_/X (sg13g2_and4_1)
+                                                         _1277_ (net)
+                      0.083866    0.000417    7.447549 ^ fanout128/A (sg13g2_buf_1)
+     4    0.061373    0.393507    0.373911    7.821460 ^ fanout128/X (sg13g2_buf_1)
+                                                         net128 (net)
+                      0.393508    0.000397    7.821857 ^ fanout127/A (sg13g2_buf_1)
+     8    0.076760    0.490257    0.532444    8.354301 ^ fanout127/X (sg13g2_buf_1)
+                                                         net127 (net)
+                      0.490328    0.005008    8.359310 ^ fanout126/A (sg13g2_buf_1)
+     6    0.040616    0.264866    0.402192    8.761502 ^ fanout126/X (sg13g2_buf_1)
+                                                         net126 (net)
+                      0.264874    0.001906    8.763408 ^ _1872_/C (sg13g2_or4_1)
+     3    0.011731    0.098712    0.261946    9.025354 ^ _1872_/X (sg13g2_or4_1)
+                                                         _1284_ (net)
+                      0.098712    0.000306    9.025661 ^ _2239_/D (sg13g2_and4_1)
+     1    0.011805    0.115368    0.321768    9.347428 ^ _2239_/X (sg13g2_and4_1)
+                                                         _0472_ (net)
+                      0.115369    0.000626    9.348054 ^ fanout115/A (sg13g2_buf_1)
+     7    0.078327    0.499016    0.460195    9.808249 ^ fanout115/X (sg13g2_buf_1)
+                                                         net115 (net)
+                      0.499138    0.006540    9.814789 ^ fanout114/A (sg13g2_buf_1)
+     8    0.054119    0.348091    0.460297   10.275085 ^ fanout114/X (sg13g2_buf_1)
+                                                         net114 (net)
+                      0.348413    0.008757   10.283842 ^ _2262_/C (sg13g2_nand3_1)
+     8    0.110038    1.491768    1.299014   11.582857 v _2262_/Y (sg13g2_nand3_1)
+                                                         _0495_ (net)
+                      1.491894    0.011712   11.594568 v _2327_/S (sg13g2_mux2_1)
+     3    0.013585    0.127163    0.514820   12.109388 ^ _2327_/X (sg13g2_mux2_1)
+                                                         _0560_ (net)
+                      0.127168    0.000963   12.110352 ^ _2601_/B (sg13g2_nor2_1)
+     1    0.003509    0.068129    0.079309   12.189660 v _2601_/Y (sg13g2_nor2_1)
+                                                         _0834_ (net)
+                      0.068129    0.000140   12.189800 v _2849_/B (sg13g2_nor4_1)
+     1    0.031549    0.875834    0.755589   12.945390 ^ _2849_/Y (sg13g2_nor4_1)
+                                                         _1082_ (net)
+                      0.875868    0.004560   12.949950 ^ _2850_/D (sg13g2_nand4_1)
+     1    0.015103    0.381453    0.547399   13.497350 v _2850_/Y (sg13g2_nand4_1)
+                                                         _1083_ (net)
+                      0.381453    0.001339   13.498689 v _2857_/C (sg13g2_nor4_1)
+     1    0.018315    0.563088    0.594543   14.093232 ^ _2857_/Y (sg13g2_nor4_1)
+                                                         _1090_ (net)
+                      0.563094    0.001545   14.094776 ^ _2858_/D (sg13g2_nand4_1)
+     1    0.010546    0.272113    0.414546   14.509322 v _2858_/Y (sg13g2_nand4_1)
+                                                         _1091_ (net)
+                      0.272113    0.000767   14.510090 v _2905_/A (sg13g2_nor4_1)
+     8    0.082712    2.166184    1.769999   16.280088 ^ _2905_/Y (sg13g2_nor4_1)
+                                                         _1138_ (net)
+                      2.166292    0.013086   16.293175 ^ _2917_/A2 (sg13g2_o21ai_1)
+     3    0.013254    0.422037    0.504668   16.797844 v _2917_/Y (sg13g2_o21ai_1)
+                                                         _1139_ (net)
+                      0.422037    0.000773   16.798616 v _3016_/B1 (sg13g2_a21oi_1)
+     1    0.001657    0.127820    0.178547   16.977163 ^ _3016_/Y (sg13g2_a21oi_1)
+                                                         _0108_ (net)
+                      0.127820    0.000064   16.977228 ^ hold687/A (sg13g2_dlygate4sd3_1)
+     1    0.001580    0.049209    0.602793   17.580019 ^ hold687/X (sg13g2_dlygate4sd3_1)
+                                                         net686 (net)
+                      0.049209    0.000062   17.580082 ^ _3223_/D (sg13g2_dfrbpq_1)
+                                             17.580082   data arrival time
+
+                                 20.000000   20.000000   clock apb_clock (rise edge)
+                                  0.000000   20.000000   clock source latency
+     1    0.055640    0.000000    0.000000   20.000000 ^ PCLK (in)
+                                                         PCLK (net)
+                      0.020349    0.010175   20.010176 ^ clkbuf_0_PCLK/A (sg13g2_buf_16)
+     4    0.111370    0.062306    0.113618   20.123793 ^ clkbuf_0_PCLK/X (sg13g2_buf_16)
+                                                         clknet_0_PCLK (net)
+                      0.064269    0.008516   20.132309 ^ clkbuf_2_0__f_PCLK/A (sg13g2_buf_16)
+     7    0.115417    0.064923    0.139678   20.271988 ^ clkbuf_2_0__f_PCLK/X (sg13g2_buf_16)
+                                                         clknet_2_0__leaf_PCLK (net)
+                      0.066816    0.008525   20.280512 ^ clkbuf_leaf_1_PCLK/A (sg13g2_buf_8)
+    14    0.056008    0.062604    0.143427   20.423939 ^ clkbuf_leaf_1_PCLK/X (sg13g2_buf_8)
+                                                         clknet_leaf_1_PCLK (net)
+                      0.062761    0.002053   20.425993 ^ _3223_/CLK (sg13g2_dfrbpq_1)
+                                 -0.200000   20.225992   clock uncertainty
+                                  0.000000   20.225992   clock reconvergence pessimism
+                                 -0.194398   20.031595   library setup time
+                                             20.031595   data required time
+---------------------------------------------------------------------------------------------
+                                             20.031595   data required time
+                                            -17.580082   data arrival time
+---------------------------------------------------------------------------------------------
+                                              2.451513   slack (MET)
+
+
+
+
+===========================================================================
+report_checks --slack_max -0.01
+============================================================================
+======================= nom_slow_1p08V_125C Corner ===================================
+
+No paths found.
+
+
+===========================================================================
+ report_check_types -max_slew -max_cap -max_fanout -violators
+============================================================================
+======================= nom_slow_1p08V_125C Corner ===================================
+
+max fanout
+
+Pin                                   Limit Fanout  Slack
+---------------------------------------------------------
+clkbuf_leaf_0_PCLK/X                      8     14     -6 (VIOLATED)
+clkbuf_leaf_1_PCLK/X                      8     14     -6 (VIOLATED)
+clkbuf_leaf_22_PCLK/X                     8     14     -6 (VIOLATED)
+clkbuf_leaf_7_PCLK/X                      8     14     -6 (VIOLATED)
+clkbuf_leaf_8_PCLK/X                      8     14     -6 (VIOLATED)
+clkbuf_leaf_10_PCLK/X                     8     13     -5 (VIOLATED)
+clkbuf_leaf_11_PCLK/X                     8     13     -5 (VIOLATED)
+clkbuf_leaf_12_PCLK/X                     8     13     -5 (VIOLATED)
+clkbuf_leaf_13_PCLK/X                     8     13     -5 (VIOLATED)
+clkbuf_leaf_15_PCLK/X                     8     13     -5 (VIOLATED)
+clkbuf_leaf_16_PCLK/X                     8     13     -5 (VIOLATED)
+clkbuf_leaf_17_PCLK/X                     8     13     -5 (VIOLATED)
+clkbuf_leaf_18_PCLK/X                     8     13     -5 (VIOLATED)
+clkbuf_leaf_19_PCLK/X                     8     13     -5 (VIOLATED)
+clkbuf_leaf_23_PCLK/X                     8     13     -5 (VIOLATED)
+clkbuf_leaf_5_PCLK/X                      8     13     -5 (VIOLATED)
+clkbuf_leaf_14_PCLK/X                     8     12     -4 (VIOLATED)
+clkbuf_leaf_2_PCLK/X                      8     12     -4 (VIOLATED)
+clkbuf_leaf_6_PCLK/X                      8     12     -4 (VIOLATED)
+clkbuf_leaf_3_PCLK/X                      8     11     -3 (VIOLATED)
+clkbuf_leaf_4_PCLK/X                      8     11     -3 (VIOLATED)
+clkbuf_leaf_9_PCLK/X                      8     11     -3 (VIOLATED)
+clkbuf_leaf_20_PCLK/X                     8     10     -2 (VIOLATED)
+clkbuf_leaf_21_PCLK/X                     8     10     -2 (VIOLATED)
+
+
+
+===========================================================================
+report_parasitic_annotation -report_unannotated
+============================================================================
+Found 25 unannotated drivers.
+ PPROT[0]
+ PPROT[1]
+ PPROT[2]
+ clkload0/X
+ clkload1/X
+ clkload10/Y
+ clkload11/Y
+ clkload12/Y
+ clkload13/Y
+ clkload14/Y
+ clkload15/Y
+ clkload16/X
+ clkload17/Y
+ clkload18/Y
+ clkload19/Y
+ clkload2/X
+ clkload20/Y
+ clkload21/Y
+ clkload3/Y
+ clkload4/X
+ clkload5/Y
+ clkload6/Y
+ clkload7/Y
+ clkload8/Y
+ clkload9/Y
+Found 0 partially unannotated drivers.
+
+===========================================================================
+max slew violation count 0
+max fanout violation count 24
+max cap violation count 0
+============================================================================
+
+===========================================================================
+check_setup -verbose -unconstrained_endpoints -multiple_clock -no_clock -no_input_delay -loops -generated_clocks
+===========================================================================

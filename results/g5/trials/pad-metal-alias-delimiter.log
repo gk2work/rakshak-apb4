@@ -1,0 +1,12 @@
+Expected external labels: 52
+Recovered distinct labels: 52
+Merged external-label groups: []
+All 52 external labels occupy separate metal components.
+ERROR: In /scripts/check-pad-metal.lvs: Missing labels ["VSS", "IOVSS"], repeated labels {}
+ERROR: RuntimeError: Missing labels ["VSS", "IOVSS"], repeated labels {} in Executable::execute
+  /scripts/check-pad-metal.lvs:33:in 'LVS::LVSExecutable#execute'
+  :/built-in-macros/lvs_interpreters.lym:31:in 'BasicObject#instance_eval'
+  :/built-in-macros/lvs_interpreters.lym:31:in 'LVS::LVSExecutable#execute'
+Expected external labels: 52
+Recovered distinct labels: 50
+Merged external-label groups: []

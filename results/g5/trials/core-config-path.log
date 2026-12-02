@@ -1,0 +1,14 @@
+[15:39:22] ERROR    Errors have occurred while loading the       __main__.py:160
+                    design configuration file.                                  
+[15:39:22] ERROR    Path provided for variable 'FALLBACK_SDC' is __main__.py:162
+                    invalid: '/work/bench.sdc' does not exist                   
+[15:39:22] ERROR    Path provided for variable                   __main__.py:162
+                    'VERILOG_FILES[0]' is invalid:                              
+                    '/work/rakshak_bench.sv' does not exist                     
+[15:39:22] ERROR    Path provided for variable 'PNR_SDC_FILE' is __main__.py:162
+                    invalid: '/work/bench.sdc' does not exist                   
+[15:39:22] ERROR    Path provided for variable                   __main__.py:162
+                    'SIGNOFF_SDC_FILE' is invalid:                              
+                    '/work/bench.sdc' does not exist                            
+[15:39:22] ERROR    LibreLane will now quit. Please check your   __main__.py:164
+                    configuration.                                              

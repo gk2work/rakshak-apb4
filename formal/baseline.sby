@@ -1,0 +1,20 @@
+[tasks]
+prove
+cover
+
+[options]
+prove: mode prove
+cover: mode cover
+depth 12
+
+[engines]
+smtbmc z3
+
+[script]
+read -formal -sv rakshak_apb_access.sv rakshak_apb_baseline.sv baseline_formal.sv
+prep -top baseline_formal
+
+[files]
+rtl/rakshak_apb_access.sv
+rtl/rakshak_apb_baseline.sv
+formal/baseline_formal.sv

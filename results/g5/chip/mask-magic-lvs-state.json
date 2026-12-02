@@ -1,0 +1,39 @@
+{
+    "json_h": "/work/runs/chip-split-r3/05-yosys-jsonheader/rakshak_chip.h.json",
+    "nl": "/work/runs/chip-split-r3/51-openroad-fillinsertion/rakshak_chip.nl.v",
+    "sdf": {
+        "nom_fast_1p32V_m40C": "/work/runs/chip-split-r3/54-openroad-stapostpnr/nom_fast_1p32V_m40C/rakshak_chip__nom_fast_1p32V_m40C.sdf",
+        "nom_slow_1p08V_125C": "/work/runs/chip-split-r3/54-openroad-stapostpnr/nom_slow_1p08V_125C/rakshak_chip__nom_slow_1p08V_125C.sdf",
+        "nom_typ_1p20V_25C": "/work/runs/chip-split-r3/54-openroad-stapostpnr/nom_typ_1p20V_25C/rakshak_chip__nom_typ_1p20V_25C.sdf"
+    },
+    "odb": "/work/runs/chip-split-r3/52-odb-cellfrequencytables/rakshak_chip.odb",
+    "def": "/work/runs/chip-split-r3/52-odb-cellfrequencytables/rakshak_chip.def",
+    "sdc": "/work/runs/chip-split-r3/51-openroad-fillinsertion/rakshak_chip.sdc",
+    "pnl": "/work/runs/chip-split-r3/51-openroad-fillinsertion/rakshak_chip.pnl.v",
+    "vh": "/work/runs/chip-split-r3/28-odb-writeverilogheader/rakshak_chip.vh",
+    "spef": {
+        "nom_*": "/work/runs/chip-split-r3/53-openroad-rcx/nom/rakshak_chip.nom.spef"
+    },
+    "lib": {
+        "nom_fast_1p32V_m40C": "/work/runs/chip-split-r3/54-openroad-stapostpnr/nom_fast_1p32V_m40C/rakshak_chip__nom_fast_1p32V_m40C.lib",
+        "nom_slow_1p08V_125C": "/work/runs/chip-split-r3/54-openroad-stapostpnr/nom_slow_1p08V_125C/rakshak_chip__nom_slow_1p08V_125C.lib",
+        "nom_typ_1p20V_25C": "/work/runs/chip-split-r3/54-openroad-stapostpnr/nom_typ_1p20V_25C/rakshak_chip__nom_typ_1p20V_25C.lib"
+    },
+    "mag_gds": "/work/runs/chip-split-r3-stream/01-magic-streamout/rakshak_chip.magic.gds",
+    "mag": "/work/runs/chip-split-r3-stream/01-magic-streamout/rakshak_chip.mag",
+    "klayout_gds": "/work/runs/chip-split-r3-stream/02-klayout-streamout/rakshak_chip.klayout.gds",
+    "gds": "/work/chip-split-r3-stream-fill-6-8-9/rakshak_chip.gds",
+    "render": "/work/runs/chip-split-r3-stream/03-klayout-render/rakshak_chip.png",
+    "spice": "/work/runs/chip-split-r3-lvs-gds/01-magic-spiceextraction/rakshak_chip.spice",
+    "metrics": {
+        "klayout__density_error__count": 0,
+        "magic__illegal_overlap__count": 0,
+        "design__lvs_device_difference__count": 447,
+        "design__lvs_net_difference__count": 357,
+        "design__lvs_property_fail__count": 1,
+        "design__lvs_error__count": 910,
+        "design__lvs_unmatched_device__count": 1,
+        "design__lvs_unmatched_net__count": 1,
+        "design__lvs_unmatched_pin__count": 103
+    }
+}

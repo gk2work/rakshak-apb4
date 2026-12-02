@@ -1,0 +1,25 @@
+SBY 21:03:37 [build/g4-code_uniform] Removing directory '/local-review/Downloads/Rakshak/build/g4-code_uniform'.
+SBY 21:03:37 [build/g4-code_tmr] Removing directory '/local-review/Downloads/Rakshak/build/g4-code_tmr'.
+SBY 21:03:37 [build/g4-code_split] Removing directory '/local-review/Downloads/Rakshak/build/g4-code_split'.
+SBY 21:03:37 [build/g4-code_split] Copy '/local-review/Downloads/Rakshak/rtl/rakshak_hamming.sv' to '/local-review/Downloads/Rakshak/build/g4-code_split/src/rakshak_hamming.sv'.
+SBY 21:03:37 [build/g4-code_split] Copy '/local-review/Downloads/Rakshak/rtl/rakshak_state_code.sv' to '/local-review/Downloads/Rakshak/build/g4-code_split/src/rakshak_state_code.sv'.
+SBY 21:03:37 [build/g4-code_split] Copy '/local-review/Downloads/Rakshak/formal/state_code_formal.sv' to '/local-review/Downloads/Rakshak/build/g4-code_split/src/state_code_formal.sv'.
+SBY 21:03:37 [build/g4-code_split] engine_0: smtbmc boolector
+SBY 21:03:37 [build/g4-code_split] base: starting process "cd build/g4-code_split/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 21:03:39 [build/g4-code_split] base: finished (returncode=0)
+SBY 21:03:39 [build/g4-code_split] prep: starting process "cd build/g4-code_split/model; yosys -ql design_prep.log design_prep.ys"
+SBY 21:03:39 [build/g4-code_split] prep: finished (returncode=0)
+SBY 21:03:39 [build/g4-code_split] smt2: starting process "cd build/g4-code_split/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY 21:03:39 [build/g4-code_split] smt2: finished (returncode=0)
+SBY 21:03:39 [build/g4-code_split] engine_0: starting process "cd build/g4-code_split; yosys-smtbmc -s boolector --presat --unroll --noprogress -t 1  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2"
+SBY 21:03:39 [build/g4-code_split] engine_0: ##   0:00:00  Solver: boolector
+SBY 21:03:39 [build/g4-code_split] engine_0: ##   0:00:00  Checking assumptions in step 0..
+SBY 21:03:39 [build/g4-code_split] engine_0: ##   0:00:00  Checking assertions in step 0..
+SBY 21:03:39 [build/g4-code_split] engine_0: ##   0:00:00  Status: passed
+SBY 21:03:39 [build/g4-code_split] engine_0: finished (returncode=0)
+SBY 21:03:39 [build/g4-code_split] engine_0: Status returned by engine: pass
+SBY 21:03:39 [build/g4-code_split] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:02 (2)
+SBY 21:03:39 [build/g4-code_split] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:02 (2)
+SBY 21:03:39 [build/g4-code_split] summary: engine_0 (smtbmc boolector) returned pass
+SBY 21:03:39 [build/g4-code_split] summary: engine_0 did not produce any traces
+SBY 21:03:39 [build/g4-code_split] DONE (PASS, rc=0)

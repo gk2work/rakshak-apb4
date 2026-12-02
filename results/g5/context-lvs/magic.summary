@@ -1,0 +1,3 @@
+top-level LVS of rakshak_chip, magic: PASS
+final result: Circuits match uniquely.
+cells that did not match on the first try (Netgen then flattens them): 2
