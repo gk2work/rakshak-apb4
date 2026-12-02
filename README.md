@@ -26,6 +26,6 @@ make reproduce
 
 The target checks the archive hashes, reruns simulation and standalone formal proofs, then verifies device LVS, reference mutations, metal connectivity and main DRC on the archived mask. Use the [G5 physical recipes](physical/README.md) to rebuild from RTL and regenerate timing. Praman is optional. The replay validates the published evidence scope independently of the MPW's run-specific acceptance.
 
-## Review status
+## License
 
-This is a privately staged candidate. Original design source is Apache-2.0 and original design documentation is CC BY 4.0. Publication awaits explicit approval. [License scope](LICENSE.md) · [Third-party provenance](THIRD-PARTY.md)
+Original design source is Apache-2.0 and original design documentation is CC BY 4.0. [License scope](LICENSE.md) · [Third-party provenance](THIRD-PARTY.md)
